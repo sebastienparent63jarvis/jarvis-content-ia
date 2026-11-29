@@ -37,6 +37,7 @@ dirigeant politique ou un État.
 - Faits de départ : introduction au Nasdaq le 19/11/2026, ouverture environ 34 % au-dessus du prix d'introduction, valorisation de l'ordre de 2 000 milliards de dollars (Euronews) ; prix d'introduction fixé à 83 $ (ActuIA) — chiffres à revérifier le jour J.
 - Retour en arrière : l'histoire de l'entreprise — fondation en 2021 par d'anciens d'OpenAI (Dario et Daniela Amodei…), le pari de la sécurité de l'IA, Claude, les grands investisseurs, la course avec OpenAI et Google.
 - Angle : comment une entreprise de 5 ans en est arrivée là, et ce que ça dit de la bulle (ou non) de l'IA.
+- **Produit le 29/11 au matin** (slug `anthropic-bourse`, v2) : « Anthropic en Bourse : 5 ans pour valoir 1 500 milliards ? ». Chiffres corrigés : prix 83 $ (fourchette 70-78 $), premier cours 111,50 $ (+34 %), 81,3 Md$ levés, valorisation ≈ 1 500 Md$ au prix d'IPO (Fox Business). Dernière heure intégrée : passage sous 83 $ le 24/11, rebond de +10,98 % à 91,88 $ le 27/11, achats d'ARK (≈ 88 M$), message d'Amodei du 25/11 sur le ralentissement des déploiements, comptes du S-1 (CA 33,2 Md$ sur 9 mois, perte nette 104 Md$, engagements ≈ 900 Md$).
 
 ### Mardi 01/12 — 18:00 — GÉOPOLITIQUE (à confirmer selon l'actualité)
 **Sommet de Shenzhen : Trump, Xi et Poutine se partagent-ils le monde ?**

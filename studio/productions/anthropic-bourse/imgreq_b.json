@@ -1,0 +1,12 @@
+{"runId":"anthropic-bourse-b","topic":"business leaders, investors and US government",
+"context":["entrepreneur","investor","cryptocurrency exchange","asset management","President of the United States","SpaceX","Tesla","FTX","ARK Invest","Anthropic"],
+"entities":[
+{"name":"Elon Musk","type":"person"},
+{"name":"Donald Trump","type":"person"},
+{"name":"Cathie Wood","type":"person"},
+{"name":"Sam Bankman-Fried","type":"person"},
+{"name":"Daniela Amodei","type":"person"},
+{"name":"Pentagon","type":"place"},
+{"name":"FTX (company)","type":"organization"},
+{"name":"Amazon Web Services","type":"organization"}],
+"keywords":["Pentagon building aerial view","Elon Musk","Donald Trump official portrait 2025","Sam Bankman-Fried","Cathie Wood","Daniela Amodei","Anthropic","FTX Arena","Amazon Web Services data center","Google data center","server room","Falcon 9 launch","stock ticker board","Microsoft headquarters Redmond"]}
