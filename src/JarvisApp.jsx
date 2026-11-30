@@ -555,6 +555,40 @@ export default function JarvisApp() {
   const [validationBusy, setValidationBusy] = useState(null); // id en cours
   const [validationDates, setValidationDates] = useState({}); // date choisie par item (si pas de créneau auto)
 
+  // Téléchargement d'une vidéo produite (pour publication manuelle, ex. TikTok).
+  // Passe par fetch + blob : l'attribut download seul est ignoré sur un autre domaine (S3).
+  const [dl, setDl] = useState({}); // { [id]: { pct, error } }
+  const [copied, setCopied] = useState(null);
+  const slugify = (s) => (s || "video").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "").slice(0, 60) || "video";
+  const downloadVideo = async (item) => {
+    setDl(p => ({ ...p, [item.id]: { pct: 0 } }));
+    try {
+      const r = await fetch(item.videoUrl);
+      if (!r.ok) throw new Error("HTTP " + r.status);
+      const total = Number(r.headers.get("content-length")) || 0;
+      const reader = r.body.getReader();
+      const chunks = []; let got = 0;
+      for (;;) {
+        const { done, value } = await reader.read();
+        if (done) break;
+        chunks.push(value); got += value.length;
+        if (total) setDl(p => ({ ...p, [item.id]: { pct: Math.round(100 * got / total) } }));
+      }
+      const url = URL.createObjectURL(new Blob(chunks, { type: "video/mp4" }));
+      const a = document.createElement("a");
+      a.href = url; a.download = `actu-crue-${slugify(item.title)}.mp4`;
+      document.body.appendChild(a); a.click(); a.remove();
+      setTimeout(() => URL.revokeObjectURL(url), 60000);
+      setDl(p => { const n = { ...p }; delete n[item.id]; return n; });
+    } catch (e) {
+      setDl(p => ({ ...p, [item.id]: { error: true } }));
+    }
+  };
+  const copyCaption = async (item) => {
+    const txt = [item.title, item.description].filter(Boolean).join("\n\n");
+    try { await navigator.clipboard.writeText(txt); setCopied(item.id); setTimeout(() => setCopied(null), 2000); } catch {}
+  };
+
   const loadValidationQueue = async () => {
     setValidationLoading(true);
     try {
@@ -1079,6 +1113,23 @@ export default function JarvisApp() {
                           border: `1px solid ${T.red}55`, borderRadius: 8, cursor: "pointer", fontWeight: 700, fontSize: 13,
                         }}>Rejeter</button>
                       </div>
+                      {item.videoUrl && (
+                        <div style={{ display: "flex", gap: 10, flexWrap: "wrap", alignItems: "center", marginTop: 12 }}>
+                          <button onClick={() => downloadVideo(item)} disabled={dl[item.id] && !dl[item.id].error} style={{
+                            padding: "8px 16px", background: "transparent", color: T.text,
+                            border: `1px solid ${T.border}`, borderRadius: 8, cursor: dl[item.id] && !dl[item.id].error ? "wait" : "pointer", fontWeight: 700, fontSize: 12,
+                          }}>{dl[item.id] && !dl[item.id].error ? `Téléchargement… ${dl[item.id].pct || 0} %` : "⬇ Télécharger la vidéo (.mp4)"}</button>
+                          <button onClick={() => copyCaption(item)} style={{
+                            padding: "8px 16px", background: "transparent", color: T.muted,
+                            border: `1px solid ${T.border}`, borderRadius: 8, cursor: "pointer", fontWeight: 700, fontSize: 12,
+                          }}>{copied === item.id ? "✓ Copié" : "Copier titre + description"}</button>
+                          {dl[item.id] && dl[item.id].error && (
+                            <span style={{ fontSize: 11, color: T.red }}>
+                              Échec. <a href={item.videoUrl} target="_blank" rel="noreferrer" style={{ color: T.accent }}>Ouvrir la vidéo</a> puis clic droit → Enregistrer sous.
+                            </span>
+                          )}
+                        </div>
+                      )}
                     </div>
                   </div>
                 </div>
