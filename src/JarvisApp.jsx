@@ -651,7 +651,7 @@ export default function JarvisApp() {
           method: "POST", headers: { "Content-Type": "application/json" },
           body: JSON.stringify({ id: item.id, publishAtOverride: chosenDate || null }),
         });
-        addToLog({ type: "MULTI-PLATEFORME", decision: `Envoyée vers Instagram, Facebook, TikTok (brouillon) : "${item.title}"`, rationale: "Upload-Post", kpi: "Auto ✓" });
+        addToLog({ type: "MULTI-PLATEFORME", decision: `Demande multi-plateforme transmise : "${item.title}"`, rationale: "Upload-Post — publie seulement sur les plateformes dont l'interrupteur est actif (court : Instagram/Facebook/TikTok/LinkedIn ; long : LinkedIn)", kpi: "Auto ✓" });
       } catch { /* le multi-plateforme ne doit pas casser la publication YouTube */ }
       await loadValidationQueue();
     } catch (e) {
