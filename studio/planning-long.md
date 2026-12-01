@@ -43,3 +43,4 @@ dirigeant politique ou un État.
 **Sommet de Shenzhen : Trump, Xi et Poutine se partagent-ils le monde ?**
 - Faits de départ : déclaration de paix signée à l'APEC de Shenzhen sans avancée concrète sur l'Ukraine ; Merz et les soutiens de Kiev rejettent un « Yalta 2.0 » ; appel surprise de Trump aux Européens.
 - Retour en arrière : macro-géopolitique — ce que veut la Russie depuis 1991, la stratégie chinoise, ce que « Yalta » (1945) veut dire pour l'Europe.
+- **Produit le 01/12 au matin** (slug `shenzhen-yalta`) : « Trump, Xi, Poutine : un nouveau Yalta pour l'Ukraine ? ». Dernière heure intégrée : offre de Zelensky d'un cessez-le-feu sur la ligne de contact (Al Jazeera, 29/11, « très gros compromis », pas de reconnaissance des territoires occupés), réaction de Trump (« progrès »), tribune de Lavrov dans Vedomosti (30/11 : pas de pause pendant les négociations), Peskov espère un nouveau cycle avant fin 2026.
