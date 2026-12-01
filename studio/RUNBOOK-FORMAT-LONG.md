@@ -93,7 +93,9 @@ Règles impératives :
    Ratio réel attendu à ±10 points de 30/35/25/10.
 2. Vérifier à l'œil la dernière image de chaque animation (ffmpeg -sseof) : rien sous le logo (haut-gauche),
    rien dans la zone sous-titres (bas), textes non tronqués.
-3. `git add studio/productions/<slug>/*.json public/productions/<slug>` → commit → push.
+3. `git add -A studio/productions/<slug> public/productions/<slug>` → commit → push. Tout versionner, y compris
+   les fichiers de travail et les animations écartées (`imgs/` et `pxthumbs/` restent ignorés). Ne rien supprimer
+   (décision de Sébastien du 01/12).
 4. Attendre le déploiement : `curl -s -o /dev/null -w "%{http_code}" https://jarviscontenuia.netlify.app/productions/<slug>/edit.json` = 200.
 5. `POST /api/render-long` `{slug,title,description,publishAt}` → `GET /api/render-status?id=…` jusqu'à `done`.
 6. Contrôle du rendu : télécharger le MP4 (URL S3), extraire une image au milieu de chaque temps V
