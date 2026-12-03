@@ -44,3 +44,11 @@ dirigeant politique ou un État.
 - Faits de départ : déclaration de paix signée à l'APEC de Shenzhen sans avancée concrète sur l'Ukraine ; Merz et les soutiens de Kiev rejettent un « Yalta 2.0 » ; appel surprise de Trump aux Européens.
 - Retour en arrière : macro-géopolitique — ce que veut la Russie depuis 1991, la stratégie chinoise, ce que « Yalta » (1945) veut dire pour l'Europe.
 - **Produit le 01/12 au matin** (slug `shenzhen-yalta`) : « Trump, Xi, Poutine : un nouveau Yalta pour l'Ukraine ? ». Dernière heure intégrée : offre de Zelensky d'un cessez-le-feu sur la ligne de contact (Al Jazeera, 29/11, « très gros compromis », pas de reconnaissance des territoires occupés), réaction de Trump (« progrès »), tribune de Lavrov dans Vedomosti (30/11 : pas de pause pendant les négociations), Peskov espère un nouveau cycle avant fin 2026.
+
+## Semaine du 30 novembre 2026
+### Jeudi 03/12 — 18:00 — ÉCONOMIE / ÉNERGIE (aucun sujet prévu : choisi le 03/12 au matin)
+**L'OPEP se fissure : qui décide du prix de ton plein ?** (slug `opep-fissure`)
+- Pourquoi ce sujet : Ormuz déjà traité le 26/11 ; fait économie/énergie le plus fort de la semaine = Reuters (30/11, sources anonymes) dit l'Irak tenté de suspendre son adhésion à l'OPEP, démenti de Bagdad, de l'OPEP (« trompeuses et irresponsables ») et de Riyad ; réunion OPEP+ du 29/11 sans quotas 2027 (examen des capacités repoussé à juin 2027).
+- Faits : quota irakien 4,431 Mb/j, demandé 5,9, capacité évaluée 4,9 ; enquête Reuters du 27/11 (pressions américaines, 10 sources anonymes) ; sortie des Émirats le 01/05/2026 (quota 3,2 / capacité > 4,8 Mb/j) ; Brent 95,33 $ le 02/12 au soir ; mines revendiquées par les Gardiens de la révolution les 1er et 2/12 ; gazole 2,056 €/L le 01/12 (Roole).
+- Retour en arrière : fondation de l'OPEP à Bagdad (14/09/1960), embargo 1973 (3 → 12 $), plan Messmer et AIE, contre-choc 1986, OPEP+ fin 2016, guerre des prix et baril négatif (avril 2020), départs Qatar 2019, Équateur 2020, Angola 2024.
+- **Produit le 03/12 au matin** (slug `opep-fissure`) : 493 s de voix, 123 plans, temps C 11 % / P 23 % / D 36 % / V 30 %.

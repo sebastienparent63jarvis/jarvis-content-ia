@@ -1,0 +1,17 @@
+{"runId":"opep-fissure-b","topic":"politicians, ministers and statesmen of oil producing countries",
+"context":["President of the United States","Minister of Energy of Saudi Arabia","Saudi prince","Crown Prince of Saudi Arabia","Minister of Energy of the United Arab Emirates","Speaker of the Parliament of Iran","President of Russia","Prime Minister of France","politician","statesman","Iranian politician","Emirati politician","Saudi Arabian politician","French politician","Prime Minister of Iraq","Saudi Arabian Minister of Petroleum"],
+"entities":[
+{"name":"Donald Trump","type":"person"},
+{"name":"Abdulaziz bin Salman Al Saud","type":"person"},
+{"name":"Mohammed bin Salman","type":"person"},
+{"name":"Suhail Mohamed Al Mazrouei","type":"person"},
+{"name":"Mohammad Bagher Ghalibaf","type":"person"},
+{"name":"Vladimir Putin","type":"person"},
+{"name":"Pierre Messmer","type":"person"},
+{"name":"Ahmed Zaki Yamani","type":"person"},
+{"name":"King Faisal of Saudi Arabia","type":"person"},
+{"name":"Baghdad","type":"place"},
+{"name":"Basra","type":"place"},
+{"name":"Riyadh","type":"place"},
+{"name":"Ras Tanura","type":"place"}],
+"keywords":["Abdulaziz bin Salman energy minister","Suhail Al Mazrouei","Yamani OPEC 1970s","Baghdad Tigris skyline"]}

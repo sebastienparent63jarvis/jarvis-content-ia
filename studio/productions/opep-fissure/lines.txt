@@ -1,0 +1,290 @@
+01 19.7
+   0 0 Bagdad, septembre mille neuf cent
+   1 2.1 soixante. Cinq pays créent un club qui va
+   2 4.7 faire trembler l'Occident :
+   3 6.3 l'OPEP. Soixante-six ans plus tard,
+   4 8.8 c'est justement l'Irak,
+   5 10.4 l'un des fondateurs,
+   6 11.6 que l'on dit tenté de claquer la porte.
+   7 14.0 Bagdad dément. Mais au printemps,
+   8 16.5 les Émirats arabes unis,
+   9 17.9 eux, sont bel et bien partis.
+02 16.8
+   0 0 Alors, le cartel du pétrole est-il en
+   1 2.0 train de se fissurer ?
+   2 3.5 Et surtout, qu'est-ce que ça change pour
+   3 5.5 le prix de ton plein ?
+   4 6.9 Aujourd'hui, on reprend les faits de la
+   5 9.0 semaine, on remonte aux origines de
+   6 11.1 l'OPEP pour comprendre qui tient vraiment
+   7 13.1 le robinet, et on regarde ce qui peut se
+   8 15.3 passer cet hiver.
+03 18.2
+   0 0 Reprenons. Dimanche vingt-neuf novembre,
+   1 2.8 les pays de l'OPEP et leurs alliés,
+   2 4.3 ce qu'on appelle l'OPEP plus,
+   3 6.0 se réunissent en visioconférence.
+   4 7.9 Au programme : fixer les quotas de
+   5 9.7 production de deux mille vingt-sept.
+   6 12.1 Résultat : rien n'est fixé.
+   7 14.0 L'examen des capacités de chaque pays est
+   8 15.7 repoussé à juin deux mille vingt-sept.
+04 18.0
+   0 0 Le lendemain, l'agence Reuters,
+   1 2.5 citant des sources anonymes,
+   2 4.2 affirme que l'Irak envisage de suspendre
+   3 6.0 son adhésion à l'OPEP.
+   4 7.8 Le ministère irakien du Pétrole dément
+   5 9.5 aussitôt : ces informations,
+   6 11.2 dit-il, « ne reflètent pas la réalité des
+   7 13.3 discussions ». L'Irak reste un « membre
+   8 15.7 clé et actif » de l'organisation.
+05 21.2
+   0 0 Le secrétaire général de l'OPEP,
+   1 1.8 Haitham al-Ghais,
+   2 2.9 va plus loin. Sur la chaîne Al Arabiya,
+   3 6.0 il qualifie ces informations de «
+   4 7.7 trompeuses et irresponsables ».
+   5 10.2 Et le ministre saoudien de l'Énergie,
+   6 12.2 le prince Abdelaziz ben Salmane,
+   7 14.5 interrogé par la chaîne américaine CNBC,
+   8 16.6 répond : « Je ne pense pas qu'ils l'aient
+   9 18.6 dit. En tout cas,
+   10 20.0 je ne l'ai pas vu.
+   11 20.8 »
+06 19.8
+   0 0 Mais derrière le démenti,
+   1 1.4 il y a un vrai bras de fer.
+   2 3.2 Aujourd'hui, l'Irak a le droit de produire
+   3 5.4 quatre virgule quatre millions de barils
+   4 7.3 par jour. Il en réclame cinq virgule
+   5 9.6 neuf. Un examen mené pour l'OPEP évalue
+   6 12.8 sa capacité à quatre virgule neuf
+   7 14.7 millions. Bagdad conteste ce chiffre,
+   8 17.7 et parle d'un désaccord purement
+   9 19.0 technique.
+07 23.3
+   0 0 Et il y a un autre acteur dans l'ombre.
+   1 3.1 Le vingt-sept novembre,
+   2 4.4 une enquête de Reuters,
+   3 6.0 fondée sur dix sources anonymes,
+   4 7.6 affirme que l'administration Trump a
+   5 9.3 encouragé l'Irak et le Venezuela à
+   6 11.5 envisager une sortie de l'OPEP.
+   7 13.8 Le département d'État,
+   8 14.8 lui, dit avoir parlé d'énergie avec
+   9 16.5 Bagdad, pas d'un départ du cartel.
+   10 19.3 Pour comprendre pourquoi tout le monde
+   11 20.6 s'agite, il faut remonter à la naissance
+   12 22.5 de ce club.
+08 19.7
+   0 0 Quatorze septembre mille neuf cent
+   1 2.1 soixante, à Bagdad.
+   2 4.1 L'Iran, l'Irak, le Koweït,
+   3 7.0 l'Arabie saoudite et le Venezuela fondent
+   4 9.3 l'Organisation des pays exportateurs de
+   5 10.9 pétrole. À l'époque,
+   6 13.3 ce sont les grandes compagnies
+   7 14.4 occidentales qui fixent les prix.
+   8 16.5 Les pays producteurs veulent reprendre la
+   9 18.1 main sur leur propre sous-sol.
+09 18.7
+   0 0 Treize ans plus tard,
+   1 1.2 ils montrent leur force.
+   2 3.1 Octobre mille neuf cent soixante-treize :
+   3 6.4 pendant la guerre du Kippour,
+   4 7.8 les pays arabes producteurs décrètent un
+   5 9.8 embargo contre les alliés d'Israël,
+   6 11.7 dont les États-Unis.
+   7 13.5 En quelques mois,
+   8 14.3 le prix du baril passe de trois à douze
+   9 16.0 dollars. Il est multiplié par quatre.
+10 24.9
+   0 0 En France, c'est la fin des Trente
+   1 2.0 Glorieuses. Limitations de vitesse,
+   2 4.7 et un virage historique :
+   3 7.0 en mille neuf cent soixante-quatorze,
+   4 9.3 le plan Messmer lance le programme
+   5 10.6 nucléaire. Dans les pays consommateurs,
+   6 13.7 on crée l'Agence internationale de
+   7 15.1 l'énergie, pour ne plus jamais dépendre
+   8 17.3 d'un seul robinet.
+   9 18.8 L'OPEP, elle, a découvert son arme :
+   10 21.5 les quotas. Produire moins,
+   11 23.6 pour vendre plus cher.
+11 20.8
+   0 0 Mais cette arme a un défaut :
+   1 1.8 chacun a intérêt à tricher.
+   2 4.3 Dans les années quatre-vingt,
+   3 5.9 plusieurs membres dépassent leurs quotas.
+   4 8.4 L'Arabie saoudite,
+   5 9.7 qui réduisait seule sa production pour
+   6 11.4 tenir les prix,
+   7 12.7 finit par rouvrir les vannes.
+   8 14.8 En mille neuf cent quatre-vingt-six,
+   9 17.0 le prix du baril s'effondre de plus de
+   10 18.5 moitié. C'est le contre-choc pétrolier.
+12 21.3
+   0 0 Pour reprendre le contrôle,
+   1 1.6 l'OPEP va chercher un allié de poids.
+   2 3.9 Fin deux mille seize,
+   3 5.0 elle s'associe à la Russie et à plusieurs
+   4 7.1 autres producteurs :
+   5 8.4 c'est la naissance de l'OPEP plus.
+   6 10.5 Mais l'alliance reste fragile.
+   7 12.4 En mars deux mille vingt,
+   8 13.7 Riyad et Moscou se brouillent en pleine
+   9 15.4 pandémie. Le vingt avril,
+   10 17.6 le baril américain passe brièvement sous
+   11 19.3 zéro dollar. Du jamais vu.
+13 16.5
+   0 0 Et les départs s'enchaînent.
+   1 1.8 Le Qatar quitte l'OPEP en deux mille
+   2 3.3 dix-neuf, l'Équateur en deux mille vingt,
+   3 6.1 l'Angola début deux mille vingt-quatre.
+   4 8.6 Chaque fois, la même raison :
+   5 10.6 un quota jugé trop bas pour les ambitions
+   6 12.4 du pays. Mais aucun de ces départs
+   7 14.7 n'avait le poids de celui de cette année.
+14 20.8
+   0 0 Vingt-huit avril deux mille vingt-six.
+   1 2.4 Les Émirats arabes unis annoncent qu'ils
+   2 4.3 quittent l'OPEP et l'OPEP plus,
+   3 6.4 à compter du premier mai.
+   4 7.9 Après cinquante-neuf ans d'adhésion.
+   5 10.1 Leur quota : trois virgule deux millions
+   6 12.3 de barils par jour.
+   7 13.6 Leur capacité : plus de quatre virgule
+   8 16.1 huit. Leur objectif :
+   9 18.4 cinq millions dès deux mille vingt-sept.
+15 21.2
+   0 0 Le ministre émirati de l'Énergie,
+   1 2.3 Suhail al-Mazrouei,
+   2 3.6 assume le calendrier :
+   3 5.5 « Le moment est opportun,
+   4 7.3 car le détroit d'Ormuz est fermé et
+   5 8.8 restreint, ce qui minimise l'impact sur
+   6 11.0 les prix. » Autrement dit :
+   7 13.5 partir pendant que les tankers sont
+   8 14.9 bloqués, c'est partir sans faire de
+   9 16.5 vagues. Donald Trump,
+   10 18.1 lui, salue une décision « formidable ».
+16 21.3
+   0 0 Car le contexte,
+   1 1.1 c'est la guerre en Iran,
+   2 2.5 commencée fin février.
+   3 4.1 En mars, le baril de Brent a dépassé les
+   4 5.9 cent vingt dollars.
+   5 7.0 Et cette semaine encore,
+   6 8.5 le détroit d'Ormuz fait la une.
+   7 10.3 Le premier décembre,
+   8 11.7 les Gardiens de la révolution iraniens
+   9 13.3 affirment que trois pétroliers ont heurté
+   10 15.0 des mines. Le lendemain,
+   11 17.0 deux autres. Ces affirmations ne sont pas
+   12 19.5 vérifiées de façon indépendante.
+17 18.5
+   0 0 Le président du Parlement iranien,
+   1 2.1 Mohammad Bagher Ghalibaf,
+   2 3.9 prévient : si l'Iran ne peut plus exporter
+   3 5.9 son pétrole depuis le Golfe,
+   4 7.4 alors personne d'autre ne le pourra.
+   5 9.5 Résultat : lundi premier décembre,
+   6 12.1 le baril de Brent bondit de près de cinq
+   7 13.9 pour cent. Mardi soir,
+   8 15.9 il termine à quatre-vingt-quinze dollars
+   9 17.5 et trente-trois cents.
+18 18.7
+   0 0 Voilà le paradoxe.
+   1 1.9 Avec Ormuz perturbé,
+   2 3.5 les quotas de l'OPEP comptent beaucoup
+   3 5.1 moins : ce qui manque,
+   4 6.7 ce n'est pas la volonté de produire,
+   5 8.3 c'est le passage.
+   6 10.0 Mais le jour où le détroit rouvrira,
+   7 12.1 tous les pays qui ont investi pour
+   8 13.5 produire plus voudront vendre plus.
+   9 15.9 Et c'est là que la discipline du cartel
+   10 17.4 sera vraiment testée.
+19 22.6
+   0 0 Et ton plein, dans tout ça ?
+   1 2.8 Le premier décembre,
+   2 4.0 le litre de gazole s'affichait en moyenne
+   3 5.6 à deux euros et six centimes en France,
+   4 8.2 selon les relevés officiels compilés par
+   5 9.8 Roole. C'est près de sept centimes de
+   6 12.1 moins qu'une semaine plus tôt,
+   7 13.5 en partie grâce aux dix millions de barils
+   8 15.3 de gazole sortis des réserves
+   9 16.6 stratégiques début novembre.
+   10 18.5 Le sans-plomb quatre-vingt-quinze E dix
+   11 20.8 est à un euro quatre-vingt-douze.
+20 17.9
+   0 0 Qui a intérêt à un baril cher ?
+   1 2.0 L'Arabie saoudite.
+   2 3.3 Selon des analystes cités par la radio
+   3 5.0 allemande Deutsche Welle,
+   4 6.6 Riyad a besoin d'un baril autour de
+   5 8.1 quatre-vingt-dix dollars pour équilibrer
+   6 9.7 son budget. Elle a donc besoin d'un
+   7 11.8 cartel discipliné.
+   8 13.2 Le prince Abdelaziz le répète :
+   9 15.2 « Notre cohésion est essentielle pour
+   10 16.7 stabiliser le marché.
+   11 17.7 »
+21 21.4
+   0 0 Qui a intérêt à produire plus ?
+   1 1.9 L'Irak, deuxième producteur de l'OPEP,
+   2 4.2 qui veut augmenter ses revenus.
+   3 5.8 Les Émirats, qui ont investi des milliards
+   4 7.9 pour augmenter leurs capacités.
+   5 9.7 Et Washington, qui veut un pétrole moins
+   6 11.8 cher pour les automobilistes américains.
+   7 14.3 Pour toi, à la pompe,
+   8 16.3 un cartel affaibli pourrait être une bonne
+   9 17.9 nouvelle. Mais seulement si le pétrole
+   10 20.4 peut circuler.
+22 18.5
+   0 0 Et maintenant ? Le rendez-vous clé,
+   1 2.4 c'est juin deux mille vingt-sept,
+   2 4.0 avec l'examen des capacités de chaque
+   3 5.6 pays. Le prince Abdelaziz l'admet :
+   4 9.0 face aux incertitudes,
+   5 10.4 signer aujourd'hui un accord qu'on n'est
+   6 11.9 pas sûr d'appliquer serait « puéril ».
+   7 14.6 Et il ajoute : « Nous espérons qu'en juin,
+   8 17.0 tout cela sera terminé.
+   9 18.3 »
+23 17.2
+   0 0 Premier scénario :
+   1 1.3 le détroit d'Ormuz se rouvre,
+   2 2.9 l'OPEP plus tient bon et relève ses quotas
+   3 5.0 en douceur. Le baril redescend,
+   4 7.5 lentement. Deuxième scénario :
+   5 10.0 la crise dans le Golfe s'éternise.
+   6 12.1 Alors peu importe les quotas,
+   7 13.6 c'est le passage qui manque,
+   8 15 et le prix reste haut tout l'hiver.
+24 17.4
+   0 0 Troisième scénario :
+   1 1.6 l'Irak finit par imiter les Émirats,
+   2 3.3 et d'autres suivent.
+   3 4.8 Le cartel perd sa capacité à tenir les
+   4 6.5 prix. Comme en mille neuf cent
+   5 8.6 quatre-vingt-six,
+   6 9.9 ou en avril deux mille vingt,
+   7 11.4 une guerre des prix pourrait faire chuter
+   8 12.8 le baril. Bon pour ton plein,
+   9 15.2 mais un choc pour les pays qui vivent du
+   10 16.7 pétrole.
+25 19.1
+   0 0 Alors, l'OPEP est-elle en train de mourir
+   1 2.3 ? Pas encore. L'Irak dément,
+   2 5.0 Riyad serre les rangs.
+   3 6.6 Mais en soixante-six ans,
+   4 7.8 le club né à Bagdad n'a jamais semblé
+   5 9.5 aussi fragile. Et toi,
+   6 12.0 tu penses qu'un cartel affaibli fera
+   7 14.0 vraiment baisser le prix de ton plein ?
+   8 16.1 Dis-le en commentaire,
+   9 17.3 et abonne-toi pour suivre la suite.
