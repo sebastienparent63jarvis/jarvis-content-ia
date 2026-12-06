@@ -52,3 +52,10 @@ dirigeant politique ou un État.
 - Faits : quota irakien 4,431 Mb/j, demandé 5,9, capacité évaluée 4,9 ; enquête Reuters du 27/11 (pressions américaines, 10 sources anonymes) ; sortie des Émirats le 01/05/2026 (quota 3,2 / capacité > 4,8 Mb/j) ; Brent 95,33 $ le 02/12 au soir ; mines revendiquées par les Gardiens de la révolution les 1er et 2/12 ; gazole 2,056 €/L le 01/12 (Roole).
 - Retour en arrière : fondation de l'OPEP à Bagdad (14/09/1960), embargo 1973 (3 → 12 $), plan Messmer et AIE, contre-choc 1986, OPEP+ fin 2016, guerre des prix et baril négatif (avril 2020), départs Qatar 2019, Équateur 2020, Angola 2024.
 - **Produit le 03/12 au matin** (slug `opep-fissure`) : 493 s de voix, 123 plans, temps C 11 % / P 23 % / D 36 % / V 30 %.
+
+### Dimanche 06/12 — 11:00 — TECH / IA / ENTREPRISES (aucun sujet prévu : choisi le 06/12 au matin)
+**OpenAI cale à 50 milliards : la bulle de l'IA se fissure ?** (slug `openai-cale`)
+- Pourquoi ce sujet : fait tech/entreprises le plus fort de la semaine = article du WSJ (04/12, sources proches du dossier) : CA annualisé d'OpenAI ≈ 50 Md$ fin novembre, stable sur 2 mois, près de 20 % sous l'objectif interne ; vente massive des valeurs IA le jour même. Nvidia (gouvernance) et Anthropic (IPO) déjà traités les 24 et 29/11.
+- Faits : Nasdaq −2,37 %, Nvidia −7,81 % (138,81 $), CoreWeave et Nebius > −8 %, Kospi −5 %, SoftBank ≈ −7 % (Yahoo Finance, TNW) ; FT du 01/12 : levée ramenée de 30 à 20 Md$ max., valorisation visée 1 250 Md$ (contre ≥ 1 400), IPO repoussée au S1 2027, perte d'exploitation ≈ 13,5 Md$ au dernier trimestre (Anthropic 567 M$), prévisions 35 Md$ (2026) → 105 Md$ (2027) ; 45 Md$ de trésorerie brûlée en 2026 (The Information).
+- Retour en arrière : histoire d'OpenAI (association 2015, départ de Musk 2018, filiale 2019 + Microsoft, ChatGPT 30/11/2022, renvoi d'Altman 17/11/2023, procès Musk 2024, Stargate 01/2025, société à but lucratif 10/2025).
+- **Produit le 06/12 au matin** : 470 s de voix, 131 plans, temps D 33 % / V 33 % / P 28 % / C 6 % (rendu v2).

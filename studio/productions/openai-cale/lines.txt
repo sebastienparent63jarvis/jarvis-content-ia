@@ -1,0 +1,284 @@
+## 01 (19.4s)
+0 0.0 Vendredi quatre décembre.
+1 2.4 À Wall Street, les valeurs de
+2 4.0 l'intelligence artificielle décrochent.
+3 6.2 Nvidia recule de près de huit pour cent.
+4 8.6 Et à l'origine de ce coup de froid,
+5 10.4 il n'y a ni banque centrale,
+6 11.9 ni nouvelle taxe.
+7 13.6 Il y a un seul article,
+8 15.1 sur une seule entreprise :
+9 16.7 OpenAI, le créateur de ChatGPT.
+## 02 (20.4s)
+0 0.0 Alors, la machine OpenAI est-elle en train
+1 2.3 de caler ? Et si le moteur de toute la
+2 4.2 révolution de l'IA ralentit,
+3 6.1 qu'est-ce que ça change pour les marchés,
+4 7.8 pour les géants de la tech,
+5 9.1 et pour ton épargne ?
+6 10.4 Aujourd'hui, on reprend les faits,
+7 12.7 on remonte dix ans en arrière pour
+8 14.3 comprendre comment une petite association
+9 16.0 est devenue le centre de gravité de la
+10 17.6 tech, et on regarde ce qui peut se passer
+11 19.7 maintenant.
+## 03 (14.6s)
+0 0.0 Reprenons. Vendredi matin,
+1 2.1 le Wall Street Journal publie une
+2 3.5 information attribuée à des personnes
+3 5.0 proches du dossier.
+4 6.5 Fin novembre, le chiffre d'affaires
+5 8.6 annualisé d'OpenAI tournait autour de
+6 10.6 cinquante milliards de dollars.
+7 12.4 C'est à peu près le même niveau que deux
+8 13.9 mois plus tôt.
+## 04 (16.3s)
+0 0.0 Le problème, c'est l'objectif.
+1 2.6 Selon le journal,
+2 3.6 OpenAI se trouve près de vingt pour cent
+3 5.8 en dessous de la cible interne qu'elle
+4 7.4 s'était fixée pour la fin de l'année.
+5 9.6 Pour une entreprise valorisée comme si sa
+6 11.5 croissance ne devait jamais s'arrêter,
+7 13.7 deux mois de surplace,
+8 15.1 c'est un signal d'alarme.
+## 05 (17.4s)
+0 0.0 Pourquoi ce coup de frein ?
+1 1.9 D'après le Wall Street Journal,
+2 3.5 l'accueil tiède réservé à GPT six point
+3 5.4 deux, le dernier modèle sorti à la
+4 7.2 mi-novembre, a pesé.
+5 9.1 Un porte-parole d'OpenAI répond que
+6 11.1 l'entreprise n'en est qu'aux « tout
+7 12.5 premiers stades » de la valeur économique
+8 14.3 de l'IA, et met en avant la croissance de
+9 16.4 la publicité.
+## 06 (19.9s)
+0 0.0 Et cette nouvelle ne tombe pas de nulle
+1 1.5 part. Mardi premier décembre,
+2 3.9 le Financial Times révèle qu'OpenAI a
+3 6.1 réduit sa levée de fonds en cours :
+4 8.0 de trente milliards de dollars à vingt
+5 9.5 milliards au maximum.
+6 11.4 La valorisation visée passe d'au moins
+7 13.2 mille quatre cents milliards à mille deux
+8 15.1 cent cinquante milliards.
+9 16.4 Et l'entrée en Bourse est repoussée au
+10 18.0 premier semestre deux mille vingt-sept.
+## 07 (18.4s)
+0 0.0 Pendant ce temps,
+1 0.9 sa grande rivale,
+2 2.0 Anthropic, a fait son entrée au Nasdaq le
+3 4.4 dix-neuf novembre,
+4 5.5 en levant quatre-vingt-un milliards de
+5 7.3 dollars. Et selon le Financial Times,
+6 10.0 OpenAI aurait perdu environ treize
+7 12.0 milliards et demi de dollars en
+8 13.3 exploitation au dernier trimestre.
+9 15.2 Anthropic, elle,
+10 16.7 cinq cent soixante-sept millions.
+## 08 (23.7s)
+0 0.0 Résultat, vendredi soir à New York :
+1 3.1 le Nasdaq termine en baisse de deux
+2 4.6 virgule quatre pour cent.
+3 7.3 Nvidia perd sept virgule huit pour cent.
+4 10.0 CoreWeave et Nebius,
+5 11.4 qui louent de la puissance de calcul,
+6 13.4 reculent de plus de huit pour cent.
+7 15.5 En Corée du Sud,
+8 16.7 le Kospi avait déjà clôturé en recul de
+9 18.7 cinq pour cent.
+10 19.8 Et à Paris, Soitec et STMicroelectronics
+11 22.6 ont décroché aussi.
+## 09 (10.5s)
+0 0.0 Comment une seule entreprise,
+1 1.5 qui n'est même pas cotée en Bourse,
+2 3.3 peut-elle faire vaciller les marchés du
+3 4.8 monde entier ? Pour le comprendre,
+4 7.4 il faut remonter dix ans en arrière,
+5 9.4 à San Francisco.
+## 10 (22.1s)
+0 0.0 Décembre deux mille quinze.
+1 1.8 Une poignée d'entrepreneurs et de
+2 3.1 chercheurs fondent OpenAI.
+3 5.5 Parmi eux : Sam Altman,
+4 7.5 alors patron de l'incubateur Y Combinator,
+5 10.5 Elon Musk, l'ingénieur Greg Brockman et le
+6 13.6 chercheur Ilya Sutskever.
+7 15.7 Ce n'est pas une entreprise,
+8 17.4 mais une association à but non lucratif,
+9 19.7 avec une promesse de dons d'un milliard de
+10 21.5 dollars.
+## 11 (15.4s)
+0 0.0 La mission affichée :
+1 1.7 construire une intelligence artificielle
+2 3.4 générale qui profite à toute l'humanité,
+3 5.9 et pas à une seule entreprise.
+4 7.9 Mais il y a un problème.
+5 9.6 Entraîner ces modèles coûte une fortune en
+6 11.4 puces et en électricité.
+7 13.5 Et les dons ne suffisent pas.
+## 12 (16.7s)
+0 0.0 En deux mille dix-huit,
+1 1.5 Elon Musk quitte le conseil
+2 2.9 d'administration.
+3 4.3 L'année suivante,
+4 5.4 OpenAI crée une filiale à but lucratif,
+5 7.8 aux profits plafonnés.
+6 9.4 Et Microsoft y investit un milliard de
+7 11.2 dollars. Le virage est pris :
+8 13.4 l'association idéaliste devient une
+9 15.2 machine à lever des capitaux.
+## 13 (20.4s)
+0 0.0 Puis arrive le trente novembre deux mille
+1 2.6 vingt-deux. OpenAI lance ChatGPT,
+2 5.9 presque discrètement.
+3 7.3 En deux mois, selon une estimation de la
+4 9.1 banque UBS, l'application atteint cent
+5 11.2 millions d'utilisateurs.
+6 12.9 Jamais une application grand public
+7 14.4 n'avait grandi aussi vite.
+8 15.8 Microsoft remet des milliards sur la
+9 17.5 table, et toute la Silicon Valley se
+10 19.4 lance dans la course.
+## 14 (21.4s)
+0 0.0 Mais l'ascension est chaotique.
+1 2.0 Le dix-sept novembre deux mille
+2 3.7 vingt-trois, le conseil d'administration
+3 5.9 renvoie Sam Altman.
+4 8.2 La quasi-totalité des salariés menace de
+5 10.2 partir. Cinq jours plus tard,
+6 12.4 il est de retour.
+7 14.1 Et début deux mille vingt-quatre,
+8 16.4 Elon Musk attaque OpenAI en justice :
+9 19.2 il l'accuse d'avoir trahi sa mission
+10 20.7 d'origine.
+## 15 (19.7s)
+0 0.0 En janvier deux mille vingt-cinq,
+1 2.0 à la Maison-Blanche,
+2 3.3 Sam Altman présente Stargate avec SoftBank
+3 6.2 et Oracle : jusqu'à cinq cents milliards
+4 8.6 de dollars de centres de données aux
+5 10.0 États-Unis. Et en octobre deux mille
+6 12.5 vingt-cinq, OpenAI achève sa
+7 14.4 transformation :
+8 15.5 elle devient une société à but lucratif,
+9 17.7 toujours contrôlée par sa fondation.
+## 16 (15.9s)
+0 0.0 En dix ans, OpenAI est donc passée du
+1 2.3 laboratoire de recherche au cœur de toute
+2 4.0 l'économie de l'IA.
+3 5.5 Ses commandes font tourner Nvidia,
+4 7.4 Oracle, CoreWeave ou AMD.
+5 10.1 Voilà pourquoi ses chiffres font bouger
+6 11.6 les marchés : quand OpenAI tousse,
+7 13.9 toute la chaîne s'enrhume.
+## 17 (14.3s)
+0 0.0 Le cœur du problème,
+1 1.7 c'est l'écart entre ce qu'OpenAI encaisse
+2 3.8 et ce qu'elle dépense.
+3 6.0 Selon le média spécialisé The Information,
+4 8.5 repris par Yahoo Finance,
+5 10.1 l'entreprise brûlerait quarante-cinq
+6 11.5 milliards de dollars de trésorerie en
+7 13.2 deux mille vingt-six.
+## 18 (15.3s)
+0 0.0 Et ce n'est qu'un début.
+1 1.5 Toujours selon Yahoo Finance,
+2 3.4 OpenAI prévoit environ sept cent cinquante
+3 5.8 milliards de dollars de dépenses en
+4 7.2 puissance de calcul d'ici deux mille
+5 9.1 trente. Pour payer ces factures,
+6 11.5 il faut que les revenus s'envolent.
+7 13.2 C'est précisément ce que l'entreprise
+8 14.8 promet.
+## 19 (17.9s)
+0 0.0 D'après le Financial Times,
+1 1.5 cité par CoinDesk,
+2 2.9 OpenAI a annoncé à ses investisseurs cent
+3 5.2 cinq milliards de dollars de chiffre
+4 6.6 d'affaires en deux mille vingt-sept,
+5 8.9 contre trente-cinq milliards en deux mille
+6 10.6 vingt-six. Autrement dit,
+7 12.5 il faudrait tripler en un an.
+8 13.9 Et c'est là que deux mois de surplace à
+9 15.6 cinquante milliards annualisés
+10 17.1 inquiètent.
+## 20 (16.3s)
+0 0.0 Il y a aussi un précédent.
+1 1.8 Fin avril, le Wall Street Journal
+2 3.8 affirmait déjà qu'OpenAI avait manqué des
+3 5.9 objectifs de revenus et d'utilisateurs.
+4 8.5 L'entreprise avait balayé l'article,
+5 10.2 en le qualifiant de « clickbait de premier
+6 12.7 ordre ». Cette fois,
+7 14.5 la Bourse n'a pas attendu la réponse.
+## 21 (20.1s)
+0 0.0 Les premiers exposés,
+1 1.3 ce sont les fournisseurs.
+2 3.1 Nvidia vend les puces.
+3 5.1 Oracle et CoreWeave louent les centres de
+4 7.2 données. AMD fournit des processeurs.
+5 10.7 Si OpenAI ralentit,
+6 12.2 leurs carnets de commandes deviennent
+7 13.6 beaucoup moins sûrs.
+8 15.1 Vendredi, AMD a perdu jusqu'à neuf pour
+9 17.3 cent en séance,
+10 18.5 Oracle sept virgule cinq.
+## 22 (18.5s)
+0 0.0 Il y a aussi ceux qui ont financé
+1 1.4 l'aventure. Au Japon,
+2 3.3 l'action SoftBank a d'abord bondi,
+3 5.6 avant de terminer en baisse d'environ sept
+4 7.5 pour cent. Et pour les épargnants,
+5 9.7 l'enjeu est concret :
+6 11.0 Nvidia ou Microsoft font partie des plus
+7 13.5 grosses lignes des fonds indiciels
+8 15.0 américains, ceux que l'on retrouve dans
+9 17.2 beaucoup de plans d'épargne.
+## 23 (18.4s)
+0 0.0 Les gagnants potentiels ?
+1 2.0 Les concurrents.
+2 3.2 Anthropic, désormais cotée,
+3 5.2 et Google avec Gemini se disputent les
+4 7.6 mêmes clients. Mais attention :
+5 10.0 vendredi, même l'action Anthropic a reculé
+6 12.7 après la clôture.
+7 14.1 Le marché ne sanctionne pas une seule
+8 15.6 entreprise. Il doute de toute l'équation
+9 17.8 de l'IA.
+## 24 (12.7s)
+0 0.0 Alors, que peut-il se passer ?
+1 2.3 Premier scénario :
+2 3.4 ce surplace n'est qu'un trou d'air.
+3 5.5 Un nouveau modèle relance la croissance,
+4 7.7 la levée de vingt milliards se boucle,
+5 9.6 et l'entrée en Bourse a lieu en deux mille
+6 11.2 vingt-sept, comme prévu.
+## 25 (17.5s)
+0 0.0 Deuxième scénario :
+1 1.8 la croissance reste bloquée.
+2 3.9 OpenAI doit alors renégocier ses
+3 5.7 engagements, ralentir ses chantiers ou
+4 8.1 s'endetter davantage.
+5 9.6 Selon CoinDesk, elle envisage déjà de se
+6 11.9 financer par la dette,
+7 13.1 sans avoir de note des grandes agences.
+8 15.0 Et toute la chaîne de l'IA devrait revoir
+9 16.7 ses prévisions.
+## 26 (15.4s)
+0 0.0 Ce qu'il faut surveiller :
+1 1.9 la clôture de la levée de fonds,
+2 3.8 les chiffres de fin d'année d'OpenAI,
+3 5.9 et les résultats des fournisseurs comme
+4 7.4 Nvidia et Oracle.
+5 9.5 Car en dix ans, OpenAI est devenue bien
+6 12.0 plus qu'une entreprise.
+7 13.5 C'est le thermomètre de toute l'industrie.
+## 27 (11.3s)
+0 0.0 Et toi, tu en penses quoi ?
+1 1.8 Simple trou d'air,
+2 2.9 ou premier signe d'une bulle qui se
+3 4.3 dégonfle ? Dis-le en commentaire.
+4 7.0 Et si tu veux comprendre l'actualité sans
+5 8.8 le bruit, abonne-toi à Actu Crue.

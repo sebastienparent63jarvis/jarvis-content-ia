@@ -1,0 +1,43 @@
+{
+ "title": "OpenAI cale à 50 milliards : la bulle de l'IA se fissure ?",
+ "description": "Le 4 décembre, le Wall Street Journal affirme que le chiffre d'affaires annualisé d'OpenAI fait du surplace autour de 50 milliards de dollars, près de 20 % sous son objectif interne de fin d'année. Quelques heures plus tard, le Nasdaq perd 2,4 % et Nvidia 7,8 %. Comment une entreprise qui n'est même pas cotée peut-elle faire vaciller les marchés ? On reprend les faits de la semaine, on remonte à la fondation d'OpenAI en 2015 (l'association, Elon Musk, ChatGPT, le renvoi de Sam Altman, Stargate), puis on regarde qui est exposé et ce qui peut se passer.\n\nChapitres\n00:00 Introduction\n00:42 La semaine du doute\n02:49 2015 → 2025 : l'ascension\n05:06 Une équation sous tension\n06:13 Qui gagne, qui perd\n07:14 Et maintenant ?\n\nLes chiffres du Wall Street Journal et du Financial Times proviennent de sources proches du dossier ; OpenAI ne les a pas confirmés. Le chiffre d'affaires « annualisé » est une projection sur un an du rythme récent, pas un chiffre comptable publié. La consommation de trésorerie (The Information) et les engagements de calcul (Yahoo Finance) sont des estimations de presse.\n\nSources\n- Wall Street Journal, 04/12/2026, via The Next Web, Yahoo Finance et La Libre Belgique (chiffre d'affaires annualisé, écart à l'objectif, GPT-6.2, réponse d'OpenAI)\n- Yahoo Finance, 04/12/2026 (clôtures : Nasdaq −2,37 %, Nvidia −7,81 %, CoreWeave et Nebius ; 45 Md$ de trésorerie selon The Information ; ~750 Md$ de calcul d'ici 2030)\n- The Next Web, 04/12/2026 (Kospi −5 %, SoftBank)\n- La Libre Belgique / AFP, 04/12/2026 (AMD, Oracle en séance)\n- BFM Bourse, 04/12/2026 (Soitec, STMicroelectronics)\n- Financial Times, 01/12/2026, via CoinDesk et BFM Bourse (levée réduite à 20 Md$, valorisation 1 250 Md$, introduction en Bourse au 1er semestre 2027, pertes d'exploitation, prévisions 2026-2027, recours à la dette)\n- Bloomberg Law, 28/04/2026 (réponse d'OpenAI au précédent article du WSJ)\n- Wikipédia, « OpenAI » (fondation 2015, 2019, ChatGPT, novembre 2023, Stargate, restructuration d'octobre 2025) ; estimation UBS citée par Reuters (février 2023)\n\nPhotos : Wikimedia Commons (CC BY / CC BY-SA / CC0 / domaine public), auteurs crédités en fin de vidéo. Vidéos : Pexels.\n\n#OpenAI #ChatGPT #IntelligenceArtificielle #Bourse #Nvidia #ActuCrue",
+ "category": "TECH",
+ "chapters": {
+  "03": "LA SEMAINE DU DOUTE",
+  "10": "2015 → 2025 : L'ASCENSION",
+  "17": "UNE ÉQUATION SOUS TENSION",
+  "21": "QUI GAGNE, QUI PERD",
+  "24": "ET MAINTENANT ?"
+ },
+ "people": {
+  "altman": {
+   "name": "Sam Altman",
+   "role": "Directeur général d'OpenAI"
+  },
+  "musk": {
+   "name": "Elon Musk",
+   "role": "Cofondateur d'OpenAI (2015)"
+  },
+  "nadella": {
+   "name": "Satya Nadella",
+   "role": "Directeur général de Microsoft"
+  },
+  "huang": {
+   "name": "Jensen Huang",
+   "role": "Directeur général de Nvidia"
+  },
+  "amodei": {
+   "name": "Dario Amodei",
+   "role": "Directeur général d'Anthropic"
+  },
+  "son": {
+   "name": "Masayoshi Son",
+   "role": "Fondateur de SoftBank"
+  },
+  "ellison": {
+   "name": "Larry Ellison",
+   "role": "Cofondateur d'Oracle"
+  }
+ },
+ "publishAt": "2026-12-06T10:00:00.000Z"
+}

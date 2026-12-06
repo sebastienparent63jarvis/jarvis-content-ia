@@ -1,0 +1,369 @@
+## OpenAI 27
+  0 portrait 5408x2717 Pioneer Building, San Francisco (2019) -1.jpg | 2019-07-27 | CC BY-SA 4.0
+  112 photo 822x1424 GPT-3 generating descriptive text.jpg | 2020-08-05 | CC BY-SA 4.0
+  113 photo 2350x1192 The ghost in the Roko’s Basilisk machine (51166410313).png | 2021-05-08 | CC BY 2.0
+  114 photo 863x1038 Full GPT architecture.png | 2022-12-27 | CC0
+  115 photo 1225x1478 GPT-3 table formatting.png | 2023-01-25 | CC BY-SA 4.0
+  116 photo 1324x1418 GPT-4 does not know the current year - explainability, contextuality and ac | 2023-03-22 | CC BY 4.0
+  117 photo 1308x1603 A possible scenario of GPT-4 used for misinformation.png | 2023-03-22 | CC BY 4.0
+  118 photo 2961x1294 Combining GPT-4 and stable diffusion to generate art from sketches.png | 2023-03-22 | CC BY 4.0
+  119 photo 1304x1909 Generating and modifying a tune in ABC notation with GPT-4.png | 2023-03-22 | CC BY 4.0
+  120 photo 2098x1600 Basic design of artificial deliberative agents (ADAs) for argumentation.png | 2021-04-14 | CC BY-SA 4.0
+  121 photo 4729x3035 GPT keyboard keys (52917312130).jpg | 2023-05-18 | CC BY 2.0
+  122 photo 5105x3314 GPT keyboard keys on white (52916340082).jpg | 2023-05-18 | CC BY 2.0
+  123 photo 4819x3114 GPT keyboard keys on white backgroud (52916925066).jpg | 2023-05-18 | CC BY 2.0
+  124 photo 1040x964 Gpt-3-and-3.5-eval.png | 2023-03-27 | CC BY-SA 4.0
+  125 photo 808x1452 Fine-tuned LLMs Know More, Hallucinate Less with Few-Shot Sequence-to-Seque | 2023 | CC BY 4.0
+  126 photo 1386x2260 Figure 1- An Overview of WikiSP (from Xu et al. 2023).png | 2023-12-01 | CC BY-SA 4.0
+  127 photo 1024x683 OpenAI OpenAI on a phone.jpg | 2023-06-07 | CC BY-SA 4.0
+  128 photo 1024x1024 DALL·E's self-portrait.jpg | 2024-10-11 | Public domain
+  129 photo 2140x1930 Codex page.png | 21 March 2 | CC BY-SA 4.0
+  130 photo 6000x4000 1515 Third Street.jpg | 2025-06-15 | CC BY 4.0
+  131 photo 782x933 Futurism moon Original.jpg | 2022-06-11 | Public domain
+  132 photo 3392x2656 OpenAI Codex extention for VScode.png | 2026-07-29 | CC0
+  133 photo 5096x2656 Screenshot of OpenAI Codex.png | 2026-07-29 | CC0
+  134 photo 2384x1341 GPT-5.6 Sol wiki traffic, part of OpenAI-Hugging Face incident.png | 2026-09-27 | CC BY 4.0
+  135 photo 3681x2454 Freedom 250 Grand Prix 9884138.jpg | 2026-08-23 | Public domain
+  136 photo 2629x1753 Freedom 250 Grand Prix 9887923.jpg | 2026-08-23 | Public domain
+  137 photo 3138x2092 Freedom 250 Grand Prix 9884106.jpg | 2026-08-23 | Public domain
+## ChatGPT 39
+  1 portrait 1919x942 ChatGPT 5.2 Thinking Wikipedia historia PDF screenshot.png | 2026-03-01 | Public domain
+  21 photo 1280x720 ChatGPT2 Nepali.webm | 2023-01-28 | CC BY-SA 4.0
+  22 photo 1755x2256 ChatGPT street art in Tel Aviv.jpg | 2023-06-21 | CC BY-SA 4.0
+  23 photo 5918x3878 Detalle de ensayo sobre plagio generado por chatbot de IA.jpg | 2023-06-29 | CC BY-SA 4.0
+  24 photo 6475x3990 ChatGPT circuit board (52917380933).jpg | 2023-05-18 | CC BY 2.0
+  25 photo 6237x4005 ChatGPT Chipset Heatsink On Motherboard (52917380953).jpg | 2023-05-18 | CC BY 2.0
+  26 photo 6720x4378 ChatGPT with magnifying glass (52917074604).jpg | 2023-05-22 | CC BY 2.0
+  27 photo 4263x2961 Businessman using Smart Phone with ChatGPT (52917074749).jpg | 2023-05-18 | CC BY 2.0
+  28 photo 1400x934 Catosfera 2023 - divendres tarda 28.jpg | 2023-10-20 | CC BY-SA 3.0
+  29 photo 3024x4032 ChatGPT in My Home Sanctuary.png | 2023-11-03 | CC BY 4.0
+  30 photo 1920x1080 ChatGPT- een jaar na lancering.webm | 2023-12-01 | CC BY 3.0
+  31 photo 1200x1200 Artificial Worldviews Mapping ChatGPT.jpg | 2023-09-12 | CC BY-SA 4.0
+  32 photo 6000x4000 Chatbot de inteligencia artificial generativa sobre libros de ciencias soci | 2024-06-06 | CC BY 4.0
+  33 photo 3912x1772 ChatGPT Spanish homework.jpg | 2023-05-18 | Public domain
+  34 photo 3758x2799 Books about ChatGPT in Osaka bookstore.jpg | 2024-04-28 | CC BY 4.0
+  35 photo 982x956 Chat GPT - Synopsis.png | 2023-10-06 | Public domain
+  36 photo 868x1194 Chat GPT - Step by step outline GPT 3.5.png | 2023-10-06 | Public domain
+  37 photo 4000x3000 An online service store that provides ChatGPT services.jpg | 2024-04-27 | CC0
+  38 photo 2160x944 CGDS.png | 2025-01-28 | Public domain
+  39 photo 4032x3024 ChatGPT blueberry muffins - March 2025 - Sarah Stierch.jpg | Taken on 2 | CC0
+  40 photo 1920x1080 Create Jaw-Dropping Fantasy Art with Midjourney V5 and ChatGPT - Step By St | 2023-04-12 | CC BY 3.0
+  41 photo 614x909 ChatGPT Fix.png | 2025-04-29 | CC BY-SA 4.0
+  42 photo 1979x1180 2025 New York City Democratic mayoral primary polling chart as of May 17th. | 2025-05-17 | Public domain
+  43 photo 1043x765 13th Sangguniang Panglungsod ng Maynila.jpg | 2025-06-24 | Public domain
+  44 photo 3456x1726 Countries where Chat GPT is Banned.webp | 2025-08-17 | CC0
+  45 photo 1832x1026 ChatGPT advertisement.png | 2026-04-09 | Public domain
+  46 photo 4032x3024 A student utilizing ChatGPT.tif | 2025 | CC0
+  47 photo 4263x2961 Man using Smart Phone with ChatGPT (52917382358).jpg | 2023-05-18 | CC BY 2.0
+  48 photo 6117x3638 Hand holding smartphone with OpenAI Chat GPT against pride flag (5291707615 | 2023-05-18 | CC BY 2.0
+  49 photo 3984x2563 Hand holding smartphone with ChatGPT and OpenAI text (52917312010).jpg | 2023-05-18 | CC BY 2.0
+## Ilya Sutskever 5
+  2 portrait 192x287 Ilya Sutskever and Sam Altman in TAU (cropped).jpg | 2023-06-05 | CC BY-SA 4.0
+  16 person 2162x1763 Democratizing Deep Learning with Nervana and Google Brain (15105407149).jpg | 2014-09-16 | CC BY 2.0
+  17 person 768x1024 Ilya Sutskever and Sam Altman in TAU.jpg | 2023-06-05 | CC BY-SA 4.0
+  18 person 398x744 Democratizing Deep Learning with Nervana and Google Brain (15105407149) (cr | 2014-09-16 | CC BY 2.0
+  19 person 755x635 Naveen Rao and Ilya Sutskever Stanford 2014.jpg | 2014 | CC BY 2.0
+## Microsoft 54
+  3 portrait 4752x3168 Aerial Microsoft West Campus August 2009.jpg | 2009-08-03 | Public domain
+  59 photo 2816x2112 2009 ticactives appel expérimentations boustouller leger enaud.JPG | 2009-09-10 | CC BY-SA 3.0
+  60 photo 4000x3000 Demo bikes roosevelt.jpg | 2012-05-22 | CC BY 3.0
+  61 photo 1600x1200 CES 2012 - Microsoft (6791708294).jpg | 2012-01-12 | CC BY 2.0
+  62 photo 1200x1600 CES 2012 - Microsoft Typography dress (6791708210).jpg | 2012-01-12 | CC BY 2.0
+  63 photo 1600x1200 CES 2012 - Microsoft (6937825085).jpg | 2012-01-12 | CC BY 2.0
+  64 photo 1600x1200 CES 2012 - Motorola, Dolby, Microsoft (6791707810).jpg | 2012-01-12 | CC BY 2.0
+  65 photo 1600x1200 CES 2012 - KIA interior demo (6764371919).jpg | 2012-01-10 | CC BY 2.0
+  66 photo 1600x1200 CES 2012 - Microsoft Kinect (6764013233).jpg | 2012-01-10 | CC BY 2.0
+  67 photo 1600x1200 CES 2012 - Microsoft Kinect Star Wars Episode 1 Podracing (6764013293).jpg | 2012-01-10 | CC BY 2.0
+  68 photo 1600x1200 CES 2012 - Microsoft (6764012985).jpg | 2012-01-10 | CC BY 2.0
+  69 photo 1600x1200 CES 2012 - Microsoft (6764012803).jpg | 2012-01-10 | CC BY 2.0
+  70 photo 1600x1200 CES 2012 central hall floor (6764012529).jpg | 2012-01-10 | CC BY 2.0
+  71 photo 1600x1200 E3 2011 - Dance Central 2 dancer with plastic hair (Xbox) (5830562473).jpg | 2011-06-08 | CC BY 2.0
+  72 photo 1600x1200 E3 2011 - Dance Central 2 dancer with plastic hair (Xbox) (5831112068).jpg | 2011-06-08 | CC BY 2.0
+  73 photo 1600x1200 E3 2011 - Dance Central 2 (Xbox) (5830560917).jpg | 2011-06-08 | CC BY 2.0
+  74 photo 1600x1200 E3 2011 - Dance Central 2 (5822125721).jpg | 2011-06-07 | CC BY 2.0
+  75 photo 1600x1200 E3 2011 - Xbox booth (5822125597).jpg | 2011-06-07 | CC BY 2.0
+  76 photo 1600x1200 E3 2011 - Forza Motorsport 4 (Xbox) (5822123385).jpg | 2011-06-07 | CC BY 2.0
+  77 photo 1600x1200 E3 2011 - Xbox booth (5822688162).jpg | 2011-06-07 | CC BY 2.0
+  78 photo 1600x1200 E3 2011 - Forza Motorsport 4 (Xbox) (5822123327).jpg | 2011-06-07 | CC BY 2.0
+  79 photo 1600x1200 E3 2011 - Dance Central 2 (Xbox) (5822687828).jpg | 2011-06-07 | CC BY 2.0
+  80 photo 1600x1200 E3 2011 - Dance Central 2 (Xbox) (5822687754).jpg | 2011-06-07 | CC BY 2.0
+  81 photo 1600x1200 E3 2011 - Dance Central 2 (Xbox) (5822121967).jpg | 2011-06-07 | CC BY 2.0
+  82 photo 2560x1920 Bench - Colmore Square (8600629950).jpg | 2013-03-29 | CC BY 2.0
+  83 photo 6666x2481 DANIEL AGUILAR DAR 4654(1) (21351599973).jpg | 2015-10-01 | CC BY 2.0
+  84 photo 4767x1890 DANIEL AGUILAR DAR 7882 (21349973964).jpg | 2015-10-01 | CC BY 2.0
+  85 photo 4647x2760 DANIEL AGUILAR DAR 7853 (21785822509).jpg | 2015-10-01 | CC BY 2.0
+  86 photo 1200x800 Chris capossela.jpg | 2018-01-02 | CC BY-SA 4.0
+  87 photo 1236x1280 Daniel Sumner (World Wide Director) Microsoft.jpg | 2019-03-22 | CC BY-SA 4.0
+## Nvidia 1
+  4 portrait 4662x2852 NVIDIA Headquarters.jpg | 2018-08-04 | CC BY-SA 4.0
+## AMD 1
+  5 portrait 4312x3188 2485 Augustine Drive headquarters in Santa Clara, California.jpg | 2020-06-21 | CC BY-SA 4.0
+## SoftBank Group 1
+  6 portrait 2524x3533 Portcity Takeshiba.jpg | 2023-09-20 | CC BY-SA 4.0
+## Google 1
+  7 portrait 3024x2212 Googleplex HQ (cropped).jpg | 2016-07-27 | CC BY-SA 4.0
+## UBS 55
+  8 portrait 1344x1008 UBS Switzerland Headquarters Zürich (Ank Kumar) 03.jpg | 2019-08-20 | CC BY-SA 4.0
+  138 photo 3644x2420 Dübendorf - Bahnhof-Zürichstrasse IMG 1049 ShiftN.jpg | 2009-10-01 | CC BY-SA 3.0
+  139 photo 3264x2448 BLW Cigarette Case (1).jpg | Photograph | CC BY-SA 2.0 uk
+  140 photo 3118x2338 Glattbrugg - Glatt IMG 6871.jpg | 2010-04-29 | CC BY-SA 3.0
+  141 photo 1536x1840 Basler Bankverein Prospectus (1872).png | 1872-03-22 | Public domain
+  142 photo 4288x2848 Bellevue - Quaibrücke 2010-08-28 19-30-08.JPG | 2010-08-28 | CC BY-SA 3.0
+  143 photo 3788x2522 Einsiedeln - Hauptplatz 2010-11-29 14-10-24 ShiftN.jpg | 2010-11-29 | CC BY-SA 3.0
+  144 photo 4000x2667 'Occupy Paradeplatz' in Zürich 2011-10-22 15-36-16.jpg | 2011-10-22 | CC BY-SA 3.0
+  145 photo 2848x4288 'Occupy Paradeplatz' in Zürich 2011-10-22 15-37-50.JPG | 2011-10-22 | CC BY-SA 3.0
+  146 photo 4288x2848 'Occupy Paradeplatz' in Zürich 2011-10-22 14-46-26.JPG | 2011-10-22 | CC BY-SA 3.0
+  147 photo 4000x2667 'Occupy Paradeplatz' in Zürich 2011-10-22 15-19-18 ShiftN.jpg | 2011-10-22 | CC BY-SA 3.0
+  148 photo 2848x4288 'Occupy Paradeplatz' in Zürich 2011-10-22 15-04-58.JPG | 2011-10-22 | CC BY-SA 3.0
+  149 photo 4288x2848 'Occupy Paradeplatz' in Zürich 2011-10-22 15-37-58.JPG | 2011-10-22 | CC BY-SA 3.0
+  150 photo 4288x2848 'Occupy Paradeplatz' in Zürich 2011-10-22 15-38-48.JPG | 2011-10-22 | CC BY-SA 3.0
+  151 photo 3000x4000 'Occupy' Lindenhof Zürich 2011-11-09 14-10-40 (SX230HS).JPG | 2011-11-09 | CC BY-SA 3.0
+  152 photo 4000x3000 'Occupy' Lindenhof Zürich 2011-11-09 14-18-38 (SX230HS).JPG | 2011-11-09 | CC BY-SA 3.0
+  153 photo 3000x4000 'Occupy' Lindenhof Zürich 2011-11-09 14-18-53 (SX230HS).JPG | 2011-11-09 | CC BY-SA 3.0
+  154 photo 4000x3000 'Occupy' Lindenhof Zürich 2011-11-09 14-21-05 (SX230HS).JPG | 2011-11-09 | CC BY-SA 3.0
+  155 photo 4244x2818 Eingang UBS Paradeplatz.JPG | 2011-12 | CC BY-SA 3.0
+  156 photo 4800x3200 Haupteingang der UBS am Paradeplatz in Zürich 2012-10-22 15-39-42.jpg | 2012-10-22 | CC BY-SA 3.0
+  157 photo 2232x1594 Kimis Tyres (8093250997).jpg | 2012-10-06 | CC BY 2.0
+  158 photo 6000x4000 20170810 143 martigny.jpg | 2017-08-10 | CC BY-SA 4.0
+  159 photo 2033x1463 Bank in Winterthur 1895.jpg | 1895-09-14 | Public domain
+  160 photo 4499x3547 Bahnhofstrasse 29, Zermatt.jpg | 2019-08-19 | CC BY-SA 3.0
+  161 photo 5184x3456 Eidgenössisches Volksmusikfest. Chur. 2011-09-10 12-42-20.jpg | 2011-09-10 | CC BY-SA 4.0
+  162 photo 4608x3456 COVID-19 UBS in Bern.jpg | 2020-03-29 | CC0
+  163 photo 4032x3024 Europaallee UBS.jpg | 2020-04-10 | CC BY-SA 4.0
+  164 photo 3518x2569 Koch Areal Flurstrasse Com FC24-8000-0511.jpg | 1980-06-01 | CC BY-SA 4.0
+  165 photo 3264x4896 Arbre de la paix-Friendensbaum-Biel(Bienne-02.jpg | 2021-04-16 | CC BY-SA 4.0
+  166 photo 6175x4442 ETH-BIB Com F67-11908 UBS Biasca 061267.jpg | 1967-12-06 | CC BY-SA 4.0
+## STMicroelectronics 55
+  9 portrait 2720x2040 STMicroelectronics-building.JPG | 2015-09-12 | CC BY-SA 4.0
+  311 photo 1186x1012 Visual 50 computer-motherboard.png | 2007-04-30 | CC BY-SA 3.0
+  312 photo 2600x1950 STM LM393DT T2Z30LC20001.jpg | 2013-01-10 | CC BY-SA 3.0
+  313 photo 3872x2592 16 and 32Mbit EPROMs ST Microelectronics (1).jpg | 2010-04-03 | CC BY 2.0
+  314 photo 3872x2592 16 and 32Mbit EPROMs ST Microelectronics (2).jpg | 2010-04-03 | CC BY 2.0
+  315 photo 3872x2592 16Mbit EPROM ST Microelectronics M27C160 (1).jpg | 2010-04-03 | CC BY 2.0
+  316 photo 2235x1476 ST-Ericsson Snowball.jpg | 2013-05-14 | CC BY-SA 3.0
+  317 photo 2914x3419 1&1 NetXXL powered by FRITZ! - STMicroelectronics L7924CV on mainboard-1835 | 2016-09-15 | CC BY-SA 4.0
+  318 photo 2157x1613 Pichat abc5.jpg | 2017-08-12 | CC BY-SA 4.0
+  319 photo 2959x3945 CWT-300ATX-A - STMicroelectronics STPS30L40CW-1.jpg | 2018-10-11 | CC BY-SA 4.0
+  320 photo 2195x2927 Emerson Network Power 7001232-J200 - STMicroelectronis STPS10150CT-92923.jp | 2018-11-22 | CC BY-SA 4.0
+  321 photo 2875x3833 HEC Compucase HEC-350AR-PTF - STMicroelectronics STPS30H100C-93077.jpg | 2018-12-06 | CC BY-SA 4.0
+  322 photo 2339x2339 Apple AirPort Extreme Base Station (A1408) - Power adapter A1202 - STMicroe | 2019-05-09 | CC BY-SA 4.0
+  323 photo 3264x2448 ST Ericsson (3763205670).jpg | 2009-07-20 | CC BY-SA 2.0
+  324 photo 5400x3600 02.03 總統接見「歐洲在臺商務協會理事長尹容」 (49481006071).jpg | 2020-02-03 | CC BY 2.0
+  325 photo 4282x3212 Extron DMP 128 - subboard 20-547-08LF - STMicroelectronics M4T32-BR12SH1-75 | 2020-01-23 | CC BY-SA 4.0
+  326 photo 3222x3264 STMicroelectronics STPS30SM100ST-1029.jpg | 2020-08-20 | CC BY-SA 4.0
+  327 photo 2048x1365 09.02 總統出席「2020歐洲日晚宴」 (50298000601).jpg | 2020-09-02 | CC BY 2.0
+  328 photo 2048x1365 09.02 總統出席「2020歐洲日晚宴」 (50297994326).jpg | 2020-09-02 | CC BY 2.0
+  329 photo 3514x3514 Be quiet! BQT L7-350W - board - STMicroelectronics STTH8R06FP-1766.jpg | 2021-06-24 | CC BY-SA 4.0
+  330 photo 2654x3526 Delta Electronics DPS-350FB A - board 2 - STMicroelectronics STPS4045CP-276 | 2021-07-29 | CC BY-SA 4.0
+  331 photo 1900x976 STMicroelectronics Catania Italy.png | 2023-09-06 | CC BY-SA 4.0
+  332 photo 1524x846 Flipper Zero NFC board STM ST25R3916.jpg | 2023-11-13 | CC0
+  333 photo 2020x2693 Dell AA23290 - board 3 - STMicroelectronics STPS40L15CT-2128.jpg | 2024-05-16 | CC BY-SA 4.0
+  334 photo 2020x2693 Dell AA23290 - board 3 - STMicroelectronics STPS2045C-2128.jpg | 2024-05-16 | CC BY-SA 4.0
+  335 photo 2327x3102 Dell AA23290 - board 1 - STMicroelectronics STTH806TTI-3289.jpg | 2024-06-06 | CC BY-SA 4.0
+  336 photo 3210x3210 Dell AA23290 - board 1 - STMicroelectronics STPS40H100C-4433.jpg | 2024-06-13 | CC BY-SA 4.0
+  337 photo 2375x3167 Philips 32PFL7762D-12 - board 0 - STMicroelectronics STPS10H100CFP-0330.jpg | 2024-08-01 | CC BY-SA 4.0
+  338 photo 2048x1363 European Chamber of Commerce Taiwan Chairman Giuseppe Izzo with President o | 2020-07-30 | Attribution
+  339 photo 2543x1366 How ST designs and manufactures semiconductor devices - screenshot 1.png | 2022-06-16 | CC BY 3.0
+## Nasdaq 47
+  10 portrait 4633x3089 CreditRich Nasdaq Tower NYC.jpg | 2022-11-01 | CC BY-SA 4.0
+  192 photo 1280x960 Nasdaq 7.jpg | 14 июня 20 | CC BY 2.0
+  193 photo 1024x768 NASDAQ studio.jpg | 2006-08-16 | CC BY 2.0
+  194 photo 2100x1500 US Navy 060526-N-1371G-053 2006 New York Fleet Week Events.jpg | 2006-05-26 | Public domain
+  195 photo 2324x1583 Stockholmsbörsen i Frihamnen.jpg | 2011-03-03 | CC BY 3.0
+  196 photo 3000x2000 Ministru prezidents Valdis Dombrovskis tiekas ar biržas NASDAQ OMX preziden | 2012-06-27 | CC BY-SA 2.0
+  197 photo 1185x1647 Craig H Barratt NASDAQ open 2006.jpg | 2006-02-27 | CC BY-SA 4.0
+  198 photo 1280x960 Nasdaq - panoramio.jpg | 28 Septemb | CC BY 3.0
+  199 photo 911x662 30Day realized correlation and implied correlation AAPL SPY.jpg | 2012-11-01 | CC BY-SA 3.0
+  200 photo 911x661 21 Trading Days Realized Volatility (Annualized) AAPL AVSPY SPY.jpg | 2012-11-05 | CC BY-SA 3.0
+  201 photo 4608x3456 42nd street - panoramio (1).jpg | Taken on 2 | CC BY 3.0
+  202 photo 5472x3648 NASDAQ Market Site 201506.jpg | 2015-06-30 | CC BY 2.0
+  203 photo 3024x4032 Nasdaq tv.jpg | 2018-04-20 | CC BY-SA 4.0
+  204 photo 3024x4032 Jourdainbell.jpg | 2018-04-13 | CC BY-SA 4.0
+  205 photo 1024x732 Executivos XP e Agentes Autônomos.jpg | 2019-12-11 | CC BY-SA 3.0
+  206 photo 4939x3295 1 Bryant Park Sep 2021 50.jpg | 2021-09-14 | CC BY-SA 4.0
+  207 photo 1125x750 Mike Splinter, Tiara Cameron Salzman, Alan Salzman, Pat Splinter.jpg | 2021-10-08 | CC BY-SA 4.0
+  208 photo 1793x4321 2022 03 18 4-times-square-mast 6.jpg | 2022-03-18 | CC BY 2.0
+  209 photo 4237x905 NASDAQ Composite Index.webp | 2022-10-31 | CC0
+  210 photo 4246x1409 Nasdaq compared to corporate profits.webp | 2023-10-21 | CC0
+  211 photo 3024x4032 At New York City 2024 097.jpg | Taken on 3 | CC BY-SA 4.0
+  212 photo 4032x3024 At New York City 2024 098.jpg | Taken on 3 | CC BY-SA 4.0
+  213 photo 5385x3590 Xbox One Launch NASDAQ (1).jpg | 2013-11-21 | CC BY-SA 4.0
+  214 photo 3000x4000 נאסדק.jpg | 2024-11-01 | CC0
+  215 photo 3000x1688 Kelley School of Business IU - Nasdaq.jpg | 2016-09-06 | CC BY-SA 4.0
+  216 photo 8640x5760 Yoni Assia at the eToro IPO launch event at Nasdaq on May 15, 2025 02.jpg | 2025-05-15 | CC BY 4.0
+  217 photo 8502x5668 Yoni Assia at the eToro IPO launch event at Nasdaq on May 15, 2025 01.jpg | 2025-05-15 | CC BY 4.0
+  218 photo 2132x2842 Lars Wingefors ringing Nasdaq bell Almedalen 2025.jpg | Taken on 2 | CC BY-SA 4.0
+  219 photo 2608x3923 4 Times Square (the Condé Nast Building) & 1 Bryant Park (Bank of America T | 2026-05-12 | CC BY 4.0
+  220 photo 1200x1600 Halo 3 Nasdaq.jpg | 2007-09-25 | CC BY 2.0
+## The Wall Street Journal 59
+  11 portrait 571x760 The Wall Street Journal first issue.jpg | 1889-07-08 | Public domain
+  238 photo 2026x682 Curb market at Broad Street 1902.jpg | 1902-07-15 | Public domain
+  239 photo 3543x2362 Interview Wall Street Journal (6425462779).jpg | 2011-11-29 | CC BY 2.0
+  240 photo 5184x3456 Library Walk 31.JPG | 2014-02-09 | CC0
+  241 photo 1600x885 Davis, Stan & Chris (157038911).jpg | 2006-05-30 | CC BY 2.0
+  242 photo 1600x855 Al Gore (157791279).jpg | 2006-05-31 | CC BY 2.0
+  243 photo 1600x1412 Hole in one (157791058).jpg | 2006-05-31 | CC BY 2.0
+  244 photo 2736x3648 HK Central night 雲咸街 Wyndham Street shop 7-11 newspaper stand name display  | 2016-03-11 | CC BY-SA 4.0
+  245 photo 3600x2400 10.05 總統接受華爾街日報專訪 01.png | 2016-10-05 | CC BY 2.5
+  246 photo 2448x3264 HK Wan Chai Johnston Road night Dec 2018 SSG 01.jpg | 2018-12-27 | CC BY-SA 4.0
+  247 photo 3096x4128 HK KT 堅尼地城 Kennedy Town 卑路乍街 Belcher's Street 西寶城 the Westwood mall shop Ap | 2020-04-08 | CC BY-SA 4.0
+  248 photo 3096x4128 HK 中環 Central 威靈頓街 Wellington Street shop newspaper November 2020 SS2 01.jp | 2020-11-06 | CC BY-SA 4.0
+  249 photo 3096x4128 HK WCN Wan Chai North Central Plaza lobby TV display The Wall Street Journa | 2021-03-18 | CC BY-SA 4.0
+  250 photo 4000x3000 HK WCD Wan Chai North Gloucester Road Fleming Road Central Plaza main lobby | 2022-10-13 | CC BY-SA 4.0
+  251 photo 900x1659 Frampton-WSJ.jpg | 2025-09-10 | CC BY-SA 4.0
+  252 photo 6000x3376 NYCW 2025 - Ngozi Okonjo-Iweala 03.jpg | 2025-09-24 | CC BY-SA 4.0
+  253 photo 3376x6000 NYCW 2025 - Ngozi Okonjo-Iweala 01.jpg | 2025-09-24 | CC BY-SA 4.0
+  254 photo 3376x6000 NYCW 2025 - Ngozi Okonjo-Iweala 02.jpg | 2025-09-24 | CC BY-SA 4.0
+  255 photo 6000x3376 NYCW 2025 - Ngozi Okonjo-Iweala 05.jpg | 2025-09-24 | CC BY-SA 4.0
+  256 photo 6000x3376 NYCW 2025 - Ngozi Okonjo-Iweala 04.jpg | 2025-09-24 | CC BY-SA 4.0
+  257 photo 6000x3376 NYCW 2025 - Rachel Wolfe, Ngozi Okonjo-Iweala 01.jpg | 2025-09-24 | CC BY-SA 4.0
+  258 photo 6000x3376 NYCW 2025 - Rachel Wolfe, Ngozi Okonjo-Iweala 02.jpg | 2025-09-24 | CC BY-SA 4.0
+  259 photo 6000x3376 NYCW 2025 - Jacek Olczak 01.jpg | 2025-09-24 | CC BY-SA 4.0
+  260 photo 6000x3376 NYCW 2025 - Jacek Olczak 02.jpg | 2025-09-24 | CC BY-SA 4.0
+  261 photo 3376x6000 NYCW 2025 - Jacek Olczak 03.jpg | 2025-09-24 | CC BY-SA 4.0
+  262 photo 2393x3204 NYCW 2025 - Jacek Olczak 02 (cropped).jpg | 2025-09-24 | CC BY-SA 4.0
+  263 photo 3376x6000 NYCW 2025 - Almar Latour 03.jpg | 2025-09-24 | CC BY-SA 4.0
+  264 photo 3376x6000 NYCW 2025 - Almar Latour 01.jpg | 2025-09-24 | CC BY-SA 4.0
+  265 photo 6000x3376 NYCW 2025 - Almar Latour 02.jpg | 2025-09-24 | CC BY-SA 4.0
+  266 photo 6000x3376 NYCW 2025 - Almar Latour 04.jpg | 2025-09-24 | CC BY-SA 4.0
+## Financial Times 52
+  12 portrait 619x879 Financial Times 1888 front page.jpg | 1888-02-13 | Public domain
+  365 photo 4320x3240 APECMedvedev.jpg | 2011-11-12 | CC BY-SA 3.0
+  366 photo 2591x3886 Ian Mearns MP and Robin Hood tax at the G20 (6306042430).jpg | 2011-11-02 | CC BY 2.0
+  367 photo 4168x2624 Aan boord van de KBX (6195639590).jpg | 2011-09-29 | CC BY 2.0
+  368 photo 2376x3564 Cameron...back a Robin Hood Tax at the G20!.jpg | 2011-11-02 | CC BY 2.0
+  369 photo 1000x667 Linda Plant Angela Nottage and FT comms (8536845502).jpg | 2013-03-07 | CC BY 2.0
+  370 photo 2558x3838 Heidi Alexander MP Robin Hood Tax.jpg | 2011-11-02 | CC BY 2.0
+  371 photo 1620x1960 Alistair Darling 2014.jpg | 2014-12-09 | CC BY 2.0
+  372 photo 4928x3280 Econ Drinks14 - Danae Kyriakopoulou (15803230228).jpg | 2014-12-09 | CC BY 2.0
+  373 photo 3804x2532 Econ Drinks 14 - Tim Harford Stephanie Flanders Mark Vandevelde (1537098489 | 2014-12-09 | CC BY 2.0
+  374 photo 4745x3047 Econ Drinks 14 - Lord Desai Stephen Timms John Plender (15368367364).jpg | 2014-12-09 | CC BY 2.0
+  375 photo 4928x3280 Econ Drinks 14 - Richard Portes John Plender (15370985203).jpg | 2014-12-09 | CC BY 2.0
+  376 photo 4368x3025 Econ Drinks 14 - Howard Archer (15803230548).jpg | 2014-12-09 | CC BY 2.0
+  377 photo 4928x3280 Econ Drinks 14 - Tim Harford (15964842976).jpg | 2014-12-09 | CC BY 2.0
+  378 photo 4658x3111 Econ Drinks 14 - Diane Coyle (15803345170).jpg | 2014-12-09 | CC BY 2.0
+  379 photo 4928x3280 Econ Drinks 14 - Sir Nicholas Macpherson Fred Studemann (15804881507).jpg | 2014-12-09 | CC BY 2.0
+  380 photo 4928x3280 Econ Drinks 14 - Stephanie Flanders (15803231148).jpg | 2014-12-09 | CC BY 2.0
+  381 photo 4283x3016 Econ Drinks 14 - Vince Cable Alistair Darling (15804611579).jpg | 2014-12-09 | CC BY 2.0
+  382 photo 4459x2968 Econ Drinks 14 - Alistair Darling Martin Wolf (15988633261).jpg | 2014-12-09 | CC BY 2.0
+  383 photo 4928x3280 Econ Drinks 14 - Martin Wolf (15368368184).jpg | 2014-12-09 | CC BY 2.0
+  384 photo 4928x3280 Econ Drinks 14 - Bronwyn Curtis (15368368544).jpg | 2014-12-09 | CC BY 2.0
+  385 photo 3280x4928 Econ Drinks 14 - Lionel Barber (15989940512).jpg | 2014-12-09 | CC BY 2.0
+  386 photo 4403x2931 Econ Drinks 14 - Martin Wolf Vince Cable (15803231428).jpg | 2014-12-09 | CC BY 2.0
+  387 photo 4435x2981 Econ Drinks 14 - Lord Burns Sajid Javid (15990604655).jpg | 2014-12-09 | CC BY 2.0
+  388 photo 5184x3456 Financial Times 2015 Summer Party hosted by FT Editor Lionel Barber at the  | 2015-06-23 | CC BY 2.0
+  389 photo 5184x3456 Financial Times 2015 Summer Party hosted by FT Editor Lionel Barber at the  | 2015-06-23 | CC BY 2.0
+  390 photo 1512x2016 Indices Financial Times.jpg | 2020-05-30 | CC BY-SA 4.0
+  391 photo 5568x3712 FT Washington, D.C. Party 2017 (37166675655).jpg | 2017-09-07 | CC BY 2.0
+  392 photo 5245x3497 FT Washington, D.C. Party 2017 (36768987900).jpg | 2017-09-07 | CC BY 2.0
+  393 photo 4467x2978 FT Washington D.C. Party 2017 (37166673565).jpg | 2017-09-07 | CC BY 2.0
+## White House 16
+  13 portrait 2283x3394 WHUD Tower 1.jpg | 2017-08-20 | CC BY-SA 4.0
+  296 photo 2816x2112 White House Greenway, White House Tennessee.jpg | 2011-04-11 | CC BY 3.0
+  297 photo 2592x1944 White House, TN, USA - panoramio.jpg | Taken on 1 | CC BY 3.0
+  298 photo 2592x1944 White House, TN, USA - panoramio (1).jpg | Taken on 1 | CC BY 3.0
+  299 photo 2048x1435 WHITE HOUSE GREENWAY, WHITE HOUSE, TN - panoramio.jpg | 6 March 20 | CC BY 3.0
+  300 photo 2048x1435 WHITE HOUSE GREENWAY, WHITE HOUSE, TN - panoramio (1).jpg | 6 March 20 | CC BY 3.0
+  301 photo 2048x1435 WHITE HOUSE GREENWAY, WHITE HOUSE, TN - panoramio (2).jpg | 6 March 20 | CC BY 3.0
+  302 photo 2048x1474 WHITE HOUSE GREENWAY, WHITE HOUSE, TN - panoramio (3).jpg | 6 March 20 | CC BY 3.0
+  303 photo 2048x1394 WHITE HOUSE GREENWAY, WHITE HOUSE, TN - panoramio (4).jpg | 6 March 20 | CC BY 3.0
+  304 photo 2048x1520 WHITE HOUSE GREENWAY, WHITE HOUSE, TN - panoramio (5).jpg | 6 March 20 | CC BY 3.0
+  305 photo 2048x1446 WHITE HOUSE GREENWAY, WHITE HOUSE, TN - panoramio (6).jpg | 6 March 20 | CC BY 3.0
+  306 photo 2048x1435 WHITE HOUSE GREENWAY, WHITE HOUSE, TN - panoramio (7).jpg | 6 March 20 | CC BY 3.0
+  307 photo 2048x1497 WHITE HOUSE GREENWAY, WHITE HOUSE, TN - panoramio (8).jpg | 6 March 20 | CC BY 3.0
+  308 photo 3000x1997 2016 WH FD02 0006 30x20x150.jpg | 2016-06-29 | CC BY-SA 4.0
+  309 photo 3264x2448 Nashville WX Dec. 27, 2015.jpg | 2015-12-27 | CC BY-SA 4.0
+  310 photo 1440x882 WhiteHouseTN.png | 2024-11-24 | CC0
+## Wall Street 47
+  14 portrait 1024x768 Photos NewYork1 032.jpg | 2014-07-04 | CC BY-SA 3.0
+  416 photo 2272x1704 40 Wall Street Earthquake Evacuees.jpg | 2011-08-23 | CC BY 2.0
+  417 photo 3000x1853 "View in Wall Street from Corner of Broad." New York - NARA - 513348.jpg | 2011-10-21 | Public domain
+  418 photo 839x1208 (King1893NYC) pg776 THE CONTINENTAL TRUST COMPANY, 18 WALL STREET, BETWEEN  | 1893date Q | Public domain
+  419 photo 1277x917 (King1893NYC) pg651 ATLANTIC MUTAL INSURANCE COMPANY, WALL AND WILLIAM STRE | 1893date Q | Public domain
+  420 photo 988x1039 (King1893NYC) pg700 WALL STREET, SOUTH SIDE.jpg | 1893date Q | Public domain
+  421 photo 1291x1220 (King1893NYC) pg771 MANHATTAN TRUST COMPANY, WALL STREET.jpg | 1893date Q | Public domain
+  422 photo 1005x1522 (King1893NYC) pg774 THE STATE TRUST COMPANY, 36 WALL STREET.jpg | 1893date Q | Public domain
+  423 photo 867x1143 (King1893NYC) pg910 DAN TALMAGE'S SONS & CO., 115 WALL STREET.jpg | 1893date Q | Public domain
+  424 photo 1289x2003 (King1893NYC) pg711 WALL STREET, NORTH SIDE, FROM WILLIAM TO NASSAU STREETS | 1893date Q | Public domain
+  425 photo 1285x1984 (King1893NYC) pg713 WALL STREET, SOUTH SIDE, FROM WILLIAM TO NASSAU STREETS | 1893date Q | Public domain
+  426 photo 1281x1947 (King1893NYC) pg715 MECHANICS' NATIONAL BANK. 31 AND 33 WALL STREET, BETWEE | 1893date Q | Public domain
+  427 photo 987x1186 (King1893NYC) pg718 BANK OF AMERICA. WALL STREET, NORTHWEST CORNER OF WILLI | 1893date Q | Public domain
+  428 photo 1287x1958 (King1893NYC) pg719 NATIONAL CITY BANK OF NEW YORK. 52 WALL STREET, NORTH S | 1893date Q | Public domain
+  429 photo 1283x1956 (King1893NYC) pg723 GALLATIN NATIONAL BANK. 38 WALL STREET, BETWEEN NASSAU  | 1893date Q | Public domain
+  430 photo 1285x1974 (King1893NYC) pg731 NATIONAL BANK OF THE REPUBLIC. UNITED BANK BUILDING, WA | 1893date Q | Public domain
+  431 photo 1297x1948 (King1893NYC) pg 765 UNITED-STATES TRUST COMPANY OF NEW-YORK. 46 AND 47 WAL | 1893date Q | Public domain
+  432 photo 1283x1975 (King1893NYC) pg763 NEW-YORK LIFE-INSURANCE & TRUST CO. 52 WALL STREET, NOR | 1893date Q | Public domain
+  433 photo 1289x1932 (King1893NYC) pg769 CENTRAL TRUST COMPANY OF NEW YORK. 5TH WALL STREET, OPP | 1893date Q | Public domain
+  434 photo 620x1886 (King1893NYC) pg770 Metropolitan Trust Co., 37 Wallstreet.jpg | 1893date Q | Public domain
+  435 photo 996x1542 (King1893NYC) pg780 SEAMEN'S BANK FOR SAVINGS, WALL AND PEARL STREETS.jpg | 1893date Q | Public domain
+  436 photo 1297x1963 (King1893NYC) pg829 MILLS BUILDING. BROAD STREET, WALL STREET AND EXCHANGE  | 1893date Q | Public domain
+  437 photo 1293x1971 (King1893NYC) pg848 MORTIMER BUILDING. WALL STREET, SOUTH SIDE, CORNER OF N | 1893date Q | Public domain
+  438 photo 1287x1944 (King1893NYC) pg717 BANK OF AMERICA. WALL STREET, NORTHWEST CORNER OF WILLI | 1893date Q | Public domain
+  439 photo 758x938 (King1893NYC) pg762 CORNER-STONE OF UNITED-STATES BRANCH BANK, IN DIRECTORS | 1893date Q | Public domain
+  440 photo 1289x1122 (King1893NYC) pg698 WALL STREET, NORTH SIDE, NEAR WILLIAM STREET, IN 1860.j | 1893date Q | Public domain
+  441 photo 1141x1207 36-HOUSE OF GEN JOHN LAMB IN WALL STREET.jpg | 2014-07-25 | Public domain
+  442 photo 5866x4235 10th Calvary marching in parade on Wall St., New York LCCN2014684063.jpg | 2018-03-30 | Public domain
+  443 photo 3825x3844 17 William England - Wall Street, New York.jpg | Taken in 1 | Public domain
+  444 photo 809x1804 (King1893NYC) pg848 MORTIMER BUILDING. WALL STREET, SOUTH SIDE, CORNER OF N | 1893date Q | Public domain
+## San Francisco 61
+  15 portrait 2048x1200 San Francisco from the Marin Headlands in March 2019.jpg | Taken on 3 | CC BY-SA 4.0
+  20 flag 1024x683 Flag of San Francisco, California.svg | Originally | Public domain
+  462 photo 3636x2124 2009-0723-TheOffice.jpg | 2009-07-23 | CC BY 3.0
+  463 photo 1167x852 "The Gardener" San Francisco 2008.jpg | 2008-07-07 | CC BY 2.0
+  464 photo 4608x3456 2015-17 views of San Francisco.jpg | Taken on 7 | CC BY-SA 3.0
+  465 photo 4608x3456 2015-19 views of San Francisco.jpg | Taken on 7 | CC BY-SA 3.0
+  466 photo 2048x1343 17 31 152 beach.jpg | 2017-10-09 | CC BY-SA 4.0
+  467 photo 2384x1590 Alone or not? (23262134533).jpg | 2011-11-18 | CC BY 2.0
+  468 photo 5568x3712 181004-N-LN093-0201 (31245965978).jpg | 2018-10-04 | CC BY-SA 2.0
+  469 photo 5366x3516 181004-N-LN093-0124 (44399440494).jpg | 2018-10-04 | CC BY-SA 2.0
+  470 photo 4023x3260 1256 - early 50's.jpg | 2021-11-24 | CC BY-SA 4.0
+  471 photo 2500x1732 1256 in the 1920's.jpg | 2021-11-24 | CC BY-SA 4.0
+  472 photo 2500x1845 1256 in the 1930's.jpg | 2021-11-24 | CC BY-SA 4.0
+  473 photo 4420x3031 1256 rear corner+Neighbors.jpg | 2021-11-24 | CC BY-SA 4.0
+  474 photo 5184x3456 At San Francisco 2012 001.jpg | 2012-07-31 | CC BY-SA 4.0
+  475 photo 2966x5183 At San Francisco 2012 002.jpg | 2012-08-04 | CC BY-SA 4.0
+  476 photo 3456x5184 At San Francisco 2012 003.jpg | 2012-08-04 | CC BY-SA 4.0
+  477 photo 3456x5184 At San Francisco 2012 005.jpg | 2012-08-04 | CC BY-SA 4.0
+  478 photo 5184x3456 At San Francisco 2012 006.jpg | 2012-08-04 | CC BY-SA 4.0
+  479 photo 5184x3456 At San Francisco 2012 007.jpg | 2012-08-04 | CC BY-SA 4.0
+  480 photo 5184x3456 At San Francisco 2012 008.jpg | 2012-08-04 | CC BY-SA 4.0
+  481 photo 5184x3456 At San Francisco 2012 009.jpg | 2012-08-04 | CC BY-SA 4.0
+  482 photo 5184x3456 At San Francisco 2012 010.jpg | 2012-08-04 | CC BY-SA 4.0
+  483 photo 5184x3456 At San Francisco 2012 011.jpg | 2012-08-04 | CC BY-SA 4.0
+  484 photo 5184x3456 At San Francisco 2012 012.jpg | 2012-08-04 | CC BY-SA 4.0
+  485 photo 5184x3456 At San Francisco 2012 013.jpg | 2012-08-04 | CC BY-SA 4.0
+  486 photo 5184x3456 At San Francisco 2012 014.jpg | 2012-08-04 | CC BY-SA 4.0
+  487 photo 3456x5184 At San Francisco 2012 015.jpg | 2012-08-04 | CC BY-SA 4.0
+  488 photo 5184x3456 At San Francisco 2012 016.jpg | 2012-08-04 | CC BY-SA 4.0
+  489 photo 5184x3456 At San Francisco 2012 027.jpg | 2012-08-04 | CC BY-SA 4.0
+## ? 282
+  521 photo 3000x3000 GPT-4.png | 2023-04-03 | Public domain
+  522 photo 1024x1536 What Wikipedia is ChatGPT Hebrew.png | 2025-04-15 | Public domain
+  523 photo 993x676 Screenshot of info about escape sequence.jpg | 2025-05-05 | Public domain
+  524 photo 1024x1536 Prince of Wikipedia images generated by ChatGPT.png | 2025-05-15 | Public domain
+  525 photo 1536x1024 Illustration relationship WP-WD-Commons ChatGPT Image.png | 2025-10-09 | Public domain
+  526 photo 1254x1254 ChatGPT Image 23 de mai. de 2026, 14 04 16.png | 2026-05-23 | CC0
+  527 photo 1254x1254 ChatGPT Image Jul 16, 2026, 06 58 21 PM.png | 2026-07-16 | CC BY-SA 4.0
+  528 photo 1536x1024 AI takeover.png | 2026-09-29 | Public domain
+  529 photo 2115x743 Telcel BellSouth - reconstrucción azul sobre blanco.png | 2026-11-09 | Public domain
+  530 photo 1584x1584 GPU NVidia NV40 6800GT AGP.jpg | 2009-05-07 | CC BY-SA 3.0
+  531 photo 2018x2007 GPU NVidia G71 PCIe.jpg | 2009-08-19 | CC BY-SA 3.0
+  532 photo 1790x1690 Nvidia GeForce2 MX GPU.jpg | 2010-08-20 | Public domain
+  533 photo 2048x1216 GPU NVIDIA NV45 ES GPU.jpg | 2011-05-26 | Public domain
+  534 photo 2048x1216 NVIDIA G80 GPU Core.jpg | 2011-07-23 | Public domain
+  535 photo 2048x1536 Nvidia G92-270-A2 GPU Geforce 9800GT.jpg | 2012-10-01 | CC BY-SA 3.0
+  536 photo 1536x2048 Tesla-NVIDIA GPU cluster (3706444821).jpg | 2009-07-08 | CC BY 2.0
+  537 photo 2048x1536 Tesla NVIDIA GPU cluster (3707257190).jpg | 2009-07-08 | CC BY 2.0
+  538 photo 1453x1453 GPU NVIDIA NF-430-N-A3.jpg | 2020-04-04 | CC BY-SA 4.0
+  539 photo 4032x2268 NVIDIA G94 GPU 9600 GT.jpg | 2020-12-09 | CC BY-SA 4.0
+  540 photo 3840x2160 Client Project Hashcat Testing With an AMD Epyc Supermicro Nvidia GPU Serve | 2024-01-17 | CC BY 3.0
+  541 photo 3840x2160 Client Project Hashcat Testing With an AMD Epyc Supermicro Nvidia GPU Serve | 2024-01-17 | CC BY 3.0
+  542 photo 3840x2160 Client Project Hashcat Testing With an AMD Epyc Supermicro Nvidia GPU Serve | 2024-01-17 | CC BY 3.0
+  543 photo 3840x2160 Client Project Hashcat Testing With an AMD Epyc Supermicro Nvidia GPU Serve | 2024-01-17 | CC BY 3.0
+  544 photo 3840x2160 Client Project Hashcat Testing With an AMD Epyc Supermicro Nvidia GPU Serve | 2024-01-17 | CC BY 3.0
+  545 photo 3840x2160 Client Project Hashcat Testing With an AMD Epyc Supermicro Nvidia GPU Serve | 2024-01-17 | CC BY 3.0
+  546 photo 3840x2160 Client Project Hashcat Testing With an AMD Epyc Supermicro Nvidia GPU Serve | 2024-01-17 | CC BY 3.0
+  547 photo 3456x2304 NVIDIA GPU reflow.jpg | 2015-03-06 | CC BY-SA 2.0
+  548 photo 4032x2268 NVIDIA-GPU GM107-400A-2.jpg | 2018-11-18 | CC BY 2.0
+  549 photo 3039x2178 Nvidia-GPU and passive cooled VRAM.jpg | 2006-06-11 | CC BY-SA 2.0
+  550 photo 4000x2250 NVIDIA GPU workstation 2.webp | 2025-02-19 | CC0
