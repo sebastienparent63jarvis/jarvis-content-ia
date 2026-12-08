@@ -1,0 +1,275 @@
+01 0 1.4 Dimanche six décembre,
+01 1 1.5 quelques minutes avant minuit,
+01 2 1.8 un ancien chef d'état-major israélien
+01 3 1.5 annonce qu'il a réuni assez de soutiens
+01 4 0.7 pour gouverner.
+01 5 1.8 Il s'appelle Gadi Eisenkot.
+01 6 1.7 Et s'il passe le vote de la Knesset cette
+01 7 2.3 semaine, Benyamin Netanyahou quittera le
+01 8 1.8 pouvoir, après dix-neuf ans passés au
+01 9 1.4 poste de Premier ministre.
+02 0 2.3 Alors, Israël tourne-t-il vraiment la page
+02 1 1.7 Netanyahou ? Aujourd'hui,
+02 2 0.9 on reprend les faits,
+02 3 1.5 on remonte le temps pour comprendre ce
+02 4 2.4 qu'Israël veut et ce qu'il craint depuis
+02 5 2.1 sa création, et on regarde ce qui peut se
+02 6 1.6 passer dans les prochains jours.
+03 0 2.4 Reprenons. Le vingt-sept octobre,
+03 1 1.7 les Israéliens votent pour élire leurs
+03 2 1.0 cent vingt députés.
+03 3 2.0 Pour gouverner, il faut une majorité de
+03 4 1.1 soixante et un sièges.
+03 5 0.9 Personne ne l'atteint.
+03 6 1.2 Selon Al Jazeera,
+03 7 1.5 le bloc de Netanyahou obtient
+03 8 1.1 cinquante-trois sièges,
+03 9 1.5 celui d'Eisenkot quarante-huit,
+03 10 1.6 et les partis arabes dix-neuf.
+04 0 0.9 Le huit novembre,
+04 1 2.4 le président Isaac Herzog confie pourtant
+04 2 2.2 la première tentative à Gadi Eisenkot.
+04 3 1.9 Soixante-sept députés l'ont recommandé,
+04 4 1.7 contre quarante-six pour Netanyahou.
+04 5 2.0 Eisenkot a quatre semaines pour bâtir une
+04 6 2.0 coalition. Et il choisit de ne pas
+04 7 1.3 demander de prolongation.
+05 0 1.6 Son parti s'appelle Yashar.
+05 1 2.0 Il est passé de vingt et un à vingt-sept
+05 2 1.8 sièges, après le ralliement de six
+05 3 1.6 députés venus du parti de l'ancien
+05 4 1.7 Premier ministre Naftali Bennett.
+05 5 1.8 Autour de lui, trois alliés :
+05 6 2.1 Yesh Atid, Les Démocrates,
+05 7 1.2 et Israël Beytenou.
+05 8 2.0 Au total, quarante-sept députés,
+05 9 1.3 selon le Times of Israel.
+05 10 1.2 Loin des soixante et un.
+06 0 1.2 Alors comment gouverner ?
+06 1 1.7 Avec un gouvernement minoritaire.
+06 2 2.2 En Israël, un gouvernement n'a pas besoin
+06 3 1.9 de soixante et une voix pour être investi
+06 4 1.9 : il lui faut simplement plus de oui que
+06 5 2.4 de non. Le parti arabe Ra'am,
+06 6 2.1 huit sièges, devrait voter pour,
+06 7 0.9 depuis l'extérieur.
+06 8 1.0 La Liste unifiée,
+06 9 2.2 onze sièges, devrait s'abstenir.
+07 0 1.6 Netanyahou, lui,
+07 1 0.8 refuse de céder.
+07 2 1.8 Il avait proposé une rotation au poste de
+07 3 1.6 Premier ministre et une commission
+07 4 2.7 d'enquête. Eisenkot a refusé les deux.
+07 5 1.5 Sa réponse sur le réseau X :
+07 6 1.1 « On ne démissionne pas,
+07 7 3.1 on se bat. » Le Likoud dénonce un
+07 8 1.7 gouvernement contrôlé par des partenaires
+07 9 2.6 qu'il qualifie d'« ennemis de l'État ».
+08 0 2.5 Lundi, le ministre de la Défense sortant,
+08 1 1.9 Israël Katz, va plus loin.
+08 2 2.1 Selon lui, Eisenkot s'est précipité pour
+08 3 1.9 annoncer son gouvernement afin d'empêcher
+08 4 2.2 une frappe conjointe israélo-américaine
+08 5 2.8 contre l'Iran. Le parti Yashar répond :
+08 6 1.0 « Le ministre ment.
+08 7 2.3 » Et la présidence dément les propos qui
+08 8 0.7 lui sont prêtés.
+08 9 1.6 Pour comprendre pourquoi l'Iran s'invite
+08 10 1.0 jusque dans ce débat,
+08 11 1.1 il faut remonter loin.
+09 0 1.6 Quatorze mai mille neuf cent
+09 1 2.6 quarante-huit. David Ben Gourion proclame
+09 2 1.5 l'État d'Israël à Tel-Aviv.
+09 3 0.9 Dès le lendemain,
+09 4 1.5 les armées de plusieurs pays arabes
+09 5 1.3 voisins entrent en guerre.
+09 6 1.4 Le nouvel État n'a ni profondeur
+09 7 2.1 stratégique, ni frontières reconnues.
+09 8 1.7 Une idée s'impose pour des décennies :
+09 9 1.3 la sécurité d'abord.
+10 0 1.8 Juin mille neuf cent soixante-sept.
+10 1 2.5 En six jours, Israël prend la Cisjordanie,
+10 2 2.2 Jérusalem-Est, la bande de Gaza,
+10 3 1.9 le plateau du Golan et le Sinaï.
+10 4 2.1 Octobre mille neuf cent soixante-treize :
+10 5 1.0 la guerre du Kippour,
+10 6 1.8 une attaque surprise de l'Égypte et de la
+10 7 2.1 Syrie. Le pays tient,
+10 8 1.2 mais il en garde une leçon :
+10 9 1.9 ne jamais être pris au dépourvu.
+11 0 1.8 Mille neuf cent soixante-dix-neuf change
+11 1 2.9 tout. En mars, Israël signe la paix avec
+11 2 1.7 l'Égypte, son plus grand voisin.
+11 3 0.9 Mais la même année,
+11 4 2.3 en Iran, la révolution islamique renverse
+11 5 2.1 le Chah, un allié discret d'Israël.
+11 6 2.0 Téhéran devient l'adversaire principal.
+11 7 2.0 Et il va s'appuyer sur des alliés armés :
+11 8 1.3 le Hezbollah au Liban,
+11 9 1.3 puis le Hamas à Gaza,
+11 10 2.6 et plus tard les Houthis au Yémen.
+12 0 2.0 Mille neuf cent quatre-vingt-treize :
+12 1 1.0 les accords d'Oslo,
+12 2 2.0 et une poignée de main entre Yitzhak Rabin
+12 3 2.3 et Yasser Arafat à la Maison-Blanche.
+12 4 2.0 L'espoir d'un État palestinien à côté
+12 5 2.6 d'Israël. Mais le quatre novembre mille
+12 6 1.3 neuf cent quatre-vingt-quinze,
+12 7 1.8 Rabin est assassiné par un extrémiste
+12 8 2.4 juif. Quelques mois plus tard,
+12 9 1.8 en mille neuf cent quatre-vingt-seize,
+12 10 1.4 un homme de quarante-six ans devient
+12 11 0.8 Premier ministre :
+12 12 1.6 Benyamin Netanyahou.
+13 0 1.7 Sa ligne ne variera presque pas :
+13 1 1.1 pas d'État palestinien,
+13 2 1.7 priorité à la menace iranienne.
+13 3 1.7 Revenu au pouvoir en deux mille neuf,
+13 4 1.5 il y reste douze ans d'affilée.
+13 5 0.9 En deux mille vingt,
+13 6 1.0 avec Donald Trump,
+13 7 1.8 il signe les accords d'Abraham avec les
+13 8 2.2 Émirats arabes unis et Bahreïn.
+13 9 1.5 Une paix avec des pays arabes,
+13 10 1.9 sans passer par la question palestinienne.
+14 0 1.0 Mais à l'intérieur,
+14 1 1.1 le pays se fracture.
+14 2 2.0 Netanyahou est inculpé pour corruption,
+14 3 1.7 fraude et abus de confiance,
+14 4 1.6 des accusations qu'il conteste.
+14 5 1.3 En deux mille vingt-trois,
+14 6 1.9 sa réforme de la justice fait descendre
+14 7 1.4 des centaines de milliers d'Israéliens
+14 8 2.0 dans la rue. Et puis vient le sept
+14 9 1.6 octobre deux mille vingt-trois.
+15 0 2.4 Ce jour-là, l'attaque du Hamas fait
+15 1 1.6 environ mille deux cents victimes en
+15 2 2.2 Israël, et deux cent cinquante et une
+15 3 1.5 personnes sont enlevées vers Gaza.
+15 4 1.4 C'est la journée la plus meurtrière de
+15 5 0.8 l'histoire du pays.
+15 6 1.4 La promesse de sécurité,
+15 7 1.8 au cœur du contrat israélien depuis mille
+15 8 1.1 neuf cent quarante-huit,
+15 9 1.8 est brisée. Et depuis,
+15 10 1.4 une question revient sans cesse :
+15 11 1.7 qui en porte la responsabilité ?
+16 0 1.8 Gadi Eisenkot, lui,
+16 1 1.8 a dirigé l'armée de deux mille quinze à
+16 2 1.0 deux mille dix-neuf.
+16 3 1.2 Après le sept octobre,
+16 4 1.4 il entre au cabinet de guerre,
+16 5 2.2 puis le quitte. Il a perdu un fils,
+16 6 2.6 soldat, à Gaza, en décembre deux mille
+16 7 2.0 vingt-trois. Aujourd'hui,
+16 8 1.2 trois dossiers l'attendent.
+16 9 1.6 Le premier : l'Iran.
+17 0 2.1 Dans le Golfe, la confrontation entre les
+17 1 1.7 États-Unis et l'Iran se poursuit :
+17 2 1.9 blocus américain des ports iraniens,
+17 3 1.6 pétroliers touchés autour du détroit
+17 4 2.3 d'Ormuz. Le quatre décembre,
+17 5 1.7 Donald Trump a laissé entendre que des
+17 6 1.6 frappes de grande ampleur pourraient
+17 7 2.3 reprendre. Eisenkot ne voit pas de
+17 8 1.8 nécessité immédiate à relancer des
+17 9 0.9 frappes conjointes.
+17 10 1.6 Mais son parti assure qu'il soutiendrait
+17 11 1.7 une action commune si elle devenait
+17 12 0.8 nécessaire.
+18 0 1.1 Deuxième dossier :
+18 1 2.8 Gaza. Dans la nuit de samedi à dimanche,
+18 2 1.9 l'armée israélienne annonce avoir éliminé
+18 3 2.2 le chef de la branche armée du Hamas lors
+18 4 1.5 d'une frappe sur la ville de Gaza.
+18 5 1.0 Côté diplomatie,
+18 6 2.0 l'émissaire Nickolay Mladenov estime
+18 7 1.3 qu'une force internationale de
+18 8 2.1 stabilisation devrait entrer dans Gaza
+18 9 1.8 d'ici trente à soixante jours.
+19 0 0.9 Troisième dossier,
+19 1 1.6 le plus sensible politiquement :
+19 2 1.3 le service militaire des juifs
+19 3 1.2 ultra-orthodoxes.
+19 4 1.4 Depuis la création de l'État,
+19 5 1.7 les étudiants des écoles religieuses en
+19 6 1.3 sont largement exemptés.
+19 7 1.8 En juin deux mille vingt-quatre,
+19 8 1.6 la Cour suprême a jugé qu'ils devaient
+19 9 2.3 être appelés. Eisenkot prévient :
+19 10 1.3 « Je ne transigerai pas sur le
+19 11 1.8 renforcement immédiat de l'armée et
+19 12 1.5 l'augmentation de ses effectifs.
+19 13 0.1 »
+20 0 1.1 Et c'est là que tout se joue.
+20 1 2.1 Car le parti ultra-orthodoxe Judaïsme
+20 2 1.0 unifié de la Torah,
+20 3 2.6 sept sièges, négocie avec Eisenkot.
+20 4 1.1 Sans accord préalable,
+20 5 2.0 son président Yaakov Asher prévient que
+20 6 1.3 ses députés voteront contre.
+20 7 1.5 Les discussions portent sur des quotas
+20 8 1.3 d'enrôlement et des sanctions.
+20 9 1.5 Selon World Israel News,
+20 10 1.6 elles pourraient aboutir d'ici la fin de
+20 11 0.7 la semaine.
+21 0 2.0 Et maintenant ? Le président de la
+21 1 2.0 Knesset, Matan Kahana,
+21 2 1.6 a officiellement informé les députés
+21 3 2.2 lundi. Le vote de confiance doit avoir
+21 4 1.9 lieu d'ici le lundi quatorze décembre.
+21 5 1.4 Selon la presse israélienne,
+21 6 1.1 pas avant mercredi,
+21 7 1.1 plus probablement jeudi.
+21 8 2.2 Et jusque-là, Netanyahou reste Premier
+21 9 1.2 ministre par intérim.
+22 0 0.9 Premier scénario :
+22 1 1.1 Ra'am vote pour,
+22 2 1.4 la Liste unifiée s'abstient.
+22 3 2.2 Selon les calculs du site israélien Ynet,
+22 4 1.2 le gouvernement passe,
+22 5 1.2 cinquante-cinq voix contre
+22 6 0.7 cinquante-trois.
+22 7 2.1 Eisenkot devient Premier ministre,
+22 8 1.6 à la tête d'une coalition fragile,
+22 9 1.6 et selon le Times of Israel,
+22 10 1.5 il convoquerait de nouvelles élections
+22 11 2.1 d'ici un an si le compromis ne fait pas
+22 12 1.1 augmenter l'enrôlement des
+22 13 1.2 ultra-orthodoxes.
+23 0 1.1 Deuxième scénario :
+23 1 1.4 quelques défections suffisent.
+23 2 1.8 Si Naftali Bennett vote contre avec les
+23 3 0.9 ultra-orthodoxes,
+23 4 1.8 et que les partis arabes s'abstiennent,
+23 5 1.5 Ynet prévoit une égalité,
+23 6 1.0 quarante-sept partout.
+23 7 2.2 Et une égalité, c'est un échec.
+23 8 1.7 Le président peut alors confier la mission
+23 9 1.1 à un autre député,
+23 10 1.5 et faute d'accord au bout du compte,
+23 11 1.7 Israël retournerait aux urnes.
+24 0 0.8 Dans tous les cas,
+24 1 1.3 l'enjeu dépasse Israël.
+24 2 1.7 Un nouveau Premier ministre pèserait sur
+24 3 1.1 la guerre avec l'Iran,
+24 4 2.2 sur l'avenir de Gaza et sur la relation
+24 5 0.9 avec Washington.
+24 6 2.3 Pour Eisenkot, c'est « le moment de tirer
+24 7 0.9 le frein d'urgence ».
+24 8 0.9 Pour Netanyahou,
+24 9 1.6 c'est un gouvernement qui met le pays en
+24 10 2.3 danger. Réponse à la Knesset,
+24 11 1.0 dans quelques jours.
+25 0 2.1 Alors, Israël tourne-t-il la page
+25 1 1.8 Netanyahou ? Pas encore.
+25 2 0.9 Il manque un vote,
+25 3 1.3 et quelques voix peuvent tout faire
+25 4 1.9 basculer. Mais pour la première fois
+25 5 1.4 depuis deux mille vingt-deux,
+25 6 2.2 une majorité alternative est sur la table.
+25 7 1.7 Et toi, qu'en penses-tu :
+25 8 1.8 un gouvernement minoritaire peut-il tenir
+25 9 0.8 face à une guerre ?
+25 10 1.0 Dis-le en commentaire,
+25 11 1.8 et abonne-toi pour suivre la suite.

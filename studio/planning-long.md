@@ -59,3 +59,11 @@ dirigeant politique ou un État.
 - Faits : Nasdaq −2,37 %, Nvidia −7,81 % (138,81 $), CoreWeave et Nebius > −8 %, Kospi −5 %, SoftBank ≈ −7 % (Yahoo Finance, TNW) ; FT du 01/12 : levée ramenée de 30 à 20 Md$ max., valorisation visée 1 250 Md$ (contre ≥ 1 400), IPO repoussée au S1 2027, perte d'exploitation ≈ 13,5 Md$ au dernier trimestre (Anthropic 567 M$), prévisions 35 Md$ (2026) → 105 Md$ (2027) ; 45 Md$ de trésorerie brûlée en 2026 (The Information).
 - Retour en arrière : histoire d'OpenAI (association 2015, départ de Musk 2018, filiale 2019 + Microsoft, ChatGPT 30/11/2022, renvoi d'Altman 17/11/2023, procès Musk 2024, Stargate 01/2025, société à but lucratif 10/2025).
 - **Produit le 06/12 au matin** : 470 s de voix, 131 plans, temps D 33 % / V 33 % / P 28 % / C 6 % (rendu v2).
+
+## Semaine du 7 décembre 2026
+### Mardi 08/12 — 18:00 — GÉOPOLITIQUE (aucun sujet prévu : choisi le 08/12 au matin)
+**Après 19 ans, Israël tourne-t-il la page Netanyahou ?** (slug `israel-eisenkot`)
+- Pourquoi ce sujet : le fait dominant de la semaine (guerre États-Unis–Iran, Ormuz) a déjà été traité les 26/11 et 03/12 sous l'angle énergie ; l'annonce par Gadi Eisenkot, le 06/12 peu avant minuit, d'un gouvernement minoritaire qui écarterait Netanyahou est le fait géopolitique neuf le plus fort.
+- Faits : élections du 27/10 (bloc Netanyahou 53, bloc Eisenkot 48, partis arabes 19 — Al Jazeera) ; mandat confié le 08/11 (67 recommandations contre 46) ; Yashar 21 → 27 sièges ; coalition de 47 (ToI) ; Ra'am (8) pour depuis l'extérieur, Liste unifiée (11) abstention ; vote de confiance d'ici le 14/12, pas avant mercredi ; accusation d'Israël Katz (frappe sur l'Iran) démentie ; négociation avec Judaïsme unifié de la Torah (7) ; scénarios Ynet 55-53 / 47-47.
+- Retour en arrière : Israël 1948 → 2023 (doctrine de sécurité, 1967, 1973, 1979 Égypte et révolution iranienne, Oslo, Rabin, Netanyahou 1996, accords d'Abraham, réforme de la justice, 7 octobre).
+- **Produit le 08/12 au matin** : 508 s de voix, 120 plans, temps D 35 % / P 28 % / V 28 % / C 9 %.
