@@ -1,0 +1,842 @@
+a0 | Kevin Warsh | Official portrait of Kevin M. Warsh (cropped)2.jpg | Public domain | 2231x2892 | wikidata:Q6397725
+a1 | Christine Lagarde | Lagarde, Christine (official portrait 2011).jpg | Public domain | 1200x1541 | wikidata:Q484605
+a2 | European Central Bank | Europäische Zentralbank Frankfurt.jpg | CC BY-SA 3.0 de | 6844x5276 | wikidata:Q8901
+a3 | Eurostat | Stadtteilzentrum Kirchberg, rue Alphonse Weicker - 2006.jpg | CC BY-SA 3.0 | 1800x1278 | wikidata:Q217659
+a4 | OPEC | Wien - OPEC-Zentrale (a).JPG | CC BY-SA 4.0 | 4150x3173 | wikidata:Q7795
+a5 | Marriner S. Eccles Federal Reserve Board Building | Eccles Building (26088200676).jpg | Public domain | 3000x2041 | wikidata:Q5332198
+a6 | White House | WHUD Tower 1.jpg | CC BY-SA 4.0 | 2283x3394 | wikidata:Q2787872
+a7 | Eurotower | Eurotower mit Euro-Skulptur.jpg | CC BY-SA 3.0 de | 4428x7540 | wikidata:Q198046
+a8 | United States Capitol | United States Capitol west front edit2.jpg | Public domain | 2953x1529 | wikidata:Q54109
+a9 | Strait of Hormuz | تابش آفتاب از بین ابرها - panoramio.jpg | CC BY 3.0 | 1024x768 | wikidata:Q79883
+a10 | Tehran | North of tehran.jpg | CC BY-SA 4.0 | 14678x5804 | wikidata:Q3616
+a11 | Tehran | Flag of Tehran.svg | Public domain | 1323x756 | wikidata:Q3616
+a12 | European Central Bank | Eurozone interest rates.png | CC BY 3.0 | 1195x814 | cat:European Central Bank
+a13 | European Central Bank | Eurosystem balance sheet total.png | Public domain | 970x604 | cat:European Central Bank
+a14 | European Central Bank | ECB deposit facility.png | CC BY-SA 3.0 | 3508x2480 | cat:European Central Bank
+a15 | European Central Bank | Current accounts at the ECB.png | CC BY-SA 3.0 | 3248x2170 | cat:European Central Bank
+a16 | European Central Bank | BilanBCE 2012 07.png | CC BY-SA 3.0 | 1103x724 | cat:European Central Bank
+a17 | European Central Bank | Eurozone M3 money supply.png | CC BY-SA 3.0 | 3508x2480 | cat:European Central Bank
+a18 | European Central Bank | Blockupy 2013 Schutz EZB4.jpg | CC0 | 4000x3000 | cat:European Central Bank
+a19 | European Central Bank | Frank Moss, Kongress, Warschau, 2013.jpg | CC BY-SA 3.0 | 3840x5760 | cat:European Central Bank
+a20 | European Central Bank | Euro Run game.webm | CC BY 3.0 | 1920x1080 | cat:European Central Bank
+a21 | European Central Bank | Financial Stability Review, May 2017 - Interview Vítor Constâncio | CC BY 3.0 | 1920x1080 | cat:European Central Bank
+a22 | European Central Bank | 2021 Hochbetrieb auf der Skaterbahn im Hafenpark.jpg | CC BY-SA 4.0 | 6048x4024 | cat:European Central Bank
+a23 | European Central Bank | Emi Nakamura, presenting, European Central Bank (September 2017). | CC BY 3.0 | 750x1000 | cat:European Central Bank
+a24 | European Central Bank | 20181031—Harald Uhlig, ECB Monetary Policy Conference, European C | CC BY 3.0 | 820x1230 | cat:European Central Bank
+a25 | European Central Bank | European Central Bank building, Frankfurt.jpg | CC BY 4.0 | 2100x3601 | cat:European Central Bank
+a26 | European Central Bank | Euro Monetary Policy.webp | CC0 | 5242x2382 | cat:European Central Bank
+a27 | European Central Bank | Base et masse monétaires de la Zone Euro - 2022 10 21.png | CC BY-SA 4.0 | 1920x1080 | cat:European Central Bank
+a28 | European Central Bank | European Central Bank Frankfurt Germany 18 Feb 2023 2.jpg | CC BY-SA 4.0 | 4063x6000 | cat:European Central Bank
+a29 | European Central Bank | European Central Bank Frankfurt Germany 18 Feb 2023.jpg | CC BY-SA 4.0 | 6400x4271 | cat:European Central Bank
+a30 | European Central Bank | EZB and sculpture.jpg | CC BY-SA 4.0 | 4000x3000 | cat:European Central Bank
+a31 | European Central Bank | Dienstwagen der Europäischen Zentralbank (EZB) mit Diplomatenkenn | CC BY-SA 4.0 | 3024x4032 | cat:European Central Bank
+a32 | European Central Bank | EZB Zinssätze 2024-02-28 223736.png | CC BY-SA 4.0 | 924x636 | cat:European Central Bank
+a33 | European Central Bank | EZB, Frankfurt, from northeast.jpg | CC0 | 4000x3000 | cat:European Central Bank
+a34 | European Central Bank | EZB, Frankfurt, from east.jpg | CC0 | 4000x3000 | cat:European Central Bank
+a35 | European Central Bank | EZB, Frankfurt, from south.jpg | CC0 | 4000x3000 | cat:European Central Bank
+a36 | European Central Bank | ECB Forum on Central Banking.jpg | CC BY-SA 4.0 | 1023x681 | cat:European Central Bank
+a37 | European Central Bank | European Central Bank - Frankfurt - Germany - March 8th 2026.jpg | CC BY-SA 4.0 | 3823x5976 | cat:European Central Bank
+a38 | European Central Bank | LeitzinsenFR.png | CC BY-SA 2.5 | 1370x900 | cat:European Central Bank
+a39 | European Central Bank | Long term interest rates.png | CC BY-SA 3.0 | 838x943 | cat:European Central Bank
+a40 | European Central Bank | Langfristige Zinssätze.png | CC BY-SA 3.0 | 836x934 | cat:European Central Bank
+a41 | European Central Bank | Langfristige Zinssätze (Eurozone).png | CC BY-SA 3.0 | 588x921 | cat:European Central Bank
+a42 | European Central Bank | Long-term interest rates (eurozone).png | CC BY-SA 3.0 | 836x1018 | cat:European Central Bank
+a43 | European Central Bank | Leitzinsen.png | CC BY-SA 4.0 | 977x631 | cat:European Central Bank
+a44 | European Central Bank | LeitzinsenEngl.png | CC BY-SA 4.0 | 977x631 | cat:European Central Bank
+a45 | European Central Bank | Long-term interest rates (eurozone)-ar.png | CC BY-SA 3.0 | 865x1052 | cat:European Central Bank
+a46 | European Central Bank | Laura Veldkamp, presenting, European Central Bank (September 2017 | CC BY 3.0 | 2880x1619 | cat:European Central Bank
+a47 | European Central Bank | Giuseppe Penone "Gravity and Growth" in front of ECB Tower.jpg | CC BY 4.0 | 3024x4032 | cat:European Central Bank
+a48 | European Central Bank | Main from Holbeinsteg Frankfurt.jpg | CC BY-SA 4.0 | 4000x3000 | cat:European Central Bank
+a49 | Federal Reserve | Federal Reserve Police car.jpg | CC BY-SA 4.0 | 3613x2145 | cat:Federal Reserve
+a50 | Federal Reserve | EXCRESNS.png | Public domain | 1200x720 | cat:Federal Reserve
+a51 | Federal Reserve | FED total assets.jpg | CC BY-SA 4.0 | 1313x649 | cat:Federal Reserve
+a52 | Federal Reserve | US-QE-COVID19.png | CC BY-SA 4.0 | 1392x774 | cat:Federal Reserve
+a53 | Federal Reserve | US Federal Reserve Assets.png | Public domain | 2034x617 | cat:Federal Reserve
+a54 | Federal Reserve | FFR treasuries.webp | Public domain | 1464x576 | cat:Federal Reserve
+a55 | Federal Reserve | Federal Reserve System.jpg | CC BY-SA 4.0 | 2705x2065 | cat:Federal Reserve
+a56 | Federal Reserve | Federal reserve assets held.webp | CC0 | 4282x801 | cat:Federal Reserve
+a57 | Federal Reserve | Federal Reserve Remittences to the Treasury.webp | CC0 | 1647x577 | cat:Federal Reserve
+a58 | Federal Reserve | Federal Reserve Police Patch 2.jpg | Public domain | 1000x1000 | cat:Federal Reserve
+a59 | Federal Reserve | Federal Reserve Banks.png | Public domain | 2380x1366 | cat:Federal Reserve
+a60 | Federal Reserve | US CPI Motor Vehicle Insurance January 2019 to May 2024.png | CC0 | 1502x902 | cat:Federal Reserve
+a61 | Federal Reserve | The Federal Reserve - Washington DC.jpg | CC BY 2.0 | 9504x6336 | cat:Federal Reserve
+a62 | Federal Reserve | Federal Funds Rate vs 1 Month Treasury Bill.webp | Public domain | 3217x1383 | cat:Federal Reserve
+a63 | Federal Reserve | Federal Reserve Discount Rate during the Great Depression era.web | CC0 | 3487x1890 | cat:Federal Reserve
+a64 | Federal Reserve | The Fed - Albert Fattal (Artificial Intelligence and Blockchain)  | CC0 | 1144x1431 | cat:Federal Reserve
+a65 | Federal Reserve | ASSA 2026 - Anil Kashyap, Athanasios Orphanides, Loretta Mester,  | CC BY-SA 4.0 | 6000x3376 | cat:Federal Reserve
+a66 | Federal Reserve | ASSA 2026 - David Romer 01.jpg | CC BY-SA 4.0 | 3376x6000 | cat:Federal Reserve
+a67 | Federal Reserve | ASSA 2026 - David Romer 01 (cropped).jpg | CC BY-SA 4.0 | 2051x3065 | cat:Federal Reserve
+a68 | Federal Reserve | ASSA 2026 - Janet Yellen 24.jpg | CC BY-SA 4.0 | 3376x6000 | cat:Federal Reserve
+a69 | Federal Reserve | ASSA 2026 - Janet Yellen 22.jpg | CC BY-SA 4.0 | 3376x6000 | cat:Federal Reserve
+a70 | Federal Reserve | ASSA 2026 - Janet Yellen 23.jpg | CC BY-SA 4.0 | 3376x6000 | cat:Federal Reserve
+a71 | Federal Reserve | ASSA 2026 - Janet Yellen 25.jpg | CC BY-SA 4.0 | 6000x3376 | cat:Federal Reserve
+a72 | Federal Reserve | Andrew Brimmer Swearing In.jpg | Public domain | 3558x5286 | cat:Federal Reserve
+a73 | Federal Reserve | D811705 (25741302902).jpg | Public domain | 1614x1077 | cat:Federal Reserve
+a74 | Federal Reserve | CY BR BM 031915 4997b2 (16872100312).jpg | Public domain | 1863x1512 | cat:Federal Reserve
+a75 | Federal Reserve | BDM FRS BDC ALL cent grp 121613 0527 02820 (14083677104).jpg | Public domain | 3000x2100 | cat:Federal Reserve
+a76 | Federal Reserve | CB BM 070213 BR 272 (9194507322).jpg | Public domain | 4928x3280 | cat:Federal Reserve
+a77 | Federal Reserve | CB BM 070213 199 (9191713379).jpg | Public domain | 4928x3280 | cat:Federal Reserve
+a78 | Federal Reserve | CB BM 121412 mahar BR 5015 (8549580872).jpg | Public domain | 5212x3468 | cat:Federal Reserve
+a79 | Federal Reserve | Cb BM 121412 BR 5667 (8549576612).jpg | Public domain | 4928x3280 | cat:Federal Reserve
+a80 | Federal Reserve | CB BM 121412 BR 5710 (8549576062).jpg | Public domain | 4928x3280 | cat:Federal Reserve
+a81 | Federal Reserve | CB Open Board Mtg 120113-9677 (11357316983).jpg | Public domain | 3618x2240 | cat:Federal Reserve
+a82 | Federal Reserve | CB 080712 BR 6341 (8548475089).jpg | Public domain | 4896x3264 | cat:Federal Reserve
+a83 | Federal Reserve | CB 093010 BR 0032 (8548498853).jpg | Public domain | 4288x2848 | cat:Federal Reserve
+a84 | Federal Reserve | Board Discusses Proposed Rules on net stable funding ratio.jpg | Public domain | 5568x3712 | cat:Federal Reserve
+a85 | Federal Reserve | 2015-11-30 - Federal Reserve Open Board Meeting.webm | Public domain | 1280x720 | cat:Federal Reserve
+a86 | Federal Reserve | Andrew Brimmer Swearing In (cropped).jpg | Public domain | 827x1235 | cat:Federal Reserve
+a87 | Federal Reserve | CUNNINGHAM, E.H. HONORABLE LCCN2016858814.jpg | Public domain | 8156x10262 | cat:Federal Reserve
+a88 | Federal Reserve | BDM ALL cent grp 121613 0518 02819 (14083677154).jpg | Public domain | 3000x2100 | cat:Federal Reserve
+a89 | Federal Reserve | A7R00767pw (48877043727).jpg | Public domain | 1200x800 | cat:Federal Reserve
+a90 | Marriner S. Eccles Federal Reserve Board Building | Eagle statue - Eccles Building.jpg | CC BY 2.0 | 1857x1309 | cat:Eccles Building
+a91 | Marriner S. Eccles Federal Reserve Board Building | CB Walk 013114 BKL 2453 (12241509395).jpg | Public domain | 3000x1996 | cat:Eccles Building
+a92 | Marriner S. Eccles Federal Reserve Board Building | CB farewell 013014 BKL 1178 (12241691493).jpg | Public domain | 4000x2670 | cat:Eccles Building
+a93 | Marriner S. Eccles Federal Reserve Board Building | EA 033105 AT 1191 (26114334815).jpg | Public domain | 3000x1955 | cat:Eccles Building
+a94 | Marriner S. Eccles Federal Reserve Board Building | Ea 06 (26021684772).jpg | Public domain | 3000x2400 | cat:Eccles Building
+a95 | Marriner S. Eccles Federal Reserve Board Building | EA 092110 EC 0122 (26114201185).jpg | Public domain | 3000x1993 | cat:Eccles Building
+a96 | Marriner S. Eccles Federal Reserve Board Building | EA AT 042011 EC 5730 (25511720803).jpg | Public domain | 3000x1996 | cat:Eccles Building
+a97 | Marriner S. Eccles Federal Reserve Board Building | EA 091807 EC 1268 (26114164095).jpg | Public domain | 2000x3000 | cat:Eccles Building
+a98 | Marriner S. Eccles Federal Reserve Board Building | AT 042011 EC 5732 (26114329815).jpg | Public domain | 3000x1996 | cat:Eccles Building
+a99 | Marriner S. Eccles Federal Reserve Board Building | CY swear 020314 5942 (12288841344).jpg | Public domain | 5000x3328 | cat:Eccles Building
+a100 | Marriner S. Eccles Federal Reserve Board Building | CB PC 091813-0139 (9842048315).jpg | Public domain | 2500x1664 | cat:Eccles Building
+a101 | Marriner S. Eccles Federal Reserve Board Building | Bernanke Briefing 2013 (9088486134).jpg | Public domain | 4928x3280 | cat:Eccles Building
+a102 | Marriner S. Eccles Federal Reserve Board Building | CB PC 032013 16066 (8577655358).jpg | Public domain | 5212x3468 | cat:Eccles Building
+a103 | Marriner S. Eccles Federal Reserve Board Building | CB PC 032013 7763 (8576554259).jpg | Public domain | 3280x4928 | cat:Eccles Building
+a104 | Marriner S. Eccles Federal Reserve Board Building | CB PC 121212 DE 5197 (8548486247).jpg | Public domain | 4928x3280 | cat:Eccles Building
+a105 | Marriner S. Eccles Federal Reserve Board Building | CB PC 121212 DE 7916 (8548485323).jpg | Public domain | 4288x2848 | cat:Eccles Building
+a106 | Marriner S. Eccles Federal Reserve Board Building | CB FC 112712 BR 1360 (8548482385).jpg | Public domain | 4928x3280 | cat:Eccles Building
+a107 | Marriner S. Eccles Federal Reserve Board Building | EA 091807 EC 1268 (8549535290).jpg | Public domain | 3328x4992 | cat:Eccles Building
+a108 | Marriner S. Eccles Federal Reserve Board Building | EA 033105 AT 1191 (8548424277).jpg | Public domain | 3008x1960 | cat:Eccles Building
+a109 | Marriner S. Eccles Federal Reserve Board Building | CB PC 091813-0079 (9842137283).jpg | Public domain | 2500x1664 | cat:Eccles Building
+a110 | Marriner S. Eccles Federal Reserve Board Building | Board Members meet on June 3 to discuss advance notes of proposed | Public domain | 7360x4912 | cat:Eccles Building
+a111 | Marriner S. Eccles Federal Reserve Board Building | Construction on new Federal Reserve building LCCN2016878668.jpg | Public domain | 10008x7752 | cat:Eccles Building
+a112 | Marriner S. Eccles Federal Reserve Board Building | Construction on new Federal Reserve building LCCN2016878669.jpg | Public domain | 10008x7752 | cat:Eccles Building
+a113 | Marriner S. Eccles Federal Reserve Board Building | Construction on new Federal Reserve building LCCN2016878670.jpg | Public domain | 10008x7752 | cat:Eccles Building
+a114 | Marriner S. Eccles Federal Reserve Board Building | Construction on new Federal Reserve building LCCN2016878671.jpg | Public domain | 10008x7752 | cat:Eccles Building
+a115 | Marriner S. Eccles Federal Reserve Board Building | Construction on new Federal Reserve building LCCN2016878672.jpg | Public domain | 10008x7752 | cat:Eccles Building
+a116 | Marriner S. Eccles Federal Reserve Board Building | Bernanke Briefing 2013 (9088486134) (cropped).jpg | Public domain | 4141x2744 | cat:Eccles Building
+a117 | Marriner S. Eccles Federal Reserve Board Building | 2018 College Fed Challenge Champions (45196072175).jpg | Public domain | 8256x5504 | cat:Eccles Building
+a118 | Marriner S. Eccles Federal Reserve Board Building | CB PC 121212 DE 7916 (8548485323) (cropped).jpg | Public domain | 1179x1517 | cat:Eccles Building
+a119 | Marriner S. Eccles Federal Reserve Board Building | 2025 construction Eccles Federal Reserve Building Washington DC 2 | CC BY 4.0 | 7409x4167 | cat:Eccles Building
+a120 | Marriner S. Eccles Federal Reserve Board Building | 2025 construction Eccles Federal Reserve Building Washington DC 2 | CC BY 4.0 | 8256x5504 | cat:Eccles Building
+a121 | Marriner S. Eccles Federal Reserve Board Building | 2025 construction Eccles Federal Reserve Building Washington DC 2 | CC BY 4.0 | 8256x5115 | cat:Eccles Building
+a122 | Marriner S. Eccles Federal Reserve Board Building | 2026 construction Eccles Federal Reserve Building Washington DC 2 | CC BY 4.0 | 8256x5504 | cat:Eccles Building
+a123 | Marriner S. Eccles Federal Reserve Board Building | Eccles Building - north side.JPG | CC BY-SA 3.0 | 3623x2048 | cat:Eccles Building
+a124 | Marriner S. Eccles Federal Reserve Board Building | Eccles Building 2013.JPG | CC BY-SA 3.0 | 4608x3456 | cat:Eccles Building
+a125 | Marriner S. Eccles Federal Reserve Board Building | Ec 31b (26021694102).jpg | Public domain | 2314x3000 | cat:Eccles Building
+a126 | Marriner S. Eccles Federal Reserve Board Building | Ec 11 (26088280186).jpg | Public domain | 3000x2398 | cat:Eccles Building
+a127 | Marriner S. Eccles Federal Reserve Board Building | Ec 05 (26114196145).jpg | Public domain | 3000x2250 | cat:Eccles Building
+a128 | Marriner S. Eccles Federal Reserve Board Building | Ec 47 (26047830881).jpg | Public domain | 3000x2400 | cat:Eccles Building
+a129 | Marriner S. Eccles Federal Reserve Board Building | Ec 58 (26114180275).jpg | Public domain | 3000x2400 | cat:Eccles Building
+a130 | Marriner S. Eccles Federal Reserve Board Building | Ec 01 (26114171195).jpg | Public domain | 2389x3000 | cat:Eccles Building
+a131 | Marriner S. Eccles Federal Reserve Board Building | Ec 103 (26021670352).jpg | Public domain | 2250x3000 | cat:Eccles Building
+a132 | Marriner S. Eccles Federal Reserve Board Building | Ec 10 (25511519513).jpg | Public domain | 3000x2397 | cat:Eccles Building
+a133 | Marriner S. Eccles Federal Reserve Board Building | Ec 37 (25511741313).jpg | Public domain | 3000x2400 | cat:Eccles Building
+a134 | Marriner S. Eccles Federal Reserve Board Building | Ec 35 (25841504020).jpg | Public domain | 3000x2013 | cat:Eccles Building
+a135 | Marriner S. Eccles Federal Reserve Board Building | Eccles Federal Reserve Board Building.jpg | CC BY-SA 4.0 | 1024x768 | cat:Eccles Building
+a136 | Marriner S. Eccles Federal Reserve Board Building | Ec 8 (26088200676) (cropped).jpg | Public domain | 2400x1633 | cat:Eccles Building
+a137 | Marriner S. Eccles Federal Reserve Board Building | Ec 05 (26114196145) (cropped).jpg | Public domain | 2400x1800 | cat:Eccles Building
+a138 | Marriner S. Eccles Federal Reserve Board Building | Eccles Building 2026a.jpg | CC BY-SA 4.0 | 6240x4160 | cat:Eccles Building
+a139 | Marriner S. Eccles Federal Reserve Board Building | Eccles Building 2026b.jpg | CC BY-SA 4.0 | 6240x4160 | cat:Eccles Building
+a140 | Marriner S. Eccles Federal Reserve Board Building | Eccles Building 2026c.jpg | CC BY-SA 4.0 | 4032x3024 | cat:Eccles Building
+a141 | White House | White House Greenway, White House Tennessee.jpg | CC BY 3.0 | 2816x2112 | cat:White House, Tennessee
+a142 | White House | White House, TN, USA - panoramio.jpg | CC BY 3.0 | 2592x1944 | cat:White House, Tennessee
+a143 | White House | White House, TN, USA - panoramio (1).jpg | CC BY 3.0 | 2592x1944 | cat:White House, Tennessee
+a144 | White House | WHITE HOUSE GREENWAY, WHITE HOUSE, TN - panoramio.jpg | CC BY 3.0 | 2048x1435 | cat:White House, Tennessee
+a145 | White House | WHITE HOUSE GREENWAY, WHITE HOUSE, TN - panoramio (1).jpg | CC BY 3.0 | 2048x1435 | cat:White House, Tennessee
+a146 | White House | WHITE HOUSE GREENWAY, WHITE HOUSE, TN - panoramio (2).jpg | CC BY 3.0 | 2048x1435 | cat:White House, Tennessee
+a147 | White House | WHITE HOUSE GREENWAY, WHITE HOUSE, TN - panoramio (3).jpg | CC BY 3.0 | 2048x1474 | cat:White House, Tennessee
+a148 | White House | WHITE HOUSE GREENWAY, WHITE HOUSE, TN - panoramio (4).jpg | CC BY 3.0 | 2048x1394 | cat:White House, Tennessee
+a149 | White House | WHITE HOUSE GREENWAY, WHITE HOUSE, TN - panoramio (5).jpg | CC BY 3.0 | 2048x1520 | cat:White House, Tennessee
+a150 | White House | WHITE HOUSE GREENWAY, WHITE HOUSE, TN - panoramio (6).jpg | CC BY 3.0 | 2048x1446 | cat:White House, Tennessee
+a151 | White House | WHITE HOUSE GREENWAY, WHITE HOUSE, TN - panoramio (7).jpg | CC BY 3.0 | 2048x1435 | cat:White House, Tennessee
+a152 | White House | WHITE HOUSE GREENWAY, WHITE HOUSE, TN - panoramio (8).jpg | CC BY 3.0 | 2048x1497 | cat:White House, Tennessee
+a153 | White House | 2016 WH FD02 0006 30x20x150.jpg | CC BY-SA 4.0 | 3000x1997 | cat:White House, Tennessee
+a154 | White House | Nashville WX Dec. 27, 2015.jpg | CC BY-SA 4.0 | 3264x2448 | cat:White House, Tennessee
+a155 | White House | WhiteHouseTN.png | CC0 | 1440x882 | cat:White House, Tennessee
+a156 | OPEC | OPEC Vienna Oct. 2006 001.jpg | CC BY-SA 3.0 | 2048x1536 | cat:OPEC
+a157 | OPEC | OPEC Vienna Oct. 2006 002.jpg | CC BY-SA 3.0 | 2048x1536 | cat:OPEC
+a158 | OPEC | Reunión de la OPEP, Kuwait, dec. 2005.jpg | CC BY-SA 3.0 | 2560x1920 | cat:OPEC
+a159 | OPEC | HPIM5130.JPG | Public domain | 1600x1200 | cat:OPEC
+a160 | OPEC | Opecrev.gif | Public domain | 1687x1310 | cat:OPEC
+a161 | OPEC | Bécs 232 (8135341918).jpg | CC BY-SA 2.0 | 1624x1221 | cat:OPEC
+a162 | OPEC | OPEC International Seminar - Vienna - 2018 (29048041268).jpg | CC BY 2.0 | 3543x2358 | cat:OPEC
+a163 | OPEC | OPEC International Seminar - Vienna - 2018 (42871442562).jpg | CC BY 2.0 | 4599x2694 | cat:OPEC
+a164 | OPEC | OPEC International Seminar - Vienna - 2018 (28051591507).jpg | CC BY 2.0 | 4640x3088 | cat:OPEC
+a165 | OPEC | OPEC International Seminar - Vienna - 2018 (29048040318).jpg | CC BY 2.0 | 4640x2282 | cat:OPEC
+a166 | OPEC | OPEC International Seminar - Vienna - 2018 (29048040508).jpg | CC BY 2.0 | 4477x2980 | cat:OPEC
+a167 | OPEC | OPEC International Seminar - Vienna - 2018 (42871442812).jpg | CC BY 2.0 | 4537x3020 | cat:OPEC
+a168 | OPEC | OPEC International Seminar - Vienna - 2018 (41110104900).jpg | CC BY 2.0 | 3784x2923 | cat:OPEC
+a169 | OPEC | Driving down the price of gas (5832947965).jpg | CC BY 2.0 | 3648x2736 | cat:OPEC
+a170 | OPEC | Opecrev.png | CC BY-SA 4.0 | 1158x899 | cat:OPEC
+a171 | OPEC | OPEP - País membres.png | CC BY-SA 4.0 | 3343x668 | cat:OPEC
+a172 | OPEC | OPEC members' net oil export revenues in 2000 through 2020 (50562 | Public domain | 1096x546 | cat:OPEC
+a173 | OPEC | 2007 032 26 Wien 001 (51102609896).jpg | CC BY-SA 2.0 | 1624x1221 | cat:OPEC
+a174 | OPEC | 2009 11 09 Wien 083 (51176063968).jpg | CC BY-SA 2.0 | 641x1224 | cat:OPEC
+a175 | OPEC | 2009 02 18 Wien 057 (51193942660).jpg | CC BY-SA 2.0 | 1624x1221 | cat:OPEC
+a176 | OPEC | 20210620 OFID Monument by Suhail al-Hindawi 02.jpg | CC BY-SA 4.0 | 2709x3612 | cat:OPEC
+a177 | OPEC | 20210620 OFID Monument by Suhail al-Hindawi 01.jpg | CC BY-SA 4.0 | 2813x3751 | cat:OPEC
+a178 | OPEC | OPEC Basket Price.webp | CC0 | 5347x1243 | cat:OPEC
+a179 | OPEC | OFID Monument Vienna International Centre 2022-08-08 01.jpg | CC0 | 8384x5612 | cat:OPEC
+a180 | OPEC | OFID Monument Vienna International Centre 2022-08-08 02.jpg | CC0 | 8384x5612 | cat:OPEC
+a181 | OPEC | Juan Pablo Pérez Alfonzo (1964).jpg | Public domain | 837x1514 | cat:OPEC
+a182 | OPEC | OPEC01.jpg | Public domain | 1024x768 | cat:OPEC
+a183 | OPEC | OPEC Vienna Oct. 2006 003.jpg | CC BY-SA 3.0 | 2048x1536 | cat:OPEC
+a184 | OPEC | OPEC Vienna Oct. 2006 004.jpg | CC BY-SA 3.0 | 2048x1536 | cat:OPEC
+a185 | OPEC | OPEC-building-02.jpg | Public domain | 2002x1146 | cat:OPEC
+a186 | OPEC | Opec Gebäude Wien Helferstorferstraße 17.jpg | CC BY-SA 3.0 | 3664x2742 | cat:OPEC
+a187 | OPEC | Wien 0885 (3187617436).jpg | CC BY-SA 2.0 | 1626x1224 | cat:OPEC
+a188 | OPEC | Wien 0887 (3186778751).jpg | CC BY-SA 2.0 | 1626x1224 | cat:OPEC
+a189 | OPEC | OPEC Headquarter Vienna.JPG | CC BY-SA 4.0 | 3888x2592 | cat:OPEC
+a190 | OPEC | Entrance OPEC Headquarter Vienna.JPG | CC BY-SA 4.0 | 3534x2452 | cat:OPEC
+a191 | OPEC | OPEC Hauptquartier - panoramio.jpg | CC BY-SA 3.0 | 2100x1575 | cat:OPEC
+a192 | OPEC | Vienna OPEC Headquarters (9812748993).jpg | CC0 | 1600x1158 | cat:OPEC
+a193 | OPEC | Wien - OPEC-Zentrale, Portal.JPG | CC BY-SA 4.0 | 4700x3134 | cat:OPEC
+a194 | OPEC | Wien - OPEC-Zentrale (b).JPG | CC BY-SA 4.0 | 3626x3985 | cat:OPEC
+a195 | OPEC | Wien - OPEC-Zentrale, Portal (b).JPG | CC BY-SA 4.0 | 4800x2869 | cat:OPEC
+a196 | OPEC | OPEC and OPEC+.png | CC0 | 6400x3224 | cat:OPEC
+a197 | Eurostat | Lebensmittelpreise-2.png | CC BY-SA 3.0 | 2053x1700 | cat:Eurostat
+a198 | Eurostat | EU-metropoles-sans-bordures.png | Public domain | 1220x1012 | cat:Eurostat
+a199 | Eurostat | Heures travaillees eurostat-FTvsPT.png | CC BY-SA 3.0 | 2000x2000 | cat:Eurostat
+a200 | Eurostat | Motorisation rate vs Economic growth in Europe.png | CC BY-SA 4.0 | 1310x790 | cat:Eurostat
+a201 | Eurostat | Dutch provinces as European countries by population.jpg | CC BY-SA 4.0 | 6273x4230 | cat:Eurostat
+a202 | Eurostat | EU-27 share of renewable energy vs 2020 target.png | CC BY 2.5 | 1903x873 | cat:Eurostat
+a203 | Eurostat | Quality of housing.jpg | CC BY 4.0 | 1414x1574 | cat:Eurostat
+a204 | Eurostat | Soil erosion risk.png | Public domain | 2855x1494 | cat:Eurostat
+a205 | Eurostat | Transports européens Flux2005.jpg | CC BY-SA 3.0 | 948x771 | cat:Eurostat
+a206 | Eurostat | EuropeanStatisticalOffice,HealthPolska2014,page1.jpg | CC0 | 2500x3504 | cat:Eurostat
+a207 | Eurostat | EuropeanStatisticalOffice,HealthPolska2014,page2.jpg | CC0 | 2500x3505 | cat:Eurostat
+a208 | Eurostat | Nominal GDP per capita, 2015 Eurostat.png | CC BY-SA 4.0 | 4235x4505 | cat:Eurostat
+a209 | Eurostat | At-risk-of-poverty rate and threshold, 2015 YB17.png | Attribution | 1005x776 | cat:Eurostat
+a210 | Eurostat | En.Wikipedia-VideoWiki-Economy of Bulgaria.webm | Public domain | 1067x600 | cat:Eurostat
+a211 | Eurostat | City and related typologies – an example for Milano.png | Attribution | 604x950 | cat:Eurostat
+a212 | United States Capitol | HINTON(1834) 1.355 Capitol of the United States, Washington.jpg | Public domain | 2666x1869 | cat:United States Capitol
+a213 | United States Capitol | AERIAL VIEW OF THE MALL, LOOKING WEST FROM THE CAPITOL TO THE WAS | Public domain | 4759x3770 | cat:United States Capitol
+a214 | United States Capitol | Capitol Building Stone Damage (15401397061).jpg | Public domain | 2500x1745 | cat:United States Capitol
+a215 | United States Capitol | Capitol Carillonneur (14115208616).jpg | Public domain | 1663x2500 | cat:United States Capitol
+a216 | United States Capitol | Capitol c.1856 (9269183487).jpg | Public domain | 2500x1439 | cat:United States Capitol
+a217 | United States Capitol | Capitol 1860s (8167281998).jpg | Public domain | 2400x2400 | cat:United States Capitol
+a218 | United States Capitol | Capitol from Monument LCCN2016821713.jpg | Public domain | 5977x4357 | cat:United States Capitol
+a219 | United States Capitol | CAPITOL YACHT CLUB LCCN2016861854.jpg | Public domain | 10050x8054 | cat:United States Capitol
+a220 | United States Capitol | CAPITOL, GROUP AT.FRONT- WOMAN; DEWALT OF PENNSYLVANIA; WOMAN; CH | Public domain | 10252x7676 | cat:United States Capitol
+a221 | United States Capitol | CAPITOL, GROUP AT. FRONT- WOMAN; DEWALT OF PA; WOMAN; CHAMP CLARK | Public domain | 10317x7651 | cat:United States Capitol
+a222 | United States Capitol | CAPITOL, U.S. PEDIMENT ON HOUSE FRONT; SCULPTURE BY PAUL BARTLETT | Public domain | 10301x7635 | cat:United States Capitol
+a223 | United States Capitol | CAPITOL, U.S. PEDIMENT ON HOUSE FRONT; SCULPTURE BY PAUL BARTLETT | Public domain | 10309x7618 | cat:United States Capitol
+a224 | United States Capitol | CAPITOL, U.S. VISITORS, ETC. 'WETS' DEMONSTRATION LCCN2016870048. | Public domain | 10334x7413 | cat:United States Capitol
+a225 | United States Capitol | CAPITOL, U.S. VISITORS, ETC. 'WETS' DEMONSTRATION LCCN2016870050. | Public domain | 10293x7397 | cat:United States Capitol
+a226 | United States Capitol | CAPITOL, U.S. VISITORS, ETC. 'WETS' DEMONSTRATION LCCN2016870051. | Public domain | 10301x7438 | cat:United States Capitol
+a227 | United States Capitol | CAPITOL, U.S. VISITORS, ETC. 'WETS' DEMONSTRATION LCCN2016870053. | Public domain | 10301x7405 | cat:United States Capitol
+a228 | United States Capitol | CAPITOL, U.S. VISITORS, ETC. 'WETS' DEMONSTRATION LCCN2016870054. | Public domain | 10293x7421 | cat:United States Capitol
+a229 | United States Capitol | CAPITOL, U.S. VISITORS, ETC. 'WETS' DEMONSTRATION LCCN2016870055. | Public domain | 1024x742 | cat:United States Capitol
+a230 | United States Capitol | CAPITOL, U.S. VISITORS, ETC. 'WETS' DEMONSTRATION LCCN2016870056. | Public domain | 10301x7429 | cat:United States Capitol
+a231 | United States Capitol | Capitol inaugural stands. Washington D.C. The Inaugural stands on | Public domain | 10140x8104 | cat:United States Capitol
+a232 | United States Capitol | Capitol, arch and fountain, Bushnell Park, Hartford, Conn. LCCN20 | Public domain | 1536x1212 | cat:United States Capitol
+a233 | United States Capitol | Capitol LCCN2005681031.jpg | Public domain | 1536x1381 | cat:United States Capitol
+a234 | United States Capitol | Capitol construction work LCCN2009630848.jpg | Public domain | 1536x1205 | cat:United States Capitol
+a235 | United States Capitol | Capitol exterior, north wing LCCN2009631162.jpg | Public domain | 1536x1246 | cat:United States Capitol
+a236 | United States Capitol | Capitol exterior, west front from terrace LCCN2009631163.jpg | Public domain | 1536x1211 | cat:United States Capitol
+a237 | United States Capitol | Capitol construction, from north west. Progressive view of dome,  | Public domain | 1536x1110 | cat:United States Capitol
+a238 | United States Capitol | Capitol exterior, north portico, east front LCCN2009631399.jpg | Public domain | 1270x1536 | cat:United States Capitol
+a239 | United States Capitol | Capitol construction, east front looking north, dome in progress  | Public domain | 1536x1208 | cat:United States Capitol
+a240 | United States Capitol | Capitol exterior LCCN2009631514.jpg | Public domain | 1536x1204 | cat:United States Capitol
+a241 | United States Capitol | Capitol, 1828, east front - from a sketch by Charles Bullfinch. L | Public domain | 1536x1035 | cat:United States Capitol
+a242 | United States Capitol | Capitol and Blossoms (3378311493).jpg | CC BY 2.0 | 3648x2736 | cat:United States Capitol
+a243 | United States Capitol | 412 DSP WashingtonDC 008 - DPLA - ff1acda42191a26536908d1fa7992f2 | Public domain | 4065x2710 | cat:United States Capitol
+a244 | United States Capitol | Capitol Building Lecture Stand, Washington, DC - DPLA - adbeddd8b | Public domain | 6917x5010 | cat:United States Capitol
+a245 | United States Capitol | Capitol Building (50233232923).jpg | CC BY-SA 2.0 | 3360x2024 | cat:United States Capitol
+a246 | United States Capitol | Capitol building (50264816218).jpg | CC BY-SA 2.0 | 4448x2720 | cat:United States Capitol
+a247 | United States Capitol | 2026-08-20 Freedom 250 Grand Prix preparations Washington DC 10-5 | CC BY 4.0 | 5996x3997 | cat:United States Capitol
+a248 | United States Capitol | Capitol-dome.png | CC BY 3.0 us | 2441x1022 | cat:United States Capitol
+a249 | United States Capitol | Clouds over the Capitol (13982902993).jpg | Public domain | 3264x2448 | cat:United States Capitol
+a250 | United States Capitol | Cold March Morning at the Capitol (12948591103).jpg | Public domain | 3264x2448 | cat:United States Capitol
+a251 | United States Capitol | Clark Mills's Foundry (8392840602).jpg | Public domain | 2574x2316 | cat:United States Capitol
+a252 | United States Capitol | Capitoli. National Mall.jpg | CC BY-SA 4.0 | 1244x584 | cat:United States Capitol
+a253 | United States Capitol | Cherubs, U.S. Capitol art, Washington, D.C LCCN2011630595.tif | Public domain | 4348x2223 | cat:United States Capitol
+a254 | United States Capitol | CAPITOL, U.S. VISITORS, ETC. CASKET BEING PLACED IN HEARSE LCCN20 | Public domain | 10260x7619 | cat:United States Capitol
+a255 | United States Capitol | CAPITOL, U.S. VISITORS, ETC. CROWD LCCN2016869557.jpg | Public domain | 10301x7381 | cat:United States Capitol
+a256 | United States Capitol | CAPITOL, U.S. VISITORS, ETC. CROWD LCCN2016869558.jpg | Public domain | 10301x7364 | cat:United States Capitol
+a257 | United States Capitol | CAPITOL, U.S. VISITORS, ETC. 'WETS' DEMONSTRATION LCCN2016870057. | Public domain | 10309x7429 | cat:United States Capitol
+a258 | United States Capitol | CAPITOL, U.S. VISITORS, ETC. CROWD AND AUTO LCCN2016870334.jpg | Public domain | 1024x753 | cat:United States Capitol
+a259 | United States Capitol | CAPITOL, U.S. VISITORS, ETC. MILITARY POLICE OF 1ST DIVISION ON S | Public domain | 10260x7471 | cat:United States Capitol
+a260 | United States Capitol | Civil war troops LCCN2009631455.jpg | Public domain | 1536x1291 | cat:United States Capitol
+a261 | United States Capitol | Chestnut-Gibson Plaque (6761196215).jpg | Public domain | 1920x936 | cat:United States Capitol
+a262 | United States Capitol | CD1857-036 (3877636547).jpg | Public domain | 2958x1936 | cat:United States Capitol
+a263 | Eurotower | European Central Bank.jpg | CC BY-SA 3.0 | 1200x1600 | cat:Eurotower, Frankfurt
+a264 | Eurotower | ECB Frankfurt.jpg | CC BY-SA 3.0 | 1704x2272 | cat:Eurotower, Frankfurt
+a265 | Eurotower | Euro Tower Frankfurt am Main.jpg | CC BY-SA 3.0 | 1664x2496 | cat:Eurotower, Frankfurt
+a266 | Eurotower | Euro Tower Frankfurt am Main-i.jpg | CC BY-SA 3.0 | 1653x2470 | cat:Eurotower, Frankfurt
+a267 | Eurotower | European Central Bank 041107.jpg | CC BY 2.0 | 1640x2334 | cat:Eurotower, Frankfurt
+a268 | Eurotower | Eurotower in Frankfurt.jpg | CC BY-SA 3.0 | 960x1280 | cat:Eurotower, Frankfurt
+a269 | Eurotower | European central bank euro frankfurt germany.jpg | CC BY-SA 3.0 | 2272x3029 | cat:Eurotower, Frankfurt
+a270 | Eurotower | Bankenviertel-Frankfurt-2012-Ffm-891.jpg | CC BY-SA 3.0 | 4431x3273 | cat:Eurotower, Frankfurt
+a271 | Eurotower | 2013 EZB.jpg | CC BY-SA 3.0 | 2848x4272 | cat:Eurotower, Frankfurt
+a272 | Eurotower | European-Central-Bank-2007-ffm041107-b.jpg | CC BY 2.0 | 1400x2263 | cat:Eurotower, Frankfurt
+a273 | Eurotower | Blockupy 2013 Absperrung3.JPG | CC0 | 2905x3881 | cat:Eurotower, Frankfurt
+a274 | Eurotower | Blockupy 2013 EZB Wasserwerfer1.jpg | CC0 | 2686x3812 | cat:Eurotower, Frankfurt
+a275 | Eurotower | Blockupy 2013 Polizeihund.jpg | CC BY 2.0 | 3301x2174 | cat:Eurotower, Frankfurt
+a276 | Eurotower | Blockupy 2013 Schutz EZB.jpg | CC BY 2.0 | 3450x2285 | cat:Eurotower, Frankfurt
+a277 | Eurotower | Europäische Zentralbank (9344323139) (2).jpg | CC BY-SA 2.0 | 3456x5184 | cat:Eurotower, Frankfurt
+a278 | Eurotower | Euro symbol and tram.jpg | CC BY-SA 4.0 | 4288x3216 | cat:Eurotower, Frankfurt
+a279 | Eurotower | European Trading Bank, FRK.jpg | Public domain | 720x960 | cat:Eurotower, Frankfurt
+a280 | Eurotower | Europäische Zentralbank (EZB) (15767416665).jpg | CC BY-SA 2.0 | 2752x2064 | cat:Eurotower, Frankfurt
+a281 | Eurotower | Der Hauptsitz der Europäischen Zentralbank - panoramio.jpg | CC BY 3.0 | 2736x3648 | cat:Eurotower, Frankfurt
+a282 | Eurotower | Bank District at dusk - Frankfurt, Germany - panoramio.jpg | CC BY-SA 3.0 | 1973x1700 | cat:Eurotower, Frankfurt
+a283 | Eurotower | Eurobank Frankfurt - panoramio.jpg | CC BY 3.0 | 3216x4288 | cat:Eurotower, Frankfurt
+a284 | Eurotower | ECB building October 2012.jpg | CC0 | 2400x3200 | cat:Eurotower, Frankfurt
+a285 | Eurotower | 2023-04-15 Eurotower, Frankfurt am Main by Sandro Halank–001.jpg | CC BY-SA 4.0 | 2268x3503 | cat:Eurotower, Frankfurt
+a286 | Eurotower | 2023-04-15 Eurotower, Frankfurt am Main by Sandro Halank–002.jpg | CC BY-SA 4.0 | 3716x2267 | cat:Eurotower, Frankfurt
+a287 | Eurotower | August 2006 Frankfurt 2.jpg | CC0 | 1704x2272 | cat:Eurotower, Frankfurt
+a288 | Eurotower | August 2006 Frankfurt 3.jpg | CC0 | 2272x1704 | cat:Eurotower, Frankfurt
+a289 | Eurotower | August 2006 Frankfurt 4.jpg | CC0 | 2272x1704 | cat:Eurotower, Frankfurt
+a290 | Eurotower | 01Frankfurt 1.jpg | CC0 | 1500x2000 | cat:Eurotower, Frankfurt
+a291 | Eurotower | Eurotower mit Euro-Skulptur (cropped).jpg | CC BY-SA 3.0 de | 2627x2627 | cat:Eurotower, Frankfurt
+a292 | Eurotower | Eurotower @ Financial District @ Frankfurt (16990715084).jpg | CC BY 2.0 | 2976x3968 | cat:Eurotower, Frankfurt
+a293 | Eurotower | Eurotower - Francfort-sur-le-Main (DE71) - 2025-11-24 - 1.jpg | CC BY-SA 4.0 | 2937x4795 | cat:Eurotower, Frankfurt
+a294 | Eurotower | Eurotower - Francfort-sur-le-Main (DE71) - 2025-11-24 - 2.jpg | CC BY-SA 4.0 | 5712x4284 | cat:Eurotower, Frankfurt
+a295 | Eurotower | Eurotower - Francfort-sur-le-Main (DE71) - 2025-11-24 - 3.jpg | CC BY-SA 4.0 | 5759x5922 | cat:Eurotower, Frankfurt
+a296 | Eurotower | Eurotower - Francfort-sur-le-Main (DE71) - 2025-11-24 - 4.jpg | CC BY-SA 4.0 | 4284x5068 | cat:Eurotower, Frankfurt
+a297 | Eurotower | Eurotowermitsymbol.jpg | CC BY-SA 3.0 | 1200x808 | cat:Eurotower, Frankfurt
+a298 | Eurotower | Eurotower-ffm001.jpg | CC BY-SA 3.0 | 1834x2808 | cat:Eurotower, Frankfurt
+a299 | Eurotower | Eurotower-ffm003.jpg | CC BY-SA 3.0 | 2136x2848 | cat:Eurotower, Frankfurt
+a300 | Eurotower | Eurotower-ffm005.jpg | CC BY-SA 3.0 | 1866x2107 | cat:Eurotower, Frankfurt
+a301 | Eurotower | Eurotower Skyper Silver Tower.JPG | CC BY-SA 3.0 | 2920x4384 | cat:Eurotower, Frankfurt
+a302 | Eurotower | Eurotower-04-09.jpg | Public domain | 773x1031 | cat:Eurotower, Frankfurt
+a303 | Eurotower | Eurotower-TaunusTurm-Commerzbanktower-Frankfurt-2013-Ffm-649.jpg | CC BY-SA 3.0 | 3276x4081 | cat:Eurotower, Frankfurt
+a304 | Eurotower | EZB Umzugswagen.JPG | CC0 | 3616x2389 | cat:Eurotower, Frankfurt
+a305 | Eurotower | Eurotower, Frankfurt am Main - panoramio.jpg | CC BY-SA 3.0 | 2304x3456 | cat:Eurotower, Frankfurt
+a306 | Eurotower | Eurotower, Frankfurt, 2017-10-13-2.jpg | Public domain | 2221x3615 | cat:Eurotower, Frankfurt
+a307 | Eurotower | Eurotower, Frankfurt, 2017-10-13-3.jpg | Public domain | 3423x2403 | cat:Eurotower, Frankfurt
+a308 | Eurotower | Eurotower, Frankfurt, 2017-10-13.jpg | Public domain | 2461x3790 | cat:Eurotower, Frankfurt
+a309 | Eurotower | Eurotower, Frankfurt, 2017-10-14-2.jpg | Public domain | 2592x3888 | cat:Eurotower, Frankfurt
+a310 | Eurotower | Eurotower, Frankfurt, 2017-10-14.jpg | Public domain | 2592x3888 | cat:Eurotower, Frankfurt
+a311 | Eurotower | Eurotower, Frankfurt, Southwest view 20200419 1.jpg | CC BY-SA 4.0 | 3393x5907 | cat:Eurotower, Frankfurt
+a312 | Eurotower | EZB-Gebäude mit Kirschblüten.jpg | CC0 | 1536x2048 | cat:Eurotower, Frankfurt
+a313 | Strait of Hormuz | Rentz escorting.jpg | Public domain | 2880x1910 | cat:Strait of Hormuz
+a314 | Strait of Hormuz | F218 Mecklenburg-Vorpommern Hormuz.jpg | Public domain | 2100x1500 | cat:Strait of Hormuz
+a315 | Strait of Hormuz | US Navy 050419-N-4309A-173 An AH-1W Super Cobra sets on the fligh | Public domain | 2100x1368 | cat:Strait of Hormuz
+a316 | Strait of Hormuz | US Navy 050419-N-4309A-205 An AH-1W Super Cobra sets on the deck  | Public domain | 2100x1368 | cat:Strait of Hormuz
+a317 | Strait of Hormuz | US Navy 050419-N-4309A-269 A UH-1N Huey helicopter, assigned to M | Public domain | 2100x1368 | cat:Strait of Hormuz
+a318 | Strait of Hormuz | US Navy 050505-N-4309A-110 Master-at-Arms Seaman Matthew Ramer as | Public domain | 2100x1368 | cat:Strait of Hormuz
+a319 | Strait of Hormuz | US Navy 050505-N-4309A-097 Master-at-Arms assigned to Mobile Secu | Public domain | 2100x1368 | cat:Strait of Hormuz
+a320 | Strait of Hormuz | US Navy 051009-N-7897L-001 The amphibious assault ship USS Tarawa | Public domain | 2848x2044 | cat:Strait of Hormuz
+a321 | Strait of Hormuz | US Navy 040705-N-2972R-040 A merchant ship sails off the starboar | Public domain | 2100x1500 | cat:Strait of Hormuz
+a322 | Strait of Hormuz | US Navy 040705-N-2972R-011 Aviation Electronics Technician 3rd Cl | Public domain | 2100x1500 | cat:Strait of Hormuz
+a323 | Strait of Hormuz | US Navy 041109-N-0000X-001 he guided missile cruiser USS Hue City | Public domain | 1400x2100 | cat:Strait of Hormuz
+a324 | Strait of Hormuz | US Navy 060410-N-0979M-020 Sailors begin to move a CH-46 Sea Knig | Public domain | 2100x1500 | cat:Strait of Hormuz
+a325 | Strait of Hormuz | MS Bernhard Howaldt in the Strait of Hormuz - 1957.png | CC BY-SA 3.0 | 1301x939 | cat:Strait of Hormuz
+a326 | Strait of Hormuz | Flickr - Official U.S. Navy Imagery - U.S. Navy ships transit the | Public domain | 6048x4032 | cat:Strait of Hormuz
+a327 | Strait of Hormuz | Flickr - Official U.S. Navy Imagery - Day is done gone the sun..j | Public domain | 2100x1537 | cat:Strait of Hormuz
+a328 | Strait of Hormuz | Sailors aboard the guided-missile destroyer USS William P. Lawren | Public domain | 1024x682 | cat:Strait of Hormuz
+a329 | Strait of Hormuz | U.S. Sailors assigned to the guided missile destroyer USS William | Public domain | 1024x648 | cat:Strait of Hormuz
+a330 | Strait of Hormuz | HMS Middleton in the Strait of Hormuz (8315145316).jpg | CC BY-SA 2.0 | 1000x738 | cat:Strait of Hormuz
+a331 | Strait of Hormuz | CVN 69 transits the Strait of Hormuz (28465400856).jpg | Public domain | 3436x2371 | cat:Strait of Hormuz
+a332 | Strait of Hormuz | CG 56 transits the Strait of Hormuz (28465394986).jpg | Public domain | 7360x4912 | cat:Strait of Hormuz
+a333 | Strait of Hormuz | CVN 69 transits the Strait of Hormuz (28465403076).jpg | Public domain | 4633x2850 | cat:Strait of Hormuz
+a334 | Strait of Hormuz | 140614-N-EI510-217 (14310331669).jpg | Public domain | 2100x1397 | cat:Strait of Hormuz
+a335 | Strait of Hormuz | 131030-N-CE241-082 (10689343746).jpg | Public domain | 3280x4928 | cat:Strait of Hormuz
+a336 | Strait of Hormuz | Sunset ... Strait of Hormuz - panoramio.jpg | CC BY 3.0 | 1024x768 | cat:Strait of Hormuz
+a337 | Strait of Hormuz | Sunset... Strait of Hormuz غروب... تنگه هرمز - panoramio.jpg | CC BY 3.0 | 3857x2796 | cat:Strait of Hormuz
+a338 | Strait of Hormuz | 171022-N-VR594-0004 (38245776261).jpg | Public domain | 5568x3712 | cat:Strait of Hormuz
+a339 | Strait of Hormuz | 171022-N-VR594-0093 (38245775971).jpg | Public domain | 4786x3712 | cat:Strait of Hormuz
+a340 | Strait of Hormuz | Four sentinel class cutters in the Strait of Hormuz - 220822-A-KS | Public domain | 6000x3375 | cat:Strait of Hormuz
+a341 | Strait of Hormuz | Strait Of Hormuz Transit 230508-N-NH257-1076.jpg | Public domain | 4468x3191 | cat:Strait of Hormuz
+a342 | Strait of Hormuz | Fast-attack craft approaching an internationally flagged merchant | Public domain | 1280x1024 | cat:Strait of Hormuz
+a343 | Strait of Hormuz | The Eisenhower Carrier Strike Group Transits the Strait of Hormuz | Public domain | 5206x3471 | cat:Strait of Hormuz
+a344 | Strait of Hormuz | HMS Cardiff D108.png | CC BY-SA 4.0 | 2910x3114 | cat:Strait of Hormuz
+a345 | Strait of Hormuz | US Navy 070523-N-0998G-048 Damage Controlman Fireman Cierra M. Do | Public domain | 2100x1500 | cat:Strait of Hormuz
+a346 | Strait of Hormuz | US Navy 060410-N-0979M-052 Brig. Gen. Carl B. Jensen gets intervi | Public domain | 2100x1500 | cat:Strait of Hormuz
+a347 | Strait of Hormuz | US Navy 090116-N-1082Z-093 Gunner's Mate 3rd Class Stephen C. Lyn | Public domain | 2100x1500 | cat:Strait of Hormuz
+a348 | Strait of Hormuz | US Navy 060629-N-9742R-185 Flight deck personnel secure aircraft  | Public domain | 2100x1500 | cat:Strait of Hormuz
+a349 | Strait of Hormuz | US Navy 101113-N-6266K-026 Ray Delbridge, assigned to the Royal F | Public domain | 2100x1500 | cat:Strait of Hormuz
+a350 | Strait of Hormuz | US Navy 101109-N-6266K-159 Explosive Ordnance Disposal Technician | Public domain | 2100x1500 | cat:Strait of Hormuz
+a351 | Strait of Hormuz | US Navy 101113-N-6266K-008 The British Royal Navy mine countermea | Public domain | 2100x1500 | cat:Strait of Hormuz
+a352 | Strait of Hormuz | US Navy 101116-N-6266K-039 Navy Diver 1st Class Jason Peters, ass | Public domain | 1500x2100 | cat:Strait of Hormuz
+a353 | Strait of Hormuz | US Navy 101108-N-6266K-070 Explosive Ordnance Disposal Technician | Public domain | 2100x1500 | cat:Strait of Hormuz
+a354 | Strait of Hormuz | USS New York (LPD 21) 150120-N-XG464-036 (16320642216).jpg | CC BY 2.0 | 3000x1997 | cat:Strait of Hormuz
+a355 | Strait of Hormuz | USS New York (LPD 21) 150120-N-XG464-004 (15724165494).jpg | CC BY 2.0 | 3000x1997 | cat:Strait of Hormuz
+a356 | Strait of Hormuz | USCGC Aquidneck in Strait of Hormuz 201202-N-IE405-2219.JPG | Public domain | 5472x3343 | cat:Strait of Hormuz
+a357 | Strait of Hormuz | USS Essex (LHD 2), right, and USNS Wally Schirra (T-AKE 8) transi | Public domain | 6000x3375 | cat:Strait of Hormuz
+a358 | Strait of Hormuz | USS Tempest (PC 2) transits the Strait of Hormuz. (50679762106).j | Public domain | 5472x3648 | cat:Strait of Hormuz
+a359 | Strait of Hormuz | USCG Fast Response Cutters Transit The Strait Of Hormuz 220822-A- | Public domain | 5975x3361 | cat:Strait of Hormuz
+a360 | Strait of Hormuz | USCG Fast Response Cutters transit the Strait of Hormuz 220822-A- | Public domain | 6000x3375 | cat:Strait of Hormuz
+a361 | Strait of Hormuz | USCG Fast Response Cutter Glen Harris (WPC 1144) transit the Stra | Public domain | 6000x4000 | cat:Strait of Hormuz
+a362 | Strait of Hormuz | Usv-escort-strait-of-hormuz.jpg | Public domain | 1920x1080 | cat:Strait of Hormuz
+a363 | None | European Central Bank - new building under construction - Frankfu | CC BY-SA 3.0 | 3122x4148 | commons:European Central Bank 
+a364 | None | European Central Bank - new building under construction - Frankfu | CC BY-SA 3.0 | 3264x4928 | commons:European Central Bank 
+a365 | None | European Central Bank - building under construction - Frankfurt - | CC BY-SA 3.0 | 2963x4473 | commons:European Central Bank 
+a366 | None | European Central Bank - building under construction - Frankfurt - | CC BY-SA 3.0 | 3042x4593 | commons:European Central Bank 
+a367 | None | European Central Bank - building under construction - Frankfurt - | CC BY-SA 3.0 | 3107x4777 | commons:European Central Bank 
+a368 | None | European Central Bank - building under construction - Frankfurt - | CC BY-SA 3.0 | 3005x5511 | commons:European Central Bank 
+a369 | None | European Central Bank - building under construction - Frankfurt - | CC BY-SA 3.0 | 3096x5510 | commons:European Central Bank 
+a370 | None | European Central Bank - building under construction - Frankfurt - | CC BY-SA 3.0 | 3350x5509 | commons:European Central Bank 
+a371 | None | 03-05-2014 - Graffiti near European Central Bank - EZB - Frankfur | CC BY-SA 3.0 | 6000x3218 | commons:European Central Bank 
+a372 | None | 03-05-2014 - Graffiti near European Central Bank - EZB - Frankfur | CC BY-SA 3.0 | 6000x3736 | commons:European Central Bank 
+a373 | None | 03-05-2014 - Graffiti near European Central Bank - EZB - Frankfur | CC BY-SA 3.0 | 6000x2967 | commons:European Central Bank 
+a374 | None | 03-05-2014 - Graffiti near European Central Bank - EZB - Frankfur | CC BY-SA 3.0 | 6000x2946 | commons:European Central Bank 
+a375 | None | 03-05-2014 - Graffiti near European Central Bank - EZB - Frankfur | CC BY-SA 3.0 | 6000x3013 | commons:European Central Bank 
+a376 | None | 03-05-2014 - Graffiti near European Central Bank - EZB - Frankfur | CC BY-SA 3.0 | 6000x3001 | commons:European Central Bank 
+a377 | None | 03-05-2014 - Graffiti near European Central Bank - EZB - Frankfur | CC BY-SA 3.0 | 6000x3273 | commons:European Central Bank 
+a378 | None | 03-05-2014 - Graffiti near European Central Bank - EZB - Frankfur | CC BY-SA 3.0 | 5500x2675 | commons:European Central Bank 
+a379 | None | 03-05-2014 - Graffiti near European Central Bank - EZB - Frankfur | CC BY-SA 3.0 | 6000x3572 | commons:European Central Bank 
+a380 | None | 03-05-2014 - Graffiti near European Central Bank - EZB - Frankfur | CC BY-SA 3.0 | 6000x2359 | commons:European Central Bank 
+a381 | None | 03-05-2014 - Graffiti near European Central Bank - EZB - Frankfur | CC BY-SA 3.0 | 6000x3504 | commons:European Central Bank 
+a382 | None | European Central Bank - building under construction - Frankfurt - | CC BY-SA 3.0 | 1706x2500 | commons:European Central Bank 
+a383 | None | European Central Bank - building under construction - Frankfurt - | CC BY-SA 3.0 | 6000x4004 | commons:European Central Bank 
+a384 | None | European Central Bank - building under construction - Frankfurt - | CC BY-SA 3.0 | 3622x6000 | commons:European Central Bank 
+a385 | None | European Central Bank - building under construction - Frankfurt - | CC BY-SA 3.0 | 5500x3606 | commons:European Central Bank 
+a386 | None | US $5 Series 2006 obverse.jpg | Public domain | 7364x3104 | commons:US dollar banknotes
+a387 | None | Confederate 100 Dollars.jpg | Public domain | 4476x1908 | commons:US dollar banknotes
+a388 | None | Confederate one hundred dollar bill (1875).tif | Public domain | 4096x3284 | commons:US dollar banknotes
+a389 | None | Confederate one hundred dollar bill (1875).jpg | Public domain | 3756x1632 | commons:US dollar banknotes
+a390 | None | Series 1953 US two-dollar bill obverse.jpg | Public domain | 2462x1035 | commons:US dollar banknotes
+a391 | None | Series 1953 US two-dollar bill reverse.jpg | Public domain | 2463x1036 | commons:US dollar banknotes
+a392 | None | 1857 - Five Dollar Bill - Allentown National Bank - PA.jpg | Public domain | 1600x702 | commons:US dollar banknotes
+a393 | None | 1861 - One Dollar Bill - Allentown National Bank - PA.jpg | Public domain | 1530x663 | commons:US dollar banknotes
+a394 | None | 1844 - Five Dollar Bill - Lehigh County Bank - PA.jpg | Public domain | 1565x880 | commons:US dollar banknotes
+a395 | None | 1841 - Five Dollar Bill - Northampton Bank - PA.jpg | Public domain | 1549x871 | commons:US dollar banknotes
+a396 | None | Grant 50-Dollar bill, 1913 issue.jpg | Public domain | 1878x800 | commons:US dollar banknotes
+a397 | None | 1929 - Twenty Dollar Bill - Allentown National Bank - Allentown P | Public domain | 1345x1171 | commons:US dollar banknotes
+a398 | None | USA Ten Dollar Bill 1929 Whitney Bank New Orleans.jpg | Public domain | 1742x718 | commons:US dollar banknotes
+a399 | None | United States paper currency, 1779, recto, from The Clark Digital | Public domain | 3024x2016 | commons:US dollar banknotes
+a400 | None | Euro bank notes centered (50s, 100s, 500s), maestro card, master  | Public domain | 1054x1054 | commons:Euro banknotes
+a401 | None | 10 - hands shaking with euro bank notes inside handshake - royalt | CC0 | 5456x3632 | commons:Euro banknotes
+a402 | None | 10 - hands shaking with euro bank notes inside handshake - royalt | CC0 | 3635x3632 | commons:Euro banknotes
+a403 | None | 20 евро и 2000 рублей (сравнение).jpg | Public domain | 2539x2001 | commons:Euro banknotes
+a404 | None | One stands out 002 2025 01 01.jpg | CC BY-SA 4.0 | 6020x3181 | commons:Euro banknotes
+a405 | None | 120812-N-XO436-025 USS Porter after collision.jpg | Public domain | 4256x2832 | commons:oil tanker Strait of H
+a406 | None | 120812-N-XO436-093 USS Porter after collision.jpg | Public domain | 4256x2832 | commons:oil tanker Strait of H
+a407 | None | 120812-N-XO436-114 USS Porter after collision.jpg | Public domain | 4256x2832 | commons:oil tanker Strait of H
+a408 | None | 120812-N-XO436-116 USS Porter after collision.jpg | Public domain | 4256x2832 | commons:oil tanker Strait of H
+a409 | None | 120812-N-XO436-152 USS Porter after collision.jpg | Public domain | 4256x2832 | commons:oil tanker Strait of H
+a410 | None | 120812-N-XO436-314 USS Porter after collision.jpg | Public domain | 4256x2832 | commons:oil tanker Strait of H
+a411 | None | Flickr - DVIDSHUB - USS Porter damaged in collision with oil tank | CC BY 2.0 | 4256x2832 | commons:oil tanker Strait of H
+a412 | None | Flickr - DVIDSHUB - USS Porter damaged in collision with oil tank | CC BY 2.0 | 4256x2832 | commons:oil tanker Strait of H
+a413 | None | Federal Reserve Note Seal (New York).tif | Public domain | 896x900 | commons:Federal Reserve seal
+a414 | None | Federal Reserve Note Seal (Philadelphia).tif | Public domain | 888x900 | commons:Federal Reserve seal
+a415 | None | Federal Reserve Note Seal (Boston).tif | Public domain | 912x900 | commons:Federal Reserve seal
+a416 | None | Federal Reserve Note Seal (Richmond).tif | Public domain | 890x900 | commons:Federal Reserve seal
+a417 | None | Federal Reserve Note Seal (Atlanta).tif | Public domain | 912x900 | commons:Federal Reserve seal
+a418 | None | Federal Reserve Note Seal (Cleveland).tif | Public domain | 908x900 | commons:Federal Reserve seal
+a419 | None | Federal Reserve Note Seal (Chicago).tif | Public domain | 877x900 | commons:Federal Reserve seal
+a420 | None | Federal Reserve Note Seal (St. Louis).tif | Public domain | 892x900 | commons:Federal Reserve seal
+a421 | None | Federal Reserve Note Seal (Minneapolis).tif | Public domain | 899x900 | commons:Federal Reserve seal
+a422 | None | Federal Reserve Note Seal (Kansas City).tif | Public domain | 869x900 | commons:Federal Reserve seal
+a423 | None | Federal Reserve Note Seal (Dallas).tif | Public domain | 873x900 | commons:Federal Reserve seal
+a424 | None | Federal Reserve Note Seal (San Francisco).tif | Public domain | 885x900 | commons:Federal Reserve seal
+a425 | None | NEW TRUTH SOCIAL FROM PRESIDENT TRUMP.jpg | Public domain | 3000x1688 | commons:Truth Social
+a426 | None | Donald Trump Truth Social Post on June 12, 2023—Now that the seal | Public domain | 1005x738 | commons:Truth Social
+a427 | None | Donald Trump Truth Social Post on August 8, 2024—What are the cha | Public domain | 1298x805 | commons:Truth Social
+a428 | None | Donald Trump’s post on Truth Social (2025-06-11).png | Public domain | 1368x583 | commons:Truth Social
+a429 | None | A Truth Social post.jpg | Public domain | 1632x1632 | commons:Truth Social
+a430 | None | Fake Wikipedia infobox as posted by Donald J. Trump on Truth Soci | Public domain | 850x1298 | commons:Truth Social
+a431 | None | Trump Truth Social Wordcloud.png | Public domain | 1311x1470 | commons:Truth Social
+a432 | None | Trump Truth Social Post March 22 2026.png | Public domain | 1311x620 | commons:Truth Social
+a433 | None | Trump Truth Social Post March 21 2026.png | Public domain | 1311x560 | commons:Truth Social
+a434 | None | Trump Truth Social Post December 15 2025.png | Public domain | 1311x1200 | commons:Truth Social
+a435 | None | 2026-04-06 Trump auf Truth Social – Power Plant ay, Bridge Day, f | Public domain | 8065x4017 | commons:Truth Social
+a436 | None | Trump Cancels Islamabad Talks With Iran on Truth Social.jpg | Public domain | 1179x1176 | commons:Truth Social
+a437 | None | Trump Truth Social Post April 5 2026.png | Public domain | 1299x639 | commons:Truth Social
+a438 | None | Trump Truth Social Post April 7 2026.png | Public domain | 1292x949 | commons:Truth Social
+a439 | None | Trump May 11 2026 Truth Social Post - They are working hard!.png | Public domain | 1287x695 | commons:Truth Social
+a440 | None | Trump May 10 2026 Truth Social Post - Insulting Democrats, Ro Kha | Public domain | 1278x1133 | commons:Truth Social
+a441 | None | Trump May 12 2026 Truth Social Post - Accusing media of treason f | Public domain | 1293x936 | commons:Truth Social
+a442 | None | Seat of the European Central Bank and Frankfurt Skyline at dawn 2 | CC BY-SA 4.0 | 6803x3570 | commons:European Central Bank 
+a443 | None | ner S. Eccles Federal Reserve Board Building | CC BY-SA 3.0 | 2978x1652 | openverse:Federal Reserve Boar
+a444 | None | ner S. Eccles Federal Reserve Board Building | CC BY-SA 2.0 | 1024x684 | openverse:Federal Reserve Boar
+a445 | None | ner S. Eccles Federal Reserve Board Building HQ of the tax-exempt | CC BY-SA 3.0 | 1024x768 | openverse:Federal Reserve Boar
+a446 | None | s Federal Reserve Board Building | CC BY-SA 4.0 | 1024x768 | openverse:Federal Reserve Boar
+a447 | None | al Reserve Building - front with flag - 2012-09-13 | CC BY-SA 2.0 | 1024x674 | openverse:Federal Reserve Boar
+a448 | None | al Reserve Building - cornerstone - 2012-09-13 | CC BY-SA 2.0 | 1024x565 | openverse:Federal Reserve Boar
+a449 | None | al Reserve Building - eagle - 2012-09-13 | CC BY-SA 2.0 | 1024x932 | openverse:Federal Reserve Boar
+a450 | None | B.MartinBuilding.NW.WDC.10March2013 | CC BY-SA 2.0 | 1024x683 | openverse:Federal Reserve Boar
+a451 | None | B.MartinBuilding.NW.WDC.10March2013 | CC BY-SA 2.0 | 1024x683 | openverse:Federal Reserve Boar
+a452 | None | B.MartinBuilding.NW.WDC.10March2013 | CC BY-SA 2.0 | 1024x683 | openverse:Federal Reserve Boar
+a453 | None | al Reserve Building - entablature - 2012-09-13 | CC BY-SA 2.0 | 1024x683 | openverse:Federal Reserve Boar
+a454 | None | B.MartinBuilding.NW.WDC.10March2013 | CC BY-SA 2.0 | 1024x683 | openverse:Federal Reserve Boar
+a455 | None | RB.MartinBuilding.NW.WDC.10March2013 | CC BY-SA 2.0 | 1024x675 | openverse:Federal Reserve Boar
+a456 | None | B.MartinBuilding.NW.WDC.10March2013 | CC BY-SA 2.0 | 1024x683 | openverse:Federal Reserve Boar
+a457 | None | B.MartinBuilding.NW.WDC.10March2013 | CC BY-SA 2.0 | 1024x683 | openverse:Federal Reserve Boar
+a458 | None | st at European Central Bank headquarters, Frankfurt am Main, Germ | CC BY-SA 3.0 | 4032x3024 | openverse:European Central Ban
+a459 | None | at The Langham, Boston | CC BY 2.0 | 993x1024 | openverse:Federal Reserve seal
+a460 | None | th Social post | CC BY-SA 4.0 | 1632x1632 | openverse:Truth Social
+a461 | None | Richard M. Nixon meeting with some cabinet members in the White H | Public domain | 3000x2021 | commons:Nixon Burns 1971
+a462 | None | Nixon Contact Sheet WHPO-7802.jpg | Public domain | 6440x8901 | commons:Nixon Burns 1971
+a463 | None | US Navy 051103-N-5006P-005 U.S. Navy SEAL Motivator, Chief Hospit | Public domain | 2107x1500 | commons:Federal Reserve seal
+a464 | None | Assistant Secretary of the Air Force (Manpower and Reserve Affair | Public domain | 2256x2256 | commons:Federal Reserve seal
+a465 | None | ean Central Bank | CC BY 2.0 | 683x1024 | openverse:European Central Ban
+a466 | None | d States Federal Reserve System | CC BY 2.0 | 1024x1024 | openverse:Federal Reserve seal
+a467 | None |  Africa series U.S. Silver | CC0 1.0 | 4500x3863 | openverse:Federal Reserve seal
+a468 | None | t of the Euros - Cartoon | CC BY 2.0 | 1024x731 | openverse:European Central Ban
+a469 | None | orter damaged in collision with oil tanker [Image 2 of 3] | CC BY 2.0 | 1024x681 | openverse:oil tanker Strait of
+a470 | None | orter damaged in collision with oil tanker [Image 1 of 3] | CC BY 2.0 | 1024x681 | openverse:oil tanker Strait of
+a471 | None | r - DVIDSHUB - USS Porter damaged in collision with oil tanker (I | CC BY 2.0 | 4256x2832 | openverse:oil tanker Strait of
+a472 | None | r - DVIDSHUB - USS Porter damaged in collision with oil tanker (I | CC BY 2.0 | 4256x2832 | openverse:oil tanker Strait of
+b0 | Donald Trump | Official Presidential Portrait of President Donald J. Trump (2025 | Public domain | 1536x2048 | wikidata:Q22686
+b1 | Jerome Powell | Jerome H. Powell, Federal Reserve Chair.jpg | Public domain | 1024x1280 | wikidata:Q6182718
+b2 | Richard Nixon | Richard Nixon presidential portrait.jpg | Public domain | 2429x2939 | wikidata:Q9588
+b3 | Arthur F. Burns | ArthurBurns USArmyPhoto 1955.jpg | Public domain | 2983x3489 | wikidata:Q284230
+b4 | Paul Volcker | Paulvolcker.jpg | Public domain | 200x261 | wikidata:Q349785
+b5 | Jimmy Carter | JimmyCarterPortrait2.jpg | Public domain | 1650x2027 | wikidata:Q23685
+b6 | Scott Bessent | Official portrait of Treasury Secretary Scott Bessent.jpg | Public domain | 1500x2100 | wikidata:Q7435987
+b7 | Masoud Pezeshkian | Masoud Pezeshkian Moscow 2026.jpg | CC BY-SA 3.0 | 1836x2305 | wikidata:Q5933752
+b8 | Christine Lagarde | Lagarde, Christine (official portrait 2011).jpg | Public domain | 1200x1541 | wikidata:Q484605
+b9 | Woodrow Wilson | President Woodrow Wilson Harris & Ewing (3x4 cropped b).jpg | Public domain | 6320x8424 | wikidata:Q34296
+b10 | Donald Trump | Anti-U.S. protest sign during public gatherings in Iran amid the  | CC BY-SA 4.0 | 2252x3999 | cat:Donald Trump
+b11 | Donald Trump | KILLTRUMP banners during Ali Khamenei funeral procession in Tehra | CC BY-SA 4.0 | 1707x1280 | cat:Donald Trump
+b12 | Donald Trump | Kill Trump banner in Mosalla complex 1.jpg | CC BY-SA 4.0 | 3000x4000 | cat:Donald Trump
+b13 | Donald Trump | Kill Trump banner in Mosalla complex 2.jpg | CC BY-SA 4.0 | 4000x3000 | cat:Donald Trump
+b14 | Donald Trump | Kill Trump banner on a building in Mashhad.jpg | CC BY-SA 4.0 | 3468x4624 | cat:Donald Trump
+b15 | Donald Trump | Kill Trump banner during Ayatollah Khamenei funeral.jpg | CC BY-SA 4.0 | 2328x1581 | cat:Donald Trump
+b16 | Donald Trump | Minab butcher 2026.jpg | CC BY-SA 4.0 | 2057x3800 | cat:Donald Trump
+b17 | Donald Trump | Trump-Musk-Xi-Putin.jpg | CC0 | 1633x600 | cat:Donald Trump
+b18 | Jerome Powell | Jerome H. Powell 1975.jpg | Public domain | 735x931 | cat:Jerome Powell
+b19 | Richard Nixon | Assesslinks.png | CC BY-SA 3.0 | 1275x596 | cat:Richard Nixon
+b20 | Richard Nixon | De betogers met spandoeken, Bestanddeelnr 927-0156.jpg | CC0 | 3665x2426 | cat:Richard Nixon
+b21 | Richard Nixon | Countries visited by Richard Nixon during 1958 South America tour | CC BY-SA 4.0 | 738x584 | cat:Richard Nixon
+b22 | Richard Nixon | Democrats for Nixon.png | CC BY-SA 4.0 | 1920x1080 | cat:Richard Nixon
+b23 | Richard Nixon | Beyond Peace (1994), by Richard M. Nixon.jpg | Public domain | 316x475 | cat:Richard Nixon
+b24 | Richard Nixon | Crowd of Well-Wishers Watch President Richard Nixon and Pat Nixon | Public domain | 3000x2012 | cat:Richard Nixon
+b25 | Richard Nixon | Easter Sunday, Thurmont, Maryland - DPLA - df39638d6e1a6bceaf5397 | Public domain | 600x406 | cat:Richard Nixon
+b26 | Richard Nixon | Arrival ceremony for President of the Council of State of the Soc | Public domain | 412x600 | cat:Richard Nixon
+b27 | Richard Nixon | Air Force One ("Spirit of 76") Bound for China with Stops with Pr | Public domain | 3043x2034 | cat:Richard Nixon
+b28 | Richard Nixon | Air Force One ("Spirit of 76") Bound for China with Stops with Pr | Public domain | 3030x2034 | cat:Richard Nixon
+b29 | Richard Nixon | Arrival ceremony for President Tito of Yugoslavia, on the South g | Public domain | 415x600 | cat:Richard Nixon
+b30 | Richard Nixon | A Crowd of Well-Wishers, Including Large Groups of Children, Wait | Public domain | 3050x2048 | cat:Richard Nixon
+b31 | Richard Nixon | Children at the 1971 White House Easter Egg Roll - DPLA - ecb2063 | Public domain | 1200x801 | cat:Richard Nixon
+b32 | Richard Nixon | Air Force One ("Spirit of 76") Bound for China with Stops with Pr | Public domain | 3043x2034 | cat:Richard Nixon
+b33 | Richard Nixon | A Crowd of Well-Wishers, Including Large Groups of Children, Wait | Public domain | 3018x2048 | cat:Richard Nixon
+b34 | Richard Nixon | Crowd staning outside the White House gate the day of Richard M.  | Public domain | 600x412 | cat:Richard Nixon
+b35 | Richard Nixon | A Crowd Awaits the Arrival of President Richard Nixon at Kaneohe  | Public domain | 3038x2048 | cat:Richard Nixon
+b36 | Richard Nixon | A Crowd of Well-Wishers Greet President Richard Nixon and Pat Nix | Public domain | 3086x2046 | cat:Richard Nixon
+b37 | Richard Nixon | A Crowd of Children Gathers to Watch President Richard Nixon and  | Public domain | 3085x2062 | cat:Richard Nixon
+b38 | Richard Nixon | Arrival ceremony for Giulio Andreotti, President of the Council o | Public domain | 600x407 | cat:Richard Nixon
+b39 | Richard Nixon | A Limousine Passes by a Building with a Wall-Mounted Chairman Mao | Public domain | 2044x3056 | cat:Richard Nixon
+b40 | Richard Nixon | Air Force One ("Spirit of 76") Bound for China with Stops with Pr | Public domain | 3003x2034 | cat:Richard Nixon
+b41 | Richard Nixon | A Crowd Greets President Richard Nixon and Pat Nixon Upon their A | Public domain | 3058x2038 | cat:Richard Nixon
+b42 | Richard Nixon | Air Force One ("Spirit of 76") Bound for China with Stops with Pr | Public domain | 3027x2034 | cat:Richard Nixon
+b43 | Richard Nixon | A Crowd of Well-Wishers Gathers to Watch President Richard Nixon  | Public domain | 3085x2062 | cat:Richard Nixon
+b44 | Richard Nixon | A Crowd of Well-Wishers Greet President Richard Nixon and Pat Nix | Public domain | 2062x3041 | cat:Richard Nixon
+b45 | Paul Volcker | Barack Obama at PERAB meeting 2009-05-20.jpg | Public domain | 525x350 | cat:Paul Volcker
+b46 | Paul Volcker | Flickr - europeanpeoplesparty - EPP Congress Bonn (69).jpg | CC BY 2.0 | 2136x3216 | cat:Paul Volcker
+b47 | Paul Volcker | Flickr - europeanpeoplesparty - EPP Congress Bonn (378).jpg | CC BY 2.0 | 1184x949 | cat:Paul Volcker
+b48 | Paul Volcker | Flickr - europeanpeoplesparty - EPP Congress Bonn (405).jpg | CC BY 2.0 | 1429x949 | cat:Paul Volcker
+b49 | Paul Volcker | Flickr - europeanpeoplesparty - EPP Congress Bonn (406).jpg | CC BY 2.0 | 1429x949 | cat:Paul Volcker
+b50 | Paul Volcker | Flickr - europeanpeoplesparty - EPP Congress Bonn (460).jpg | CC BY 2.0 | 3216x2136 | cat:Paul Volcker
+b51 | Paul Volcker | Flickr - europeanpeoplesparty - EPP Congress Bonn (461).jpg | CC BY 2.0 | 3216x2136 | cat:Paul Volcker
+b52 | Paul Volcker | Flickr - europeanpeoplesparty - EPP Congress Bonn (462).jpg | CC BY 2.0 | 3216x2136 | cat:Paul Volcker
+b53 | Paul Volcker | Flickr - europeanpeoplesparty - EPP Congress Bonn (463).jpg | CC BY 2.0 | 3216x2136 | cat:Paul Volcker
+b54 | Paul Volcker | Flickr - europeanpeoplesparty - EPP Congress Bonn (464).jpg | CC BY 2.0 | 3216x2136 | cat:Paul Volcker
+b55 | Paul Volcker | Flickr - europeanpeoplesparty - EPP Congress Bonn (465).jpg | CC BY 2.0 | 3216x2136 | cat:Paul Volcker
+b56 | Paul Volcker | Flickr - europeanpeoplesparty - EPP Congress Bonn (466).jpg | CC BY 2.0 | 3216x2136 | cat:Paul Volcker
+b57 | Paul Volcker | Flickr - europeanpeoplesparty - EPP Congress Bonn (467).jpg | CC BY 2.0 | 3216x2136 | cat:Paul Volcker
+b58 | Paul Volcker | Flickr - europeanpeoplesparty - EPP Congress Bonn (471).jpg | CC BY 2.0 | 3216x2136 | cat:Paul Volcker
+b59 | Paul Volcker | Flickr - europeanpeoplesparty - EPP Congress Bonn (472).jpg | CC BY 2.0 | 2136x3216 | cat:Paul Volcker
+b60 | Paul Volcker | Flickr - europeanpeoplesparty - EPP Congress Bonn (475).jpg | CC BY 2.0 | 3216x2136 | cat:Paul Volcker
+b61 | Paul Volcker | Flickr - europeanpeoplesparty - EPP Congress Bonn (476).jpg | CC BY 2.0 | 3216x2136 | cat:Paul Volcker
+b62 | Paul Volcker | Bradley, Serra-Puche, Volcker & Wilson - World Economic Forum Ann | CC BY-SA 2.0 | 800x468 | cat:Paul Volcker
+b63 | Paul Volcker | Fredgraph.png | Public domain | 630x378 | cat:Paul Volcker
+b64 | Paul Volcker | KOCIS President Lee receives global leadership award (6171211919) | CC BY-SA 2.0 | 1200x798 | cat:Paul Volcker
+b65 | Paul Volcker | KOCIS President Lee receives global leadership award (6171743644) | CC BY-SA 2.0 | 1199x800 | cat:Paul Volcker
+b66 | Paul Volcker | Centennial event 121613-2408321 (14120532272).jpg | Public domain | 3000x2004 | cat:Paul Volcker
+b67 | Paul Volcker | FRS NY cent grp 121613 0523 02835 (14103256893).jpg | Public domain | 3000x2100 | cat:Paul Volcker
+b68 | Paul Volcker | Alan Greenspan, Paul Volcker and Ben Bernanke - 2014 (13896577879 | Public domain | 3000x2400 | cat:Paul Volcker
+b69 | Paul Volcker | Centennial Event 121613-4458 02893 (13896575917).jpg | Public domain | 3000x1997 | cat:Paul Volcker
+b70 | Paul Volcker | M2408319 (11420745113).jpg | Public domain | 5952x3968 | cat:Paul Volcker
+b71 | Paul Volcker | President Barack Obama meets with Economic Recovery Advisory Boar | Public domain | 4096x2731 | cat:Paul Volcker
+b72 | Paul Volcker | Charles A. Jensen with Paul Volcker (25372564706).jpg | CC BY-SA 2.0 | 1224x1632 | cat:Paul Volcker
+b73 | Paul Volcker | 19. Internationales Management-Gespräch-Paul A. Volcker-HSGN 028- | CC BY-SA 4.0 | 6000x4000 | cat:Paul Volcker
+b74 | Paul Volcker | Alan Greenspan, Paul Volcker and Ben Bernanke - 2014 (13896577879 | Public domain | 705x916 | cat:Paul Volcker
+b75 | Jimmy Carter | DIG15252-020 (53892303963).jpg | Public domain | 2000x1436 | cat:Jimmy Carter
+b76 | Jimmy Carter | Former President Jimmy Carter (18835836972).jpg | Public domain | 320x256 | cat:Jimmy Carter
+b77 | Jimmy Carter | O ex presidente americano Jimmy Carter em visita ao casarão da fa | Public domain | 433x440 | cat:Jimmy Carter
+b78 | Jimmy Carter | Jimmy Carter - 2002 Nobel Peace Prize Recipient.jpg | CC BY 2.0 | 4904x2546 | cat:Jimmy Carter
+b79 | Jimmy Carter | President Carter views snowman built by Amy Carter and her friend | Public domain | 600x405 | cat:Jimmy Carter
+b80 | Jimmy Carter | Jimmy Carter, Rosalynn Carter - Reception honoring the Kennedy Ce | Public domain | 1351x903 | cat:Jimmy Carter
+b81 | Jimmy Carter | Atlanta in Mourning.jpg | CC BY 4.0 | 1209x910 | cat:Jimmy Carter
+b82 | Jimmy Carter | PresidentCarterWithRobertCarleyCaricature.jpg | CC BY-SA 4.0 | 1684x2432 | cat:Jimmy Carter
+b83 | Masoud Pezeshkian | Interim Leadership Council.png | CC BY 4.0 | 2796x1356 | cat:Masoud Pezeshkian
+b84 | Woodrow Wilson | Wilsonspiercearrow.jpg | Public domain | 450x338 | cat:Woodrow Wilson
+b85 | Woodrow Wilson | Benjamin Tillman and Woodrow Wilson cph.3b15884.jpg | Public domain | 1494x1164 | cat:Woodrow Wilson
+b86 | Woodrow Wilson | 111-SC-12170 - NARA - 55184476.jpg | Public domain | 6708x4393 | cat:Woodrow Wilson
+b87 | Woodrow Wilson | 111-SC-11762 - NARA - 55183645.jpg | Public domain | 8022x5344 | cat:Woodrow Wilson
+b88 | Woodrow Wilson | 111-SC-11763 - NARA - 55183647.jpg | Public domain | 8022x5344 | cat:Woodrow Wilson
+b89 | Woodrow Wilson | 111-SC-11764 - NARA - 55183649.jpg | Public domain | 8022x5344 | cat:Woodrow Wilson
+b90 | Woodrow Wilson | 111-SC-11765 - NARA - 55183651.jpg | Public domain | 8022x5344 | cat:Woodrow Wilson
+b91 | Woodrow Wilson | 111-SC-68 - Liberty Loan Parade, Washington, D.C. - President Wil | Public domain | 9177x6301 | cat:Woodrow Wilson
+b92 | Woodrow Wilson | 111-SC-10054 - Flag presented to General Pershing by Pres. Wilson | Public domain | 9178x6297 | cat:Woodrow Wilson
+b93 | Woodrow Wilson | Ceremonies - Preparedness Day, Washington, D.C. - Preparedness Pa | Public domain | 5386x3552 | cat:Woodrow Wilson
+b94 | Woodrow Wilson | A. Mitchell Palmer and Gov. Woodrow Wilson LCCN2014692161.jpg | Public domain | 5710x4166 | cat:Woodrow Wilson
+b95 | Woodrow Wilson | Alexander Konta & Pres't Wilson LCCN2014700046.jpg | Public domain | 4141x5810 | cat:Woodrow Wilson
+b96 | Woodrow Wilson | BM Abbeville CP 1249.jpg | Public domain | 1646x1079 | cat:Woodrow Wilson
+b97 | Woodrow Wilson | BM Abbeville CP 1251.jpg | Public domain | 1089x1681 | cat:Woodrow Wilson
+b98 | Woodrow Wilson | A young Woodrow Wilson circa 1871.webp | Public domain | 1258x1562 | cat:Woodrow Wilson
+b99 | Woodrow Wilson | 2 photos du président Wilson prises à son premier et son dernier  | Public domain | 8629x6128 | cat:Woodrow Wilson
+b100 | None | Kevin Warsh webtake.jpg | Public domain | 1922x1014 | commons:Kevin Warsh
+b101 | None | Kevin Warsh webtake (cropped).jpg | Public domain | 902x1014 | commons:Kevin Warsh
+b102 | None | Kevin Warsh webtake (cropped1).jpg | Public domain | 747x1014 | commons:Kevin Warsh
+b103 | None | Swearing-in ceremony for Federal Reserve Chair Kevin Warsh at the | Public domain | 3000x2000 | commons:Kevin Warsh
+b104 | None | Swearing-in ceremony for Federal Reserve Chair Kevin Warsh at the | Public domain | 3000x2000 | commons:Kevin Warsh
+b105 | None | Swearing-in ceremony for Federal Reserve Chair Kevin Warsh at the | Public domain | 3000x2000 | commons:Kevin Warsh
+b106 | None | Swearing-in ceremony for Federal Reserve Chair Kevin Warsh at the | Public domain | 2000x3000 | commons:Kevin Warsh
+b107 | None | Swearing-in ceremony for Federal Reserve Chair Kevin Warsh at the | Public domain | 3000x2000 | commons:Kevin Warsh
+b108 | None | Swearing-in ceremony for Federal Reserve Chair Kevin Warsh at the | Public domain | 3000x2000 | commons:Kevin Warsh
+b109 | None | Swearing-in ceremony for Federal Reserve Chair Kevin Warsh at the | Public domain | 3000x2000 | commons:Kevin Warsh
+b110 | None | Swearing-in ceremony for Federal Reserve Chair Kevin Warsh at the | Public domain | 3000x2000 | commons:Kevin Warsh
+b111 | None | Swearing-in ceremony for Federal Reserve Chair Kevin Warsh at the | Public domain | 3000x2000 | commons:Kevin Warsh
+b112 | None | Swearing-in ceremony for Federal Reserve Chair Kevin Warsh at the | Public domain | 3000x2000 | commons:Kevin Warsh
+b113 | None | Swearing-in ceremony for Federal Reserve Chair Kevin Warsh at the | Public domain | 3000x2000 | commons:Kevin Warsh
+b114 | None | Federal Reserve Chair Kevin Warsh delivers remarks at his swearin | Public domain | 635x900 | commons:Kevin Warsh
+b115 | None | Official portrait of Kevin M. Warsh.jpg | Public domain | 2550x3300 | commons:Kevin Warsh
+b116 | None | Chairman Warsh answers reporters' questions at the FOMC press con | Public domain | 4128x2752 | commons:Kevin Warsh
+b117 | None | Official portrait of Kevin M. Warsh (cropped).jpg | Public domain | 1776x2298 | commons:Kevin Warsh
+b118 | None | Official portrait of Kevin M. Warsh (cropped)2.jpg | Public domain | 2231x2892 | commons:Kevin Warsh
+b119 | None | Jerome H. Powell.jpg | Public domain | 2400x3000 | commons:Jerome Powell
+b120 | None | GP Senate 041416-812809 (25824732524).jpg | Public domain | 3000x2002 | commons:Jerome Powell
+b121 | None | GP IF 111414 1705 (15170538303).jpg | Public domain | 3000x2250 | commons:Jerome Powell
+b122 | None | Governor Powell 150209.jpg | Public domain | 7360x4912 | commons:Jerome Powell
+b123 | None | Jerome H. Powell (cropped).jpg | Public domain | 1903x2703 | commons:Jerome Powell
+b124 | None | Powell Testimony 2018 (42753534974).jpg | Public domain | 1024x683 | commons:Jerome Powell
+b125 | None | Governor Powell 150209 (cropped).jpg | Public domain | 4367x3664 | commons:Jerome Powell
+b126 | None | DSC9052 (48425118861).jpg | Public domain | 1200x800 | commons:Jerome Powell
+b127 | None | DSC8752 (48250035787).jpg | Public domain | 1200x800 | commons:Jerome Powell
+b128 | None | A7R08527 (48755983757).jpg | Public domain | 1200x800 | commons:Jerome Powell
+b129 | None | NZ70071 (48986741688).jpg | Public domain | 1200x800 | commons:Jerome Powell
+b130 | None | DSC 0526 (40902628842).jpg | Public domain | 3712x5568 | commons:Jerome Powell
+b131 | None | D4A8199 (49205320186).jpg | Public domain | 1024x684 | commons:Jerome Powell
+b132 | None | Jerome Powell with David Schweikert in 2018.jpg | Public domain | 4032x3024 | commons:Jerome Powell
+b133 | None | Chair Powell presents the Monetary Policy Report on February 12,  | Public domain | 1200x800 | commons:Jerome Powell
+b134 | None | March 3, 2020 FOMC Press Conference NZ73153 (49614546592).jpg | Public domain | 1200x800 | commons:Jerome Powell
+b135 | None | CP 60-Min BR-210407L1009773 (51104909574).jpg | Public domain | 2100x1400 | commons:Jerome Powell
+b136 | None | Jerome H. Powell, Federal Reserve Chair (cropped).jpg | Public domain | 864x1191 | commons:Jerome Powell
+b137 | None | Jerome Powell at Press Conference (DSC1894).jpg | Public domain | 8256x5504 | commons:Jerome Powell
+b138 | None | Jerome Powell at the Macroeconomics and Monetary Policy Conferenc | Public domain | 3675x2320 | commons:Jerome Powell
+b139 | None | Mairead McGuinness Jerome Powell,.jpg | CC BY 4.0 | 3500x2333 | commons:Jerome Powell
+b140 | None | Paul A. Volcker.jpg | CC BY-SA 3.0 | 1733x2600 | commons:Paul Volcker
+b141 | None | VCY CG CB CV cent grp 121613 0517 02844 (13896600480).jpg | Public domain | 3000x2400 | commons:Paul Volcker
+b142 | None | Paul Volcker - 2014 (13896577879) (cropped).jpg | Public domain | 884x960 | commons:Paul Volcker
+b143 | None | Paul A. Volcker (cropped).jpg | CC BY-SA 3.0 | 1483x1657 | commons:Paul Volcker
+b144 | None | Portrait of Paul A. Volcker by Luis Alvarez Roure.jpg | CC BY-SA 3.0 | 3000x3992 | commons:Paul Volcker
+b145 | None | President Ronald Reagan with James Baker Alan Greenspan and Paul  | Public domain | 4000x2657 | commons:Paul Volcker
+b146 | None | President Ronald Reagan Paul Volcker Meeting to Discuss Monetary  | Public domain | 4000x2661 | commons:Paul Volcker
+b147 | None | Paul Volcker 4.2.12 (7042221707).jpg | CC BY 2.0 | 5760x3840 | commons:Paul Volcker
+b148 | None | Paul A. Volcker (James D. Wolfensohn) am 19. Symposium 1989-HSGH  | CC BY-SA 4.0 | 4889x6901 | commons:Paul Volcker
+b149 | None | Paul Volcker Carley caricature Stamford 2011.jpg | CC BY-SA 4.0 | 1500x1004 | commons:Paul Volcker
+b150 | None | Paul Volcker Carley caricature Stamford.jpg | CC BY-SA 4.0 | 2592x2386 | commons:Paul Volcker
+b151 | None | President Ford meets with his advisers for an Energy-Economic mee | Public domain | 900x605 | commons:Arthur Burns Federal R
+b152 | None | Bill Miller takes over Federal Reserve Job from Arthur Burns - DP | Public domain | 1574x2096 | commons:Arthur Burns Federal R
+b153 | None | Jimmy Carter in boat chasing away swimming rabbit, Plains, Georgi | Public domain | 3000x2254 | commons:Jimmy Carter 1979
+b154 | None | Joe Biden and Jimmy Carter.jpg | Public domain | 1279x997 | commons:Jimmy Carter 1979
+b155 | None | Jose Lopez Portillo Jimmy Carter in Mexico.jpg | Public domain | 1986x2937 | commons:Jimmy Carter 1979
+b156 | None | King Carter 1979.jpg | Public domain | 2973x2020 | commons:Jimmy Carter 1979
+b157 | None | Prime Minister Begin welcomes President Carter and First Lady Ros | Public domain | 4000x2928 | commons:Jimmy Carter 1979
+b158 | None | President Sadat at the arrival of President Jimmy Carter and Mrs. | Public domain | 4000x2775 | commons:Jimmy Carter 1979
+b159 | None | Jose Lopez Portillo Jimmy Carter in Mexico (cropped).jpg | Public domain | 1985x2052 | commons:Jimmy Carter 1979
+b160 | None | Thatcher - Carter 1979.jpg | Public domain | 1179x884 | commons:Jimmy Carter 1979
+b161 | None | Jimmy Carter Lighting the Menorah - DPLA - e2951a2bb8ca6160159507 | Public domain | 2177x3150 | commons:Jimmy Carter 1979
+b162 | None | Jimmy Carter Giving the Energy Address - DPLA - 57a4bdfcc6ae65796 | Public domain | 3150x2211 | commons:Jimmy Carter 1979
+b163 | None | President Jimmy Carter with the 1979 Cherry Blossom Princesses in | Public domain | 4000x2812 | commons:Jimmy Carter 1979
+b164 | None | Portrait of Jimmy Carter by Ansel Adams (1979).jpg | CC0 | 8529x10005 | commons:Jimmy Carter 1979
+b165 | None | Portrait of Jimmy Carter by Ansel Adams (1979) (cropped).jpg | CC0 | 1459x1851 | commons:Jimmy Carter 1979
+b166 | None | Jimmy Carter and Joe Biden FAn1hpzXIAYIOwq.jpg | Public domain | 1800x1801 | commons:Jimmy Carter 1979
+b167 | None | Jimmy Carter and Margaret Thatcher in 1979.jpg | Public domain | 8000x4990 | commons:Jimmy Carter 1979
+b168 | None | Jimmy Carter and Margaret Thatcher in 1979 (cropped).jpg | Public domain | 6176x4117 | commons:Jimmy Carter 1979
+b169 | None | Jimmy Carter and Margaret Thatcher in 1979 (cropped 02).jpg | Public domain | 4496x3958 | commons:Jimmy Carter 1979
+b170 | None | Jimmy Carter UFCW.jpg | Public domain | 4480x2996 | commons:Jimmy Carter 1979
+b171 | None | Portrait of Jimmy Carter by Ansel Adams (1979) (color fxd).jpg | CC0 | 1280x1502 | commons:Jimmy Carter 1979
+b172 | None | Portrait of Jimmy Carter by Ansel Adams (1979) (color fxd) (cropp | CC0 | 3720x4692 | commons:Jimmy Carter 1979
+b173 | None | Nixon 30-0316a.jpg | Public domain | 2320x2904 | commons:Richard Nixon 1971
+b174 | None | President Richard Nixon and former President Lyndon B. Johnson at | Public domain | 4800x3150 | commons:Richard Nixon 1971
+b175 | None | Emperor Shōwa and Nixon 1971.jpg | Public domain | 2952x1993 | commons:Richard Nixon 1971
+b176 | None | Richard Nixon President.jpg | Public domain | 1601x2000 | commons:Richard Nixon 1971
+b177 | None | Nixon Official Presidential Portrait 07-08-1971 (cropped).jpg | Public domain | 1246x1616 | commons:Richard Nixon 1971
+b178 | None | Richard Nixon.07-08-1971.jpg | Public domain | 1918x2708 | commons:Richard Nixon 1971
+b179 | None | President Richard Nixon Delivering the 1971 State of the Union Ad | Public domain | 7787x5270 | commons:Richard Nixon 1971
+b180 | None | Richard Nixon and Ginger Rogers.jpg | Public domain | 2634x3926 | commons:Richard Nixon 1971
+b181 | None | President Richard Nixon in the Oval Office with Reverend Billy Gr | Public domain | 2579x3851 | commons:Richard Nixon 1971
+b182 | None | President Richard Nixon in the Oval Office Speaking with Actress  | Public domain | 2742x3998 | commons:Richard Nixon 1971
+b183 | None | President Richard Nixon and Henry Kissinger Stand at an Oval Offi | Public domain | 2168x2848 | commons:Richard Nixon 1971
+b184 | None | President Richard Nixon Making the State of the Union Address - D | Public domain | 1796x1200 | commons:Richard Nixon 1971
+b185 | None | President Richard Nixon and First Lady Pat Nixon beside a Camp Da | Public domain | 3093x2053 | commons:Richard Nixon 1971
+b186 | None | President Richard Nixon and Pat Nixon with World Heavyweight Boxi | Public domain | 3904x2588 | commons:Richard Nixon 1971
+b187 | None | Julie Nixon Eisenhower, President Richard Nixon and Pat Nixon Sai | Public domain | 5505x3425 | commons:Richard Nixon 1971
+b188 | None | President Richard Nixon, the First Family and Pets, and Newscaste | Public domain | 3880x5763 | commons:Richard Nixon 1971
+b189 | None | President Richard Nixon and First Lady Pat Nixon Walking along th | Public domain | 2661x4000 | commons:Richard Nixon 1971
+b190 | None | President Richard Nixon and First Lady Pat Nixon Looking out at t | Public domain | 3029x3794 | commons:Richard Nixon 1971
+b191 | None | President Richard Nixon and First Lady Pat Nixon walking on the b | Public domain | 2130x3200 | commons:Richard Nixon 1971
+b192 | None | President Richard Nixon addresses joint session of Congress, Sept | Public domain | 2167x2884 | commons:Richard Nixon 1971
+b193 | None | Bandaranaike and Nixon 1971.jpg | CC0 | 1179x885 | commons:Richard Nixon 1971
+b194 | None | Tim Scott and Scott Bessent.jpg | Public domain | 4032x3024 | commons:Scott Bessent
+b195 | None | Scott Bessent 2025 Official Portrait.jpg | Public domain | 1841x1822 | commons:Scott Bessent
+b196 | None | Official portrait of Treasury Secretary Scott Bessent (cropped).j | Public domain | 1200x1680 | commons:Scott Bessent
+b197 | None | Official portrait of Treasury Secretary Scott Bessent (head cropp | Public domain | 890x1352 | commons:Scott Bessent
+b198 | None | Vice President JD Vance with EPA Administrator Lee Zeldin and Tre | Public domain | 2048x1366 | commons:Scott Bessent
+b199 | None | Scott Bessent meets Ho Duc Phoc (2025).jpg | Public domain | 1500x2100 | commons:Scott Bessent
+b200 | None | Ryosei Akazawa, Scott Bessent, Howard Lutnick and Jamieson Greer  | CC BY 4.0 | 2600x1733 | commons:Scott Bessent
+b201 | None | Official portrait of Treasury Secretary Scott Bessent (borderless | Public domain | 1487x2087 | commons:Scott Bessent
+b202 | None | Scott Bessent and Ryosei Akazawa 20250807 1.jpg | CC BY 4.0 | 1143x981 | commons:Scott Bessent
+b203 | None | Scott Bessent and Ryosei Akazawa 20250807 2.jpg | CC BY 4.0 | 1143x762 | commons:Scott Bessent
+b204 | None | Secretary of the Treasury Scott Bessent with Congressman Byron Do | Public domain | 4096x2732 | commons:Scott Bessent
+b205 | None | Scott Bessent 2025 Official Portrait (cropped).png | Public domain | 1280x1600 | commons:Scott Bessent
+b206 | None | U.S. Treasury Secretary Scott Bessent visits Japanese Finance Min | Public domain | 1024x682 | commons:Scott Bessent
+b207 | None | Official portrait of Treasury Secretary Scott Bessent (borderless | Public domain | 1486x1871 | commons:Scott Bessent
+b208 | None | Scott Bessent - Caricature (55470418613).jpg | CC BY 4.0 | 1920x1080 | commons:Scott Bessent
+b209 | None | Scott Bessent - Caricature (55470696110).jpg | CC BY 4.0 | 2100x1500 | commons:Scott Bessent
+b210 | None | Scott Bessent - Caricature (55470418633).png | CC BY 4.0 | 1500x1500 | commons:Scott Bessent
+b211 | None | Masoud Pezeshkian 2018 02.jpg | CC BY 4.0 | 1050x1498 | commons:Masoud Pezeshkian
+b212 | None | Pezeshkian election 5063848.jpg | CC BY 4.0 | 1280x853 | commons:Masoud Pezeshkian
+b213 | None | Masoud Pezeshkian 2024.jpg | CC BY 4.0 | 1667x2500 | commons:Masoud Pezeshkian
+b214 | None | Masoud Pezeshkian 2024 (A) (cropped).jpg | CC BY 4.0 | 960x1280 | commons:Masoud Pezeshkian
+b215 | None | Confirmations of Masoud Pezeshkian's Cabinet2024-08-17 7.jpg | CC BY 4.0 | 1280x853 | commons:Masoud Pezeshkian
+b216 | None | Mikhail Mishustin and Masoud Pezeshkian (2024-09-30).jpg | CC BY 4.0 | 1312x738 | commons:Masoud Pezeshkian
+b217 | None | Masoud Pezeshkian and Mohammed Shia' Al Sudani in 2025.jpg | CC BY 4.0 | 2550x1700 | commons:Masoud Pezeshkian
+b218 | None | 2025-01-17 Vladimir Putin and Masoud Pezeshkian 6 of 20.jpg | CC BY 4.0 | 940x580 | commons:Masoud Pezeshkian
+b219 | None | Masoud Pezeshkian 20250202.jpg | CC BY 4.0 | 853x1280 | commons:Masoud Pezeshkian
+b220 | None | Masoud Pezeshkian 20250202 (cropped).jpg | CC BY 4.0 | 739x903 | commons:Masoud Pezeshkian
+b221 | None | 14040616 Masoud Pezeshkian.jpg | CC BY 4.0 | 1700x2550 | commons:Masoud Pezeshkian
+b222 | None | Masoud Pezeshkian 2025 (cropped).jpg | CC BY 4.0 | 876x1172 | commons:Masoud Pezeshkian
+b223 | None | Fed Reserve.JPG | Public domain | 1330x1914 | commons:Woodrow Wilson Federal
+b224 | None | Lagarde, Christine (IMF 2009).jpg | Public domain | 3000x2658 | commons:Christine Lagarde
+b225 | None | Christine Lagarde - 3 September 2009.jpg | CC BY-SA 2.0 | 3316x3744 | commons:Christine Lagarde
+b226 | None | George Osborne and Christine Lagarde in London (2011).jpg | CC BY 2.0 | 2058x1422 | commons:Christine Lagarde
+b227 | None | Christine Lagarde (6130129582).jpg | CC BY 2.0 | 1655x2118 | commons:Christine Lagarde
+b228 | None | George Osborne and Christine Lagarde (6130128874).jpg | CC BY 2.0 | 2596x1848 | commons:Christine Lagarde
+b229 | None | Lagarde, Christine (official portrait 2011) (cropped).jpg | Public domain | 1058x1316 | commons:Christine Lagarde
+b230 | None | Christine Lagarde Complexo Alemão-2015 05 21 7.jpg | CC BY 3.0 br | 3507x2281 | commons:Christine Lagarde
+b231 | None | Christine Lagarde-Joaquim Levy-2015 05 21.jpg | CC BY 3.0 br | 3694x2164 | commons:Christine Lagarde
+b232 | None | Christine Lagarde junto a Rodrigo Vergara (30172561841).jpg | CC0 | 3800x4480 | commons:Christine Lagarde
+b233 | None | Christine Lagarde With Selamawit Alene.jpg | CC BY-SA 4.0 | 1080x1920 | commons:Christine Lagarde
+b234 | None | (Christine Lagarde) New ECB Chief Lagarde to address plenary for  | CC BY 2.0 | 1133x1502 | commons:Christine Lagarde
+b235 | None | Christine Lagarde at Albright Institute public forum.jpg | CC BY-SA 4.0 | 4000x2664 | commons:Christine Lagarde
+b236 | None | Joko Widodo and Christine Lagarde in Jakarta 2015.jpg | Public domain | 1200x1600 | commons:Christine Lagarde
+b237 | None | Christine Lagarde at the Singapore Fintech Festival.jpg | CC BY-SA 4.0 | 1840x1154 | commons:Christine Lagarde
+b238 | None | Christine Lagarde (cropped).jpg | CC BY 2.0 | 843x1174 | commons:Christine Lagarde
+b239 | None | Janet Yellen and Christine Lagarde at the 2021 IMF Autumn Meeting | Public domain | 1256x1488 | commons:Christine Lagarde
+b240 | None | Christine Lagarde, 2023.jpg | CC BY 2.0 | 1195x1384 | commons:Christine Lagarde
+b241 | None | Christine Lagarde 2023.jpg | CC BY 2.0 | 836x1155 | commons:Christine Lagarde
+b242 | None | 34. ISC-Symposium-Christine Lagarde-HSGN 028-01735.JPG | CC BY-SA 4.0 | 2048x3072 | commons:Christine Lagarde
+b243 | None | Christine Lagarde in 2024 (cropped).jpg | Public domain | 767x1011 | commons:Christine Lagarde
+b244 | None | Christine Lagarde 2007.jpg | CC BY-SA 4.0 | 1632x2464 | commons:Christine Lagarde
+b245 | None | Christine Lagarde 2008.jpg | CC BY-SA 4.0 | 1632x2464 | commons:Christine Lagarde
+b246 | None | Opecrev.gif | Public domain | 1687x1310 | commons:1973 oil crisis
+b247 | None | Petroleum Ministers - Flickr - The Central Intelligence Agency.jp | Public domain | 1947x2529 | commons:1973 oil crisis
+b248 | None | King Faisal of Saudi Arabia - Flickr - The Central Intelligence A | Public domain | 1818x4563 | commons:1973 oil crisis
+b249 | None | Libyan Oil Facility - Flickr - The Central Intelligence Agency.jp | Public domain | 3892x2780 | commons:1973 oil crisis
+b250 | None | Eskibel - Señal Castillo-5 01.jpg | CC BY-SA 4.0 | 4592x3448 | commons:1973 oil crisis
+b251 | None | Eskibel - Señal Castillo-5 02.jpg | CC BY-SA 4.0 | 3448x4592 | commons:1973 oil crisis
+b252 | None | Huurfietsen worden aangeboden, Bestanddeelnr 926-7971.jpg | CC0 | 3709x2442 | commons:1973 oil crisis
+b253 | None | Huurfietsen worden aangeboden, Bestanddeelnr 926-7972.jpg | CC0 | 3709x2442 | commons:1973 oil crisis
+b254 | None | Tweedehands fietsen worden te koop aangeboden, Bestanddeelnr 926- | CC0 | 3723x2479 | commons:1973 oil crisis
+b255 | None | Olietanks in de Amsterdamse haven op de voorgrond een binnenvaart | CC0 | 3709x2442 | commons:1973 oil crisis
+b256 | None | De borden boven de winkelpaden, Bestanddeelnr 926-8842.jpg | CC0 | 2426x3665 | commons:1973 oil crisis
+b257 | None | Bord met extra treinen, Bestanddeelnr 926-9173.jpg | CC0 | 3665x2426 | commons:1973 oil crisis
+b258 | None | Drukte op het station van Assen, Bestanddeelnr 926-9351.jpg | CC0 | 3680x2426 | commons:1973 oil crisis
+b259 | None | Opecrev.png | CC BY-SA 4.0 | 1158x899 | commons:1973 oil crisis
+b260 | None | 1973 Events montage 16-grid version.jpg | CC BY 4.0 | 4096x3701 | commons:1973 oil crisis
+b261 | None | Sinclair gasoline sign, Route 61, La Place, Louisiana LCCN2017703 | Public domain | 5196x3568 | commons:gasoline line 1979
+b262 | None | Gasoline sign, Route 80, Sweetwater, Texas LCCN2017703775.tif | Public domain | 3571x5196 | commons:gasoline line 1979
+b263 | None | Shamrock gas pump, Bridge Boulevard, Albuquerque, New Mexico LCCN | Public domain | 3553x5095 | commons:gasoline line 1979
+b264 | None | Gas station, Pawhuska, Oklahoma LCCN2017707410.tif | Public domain | 5229x3666 | commons:gasoline line 1979
+b265 | None | Economy Gasoline Co., Carlsbad, New Mexico LCCN2017707475.tif | Public domain | 5273x3599 | commons:gasoline line 1979
+b266 | None | Economy Gasoline Co., Carlsbad, New Mexico LCCN2017707476.tif | Public domain | 5263x3597 | commons:gasoline line 1979
+b267 | None | Far-go gas pump, Main Street, Barstow, California LCCN2017707788. | Public domain | 3628x5178 | commons:gasoline line 1979
+b268 | None | Visible gas pump, Centreville, Alabama LCCN2017707804.tif | Public domain | 3499x5115 | commons:gasoline line 1979
+b269 | None | Malco gas pump, Carlsbad, New Mexico LCCN2017707805.tif | Public domain | 3580x5195 | commons:gasoline line 1979
+b270 | None | "FAR-GO REGULAR GASOLINE" Far-go gas pump, Main Street, Barstow,  | Public domain | 1075x1435 | commons:gasoline line 1979
+b271 | None | man_Kevin_Warsh_Portrait_007_June_16_2026-1905 | PDM 1.0 | 791x1024 | openverse:Kevin Warsh
+b272 | None | en Poloz, gobernador del Banco de Canadá y Jerome Powell, Preside | CC BY 2.0 | 986x1024 | openverse:Jerome Powell
+b273 | None | ón entre el Presidente del Banco Central de Chile, Mario Marcel,  | CC BY-SA 2.0 | 768x1024 | openverse:Jerome Powell
+b274 | None | ón entre el Presidente del Banco Central de Chile, Mario Marcel,  | CC BY-SA 2.0 | 1024x1024 | openverse:Jerome Powell
+b275 | None | ón entre el Presidente del Banco Central de Chile, Mario Marcel,  | CC BY-SA 2.0 | 768x1024 | openverse:Jerome Powell
+b276 | None | fe de la Reserva Federal de EE. UU., Jerome Powell, también manif | CC0 1.0 | 860x1024 | openverse:Jerome Powell
+b277 | None | e Powell | PDM 1.0 | 669x1024 | openverse:Jerome Powell
+b278 | None | e Powell | PDM 1.0 | 1024x1024 | openverse:Jerome Powell
+b279 | None | e Powell | PDM 1.0 | 1024x768 | openverse:Jerome Powell
+b280 | None |  criticized Jerome Powell again, whining that the Federal Reserve | CC0 1.0 | 1024x683 | openverse:Jerome Powell
+b281 | None |  criticized Jerome Powell again, whining that the Federal Reserve | CC0 1.0 | 1024x683 | openverse:Jerome Powell
+b282 | None | ad McGuinness Jerome Powell, | CC BY 4.0 | 3500x2333 | openverse:Jerome Powell
+b283 | None | en Poloz, gobernador del Banco de Canadá y Jerome Powell, Preside | CC BY 2.0 | 1227x1635 | openverse:Jerome Powell
+b284 | None | en Poloz, gobernador del Banco de Canadá y Jerome Powell, Preside | CC BY 2.0 | 1212x1616 | openverse:Jerome Powell
+b285 | None | es A. Jensen with Paul Volcker | CC BY-SA 2.0 | 768x1024 | openverse:Paul Volcker
+b286 | None | Volcker 4.2.12 (7042221707) | CC BY 2.0 | 5760x3840 | openverse:Paul Volcker
+b287 | None | es A. Jensen with Paul Volcker (25372564706) | CC BY-SA 2.0 | 1224x1632 | openverse:Paul Volcker
+b288 | None | Volcker Carley caricature Stamford | CC BY-SA 4.0 | 2592x2386 | openverse:Paul Volcker
+b289 | None | Volcker Carley caricature Stamford 2011 | CC BY-SA 4.0 | 1500x1004 | openverse:Paul Volcker
+b290 | None | A. Volcker (James D. Wolfensohn) am 19. Symposium 1989-HSGH 022-0 | CC BY-SA 4.0 | 3416x4439 | openverse:Paul Volcker
+b291 | None | ait of Paul A. Volcker by Luis Alvarez Roure | CC BY-SA 3.0 | 3000x3992 | openverse:Paul Volcker
+b292 | None | Paul A. Volcker.jpg | CC BY-SA 3.0 | 1733x2600 | openverse:Paul Volcker
+b293 | None | A. Volcker (cropped) | CC BY-SA 3.0 | 1483x1657 | openverse:Paul Volcker
+b294 | None | rd Nixon and Leonard Chapman Review the 1st Marine Division, 1971 | CC BY 2.0 | 1024x830 | openverse:Richard Nixon 1971
+b295 | None |  Bessent's Official Portrait | CC BY 4.0 | 1841x1822 | openverse:Scott Bessent
+b296 | None | son Greer Howard Lutnick Scott Bessent and Ryosei Akazawa 2025050 | CC BY 4.0 | 4000x2667 | openverse:Scott Bessent
+b297 | None |  Bessent photographed by Aaron Richter | CC BY-SA 4.0 | 1410x939 | openverse:Scott Bessent
+b298 | None |  Bessent and Ryosei Akazawa 20250807 1 | CC BY 4.0 | 1143x981 | openverse:Scott Bessent
+b299 | None |  Bessent making a threat | CC0 1.0 | 1024x683 | openverse:Scott Bessent
+b300 | None |  Bessent 01 | CC0 1.0 | 1024x683 | openverse:Scott Bessent
+b301 | None |  Bessent 02 | CC0 1.0 | 1024x683 | openverse:Scott Bessent
+b302 | None |  Bessent and Ryosei Akazawa 20250807 2 | CC BY 4.0 | 1143x762 | openverse:Scott Bessent
+b303 | None |  Bessent Howard Lutnick and Ryosei Akazawa 20250530 | CC BY 4.0 | 2800x1867 | openverse:Scott Bessent
+b304 | None |  Bessent - Caricature (55470418633) | CC BY 4.0 | 1500x1500 | openverse:Scott Bessent
+b305 | None | d Lutnick Ryosei Akazawa and Scott Bessent 20250530 | CC BY 4.0 | 2727x2382 | openverse:Scott Bessent
+b306 | None | i Akazawa Howard Lutnick Scott Bessent and Jamieson Greer 2025050 | CC BY 4.0 | 4000x2667 | openverse:Scott Bessent
+b307 | None |  Bessent - Caricature (55470696110) | CC BY 4.0 | 2100x1500 | openverse:Scott Bessent
+b308 | None |  Bessent - Caricature (55470418613) | CC BY 4.0 | 1920x1080 | openverse:Scott Bessent
+b309 | None | i Akazawa, Scott Bessent, Howard Lutnick and Jamieson Greer 20250 | CC BY 4.0 | 2600x1733 | openverse:Scott Bessent
+b310 | None | d Pezeshkian 2024 (A) (cropped) | CC BY 4.0 | 960x1280 | openverse:Masoud Pezeshkian
+b311 | None | d Pezeshkian 2025 (cropped) | CC BY 4.0 | 876x1172 | openverse:Masoud Pezeshkian
+b312 | None | d Pezeshkian 20250202 (cropped) | CC BY 4.0 | 739x903 | openverse:Masoud Pezeshkian
+b313 | None | d Pezeshkian Moscow 2026 | CC BY-SA 3.0 | 1836x2305 | openverse:Masoud Pezeshkian
+b314 | None | d Pezeshkian 2024 (cropped) (2) | CC BY 4.0 | 802x1045 | openverse:Masoud Pezeshkian
+b315 | None | d Pezeshkian 14040616 (cropped) | CC BY 4.0 | 1700x2267 | openverse:Masoud Pezeshkian
+b316 | None | rmations of Masoud Pezeshkian's Cabinet2024-08-17 31 | CC BY 4.0 | 1280x853 | openverse:Masoud Pezeshkian
+b317 | None | d Pezeshkian 2025 | CC BY 4.0 | 3360x5040 | openverse:Masoud Pezeshkian
+b318 | None | rmations of Masoud Pezeshkian's Cabinet2024-08-17 24 | CC BY 4.0 | 1280x853 | openverse:Masoud Pezeshkian
+b319 | None | rmations of Masoud Pezeshkian's Cabinet2024-08-17 16 | CC BY 4.0 | 1280x853 | openverse:Masoud Pezeshkian
+b320 | None | rmations of Masoud Pezeshkian's Cabinet2024-08-17 32 | CC BY 4.0 | 1280x853 | openverse:Masoud Pezeshkian
+b321 | None | d Pezeshkian 2025 (D) | CC BY 4.0 | 1700x2550 | openverse:Masoud Pezeshkian
+b322 | None | d Pezeshkian 2024 (A) | CC BY 4.0 | 2088x1392 | openverse:Masoud Pezeshkian
+b323 | None | d Pezeshkian 2024 (C) | CC BY 4.0 | 1666x2500 | openverse:Masoud Pezeshkian
+b324 | None | d Pezeshkian 2018 02 | CC BY 4.0 | 1050x1498 | openverse:Masoud Pezeshkian
+b325 | None | rmations of Masoud Pezeshkian's Cabinet2024-08-17 21 | CC BY 4.0 | 1280x853 | openverse:Masoud Pezeshkian
+b326 | None | 01-17 Vladimir Putin and Masoud Pezeshkian 6 of 20 | CC BY 4.0 | 940x580 | openverse:Masoud Pezeshkian
+b327 | None | tine Lagarde (cropped) | CC BY 2.0 | 843x1174 | openverse:Christine Lagarde
+b328 | None | enida Oficial - Directora del Fondo Monetario Internacional, Chri | CC BY 2.0 | 1024x636 | openverse:Christine Lagarde
+b329 | None | tine Lagarde, painted portrait DDC_0089 | CC BY 2.0 | 1024x685 | openverse:Christine Lagarde
+b330 | None | tine Lagarde, painted portrait DDC_0087 | CC BY 2.0 | 1024x685 | openverse:Christine Lagarde
+b331 | None | stine Lagarde) New ECB Chief Lagarde to address plenary for first | CC BY 2.0 | 1133x1502 | openverse:Christine Lagarde
+b332 | None | tine Lagarde | CC BY-SA 2.0 | 1024x683 | openverse:Christine Lagarde
+b333 | None | tine Lagarde, 2023 | CC BY 2.0 | 1195x1384 | openverse:Christine Lagarde
+b334 | None | ón con Christine Lagarde, Directora del Fondo Monetario Internaci | CC BY 2.0 | 1024x740 | openverse:Christine Lagarde
+b335 | None | Antoine Jamet (General Secretary of LVMH), Yves Carcelle (CEO of  | CC BY 2.0 | 1024x683 | openverse:Christine Lagarde
+b336 | None | tine Lagarde | CC BY 2.0 | 800x1024 | openverse:Christine Lagarde
+b337 | None | tine Lagarde | CC BY 2.0 | 1024x683 | openverse:Christine Lagarde
+b338 | None | tine Lagarde - Université d'été du MEDEF 2009 | CC BY-SA 2.0 | 5616x3744 | openverse:Christine Lagarde
+b339 | None | e Osborne and Christine Lagarde | CC BY 2.0 | 1024x708 | openverse:Christine Lagarde
+b340 | None | e Osborne and Christine Lagarde | CC BY 2.0 | 1024x729 | openverse:Christine Lagarde
+b341 | None | ón con Christine Lagarde, Directora del Fondo Monetario Internaci | CC BY 2.0 | 1024x668 | openverse:Christine Lagarde
+b342 | None | ón con Christine Lagarde, Directora del Fondo Monetario Internaci | CC BY 2.0 | 780x1024 | openverse:Christine Lagarde
+b343 | None | ón con Christine Lagarde, Directora del Fondo Monetario Internaci | CC BY 2.0 | 1024x578 | openverse:Christine Lagarde
+b344 | None | tine Lagarde | CC BY-SA 2.0 | 1024x683 | openverse:Christine Lagarde
+b345 | None | tine Lagarde | CC BY-SA 2.0 | 1024x681 | openverse:Christine Lagarde
+b346 | None | own Restrictions: Gasoline Lines by Warren K. Leffler, 1979 (LOC) | PDM 1.0 | 1024x708 | openverse:gasoline line 1979
+b347 | None | Formal Nixon Family Portrait with Julie and David Eisenhower; Pre | Public domain | 3000x2962 | commons:Richard Nixon 1971
+b348 | None | Energy Prices Stoking Inflation.png | CC BY 4.0 | 1920x1920 | commons:1973 oil crisis
+b349 | None | Line at a gas station, June 15, 1979.jpg | Public domain | 4472x3008 | commons:gasoline line 1979
+b350 | None | Colonial Gasoline sign (eagle), Route 82, Pearson, Georgia LCCN20 | Public domain | 3571x5196 | commons:gasoline line 1979
+b351 | None | Lion Gasoline sign, Route 70, Hicks Station, Arkansas LCCN2017703 | Public domain | 5196x3571 | commons:gasoline line 1979
+b352 | None | Lion Gasoline sign, close up view, Route 70, Hicks Station, Arkan | Public domain | 5196x3606 | commons:gasoline line 1979
+b353 | None | Colonial Gasoline sign (eagle), Route 80, Stilson, Georgia LCCN20 | Public domain | 3579x5196 | commons:gasoline line 1979
+b354 | None | Sing Gasoline sign, Route 111, Calvery, Georgia LCCN2017703752.ti | Public domain | 5196x3603 | commons:gasoline line 1979
+b355 | None | SOC Gasoline sign, Route 17, Eulonia, Georgia LCCN2017703754.tif | Public domain | 3561x5196 | commons:gasoline line 1979
+b356 | None | Conoco gasoline sign, Route 70, Blackfish Lake, Arkansas LCCN2017 | Public domain | 5196x3571 | commons:gasoline line 1979
+b357 | None | DX Gasoline sign, Route 70, Little Rock, Arkansas LCCN2017703764. | Public domain | 5196x3571 | commons:gasoline line 1979
+b358 | None | Pilot Gasoline sign, 5th & Broad Streets, Saint Pauls, North Caro | Public domain | 5196x3571 | commons:gasoline line 1979
+b359 | None | Derby gasoline sign, Route 45E, Milan, Tennessee LCCN2017703774.t | Public domain | 5082x3526 | commons:gasoline line 1979
+b360 | None | own Restrictions: Carter and Mondale Arriving at Camp David to Di | PDM 1.0 | 1024x703 | openverse:Jimmy Carter 1979
+b361 | None | own Restrictions: Iranian Hostage Crisis Demonstration by Marion  | PDM 1.0 | 1024x701 | openverse:Jimmy Carter 1979
+b362 | None | own Restrictions: Iranian Hostage Crisis Demonstration by Marion  | PDM 1.0 | 1024x698 | openverse:Jimmy Carter 1979
+b363 | None | own Restrictions: Iranian Hostage Crisis Demonstration by Marion  | PDM 1.0 | 1024x700 | openverse:Jimmy Carter 1979
+b364 | None | ent to Jimmy Carter, Georgia State Capitol, Atlanta, Georgia | CC BY-SA 2.0 | 1024x768 | openverse:Jimmy Carter 1979
+b365 | None | dent Jimmy Carter’s motorcade leaves Three Mile Island Nuclear Po | CC BY 2.0 | 1024x631 | openverse:Jimmy Carter 1979
+b366 | None | 10.18 War Memorials, Washington, DC USA 9654 | CC BY-SA 2.0 | 1024x580 | openverse:Richard Nixon 1971
+b367 | None | ongress Bonn | CC BY 2.0 | 1024x680 | openverse:Paul Volcker
+b368 | None | ongress Bonn | CC BY 2.0 | 1024x680 | openverse:Paul Volcker

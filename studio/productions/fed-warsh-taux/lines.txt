@@ -1,0 +1,263 @@
+01 0 0.0 Mercredi soir, à Washington,
+01 1 2.5 la banque centrale américaine a fait
+01 2 4.0 exactement ce que Donald Trump lui
+01 3 5.5 demandait de ne pas faire.
+01 4 7.3 La Réserve fédérale,
+01 5 8.6 la Fed, a remonté son taux directeur d'un
+01 6 10.9 quart de point.
+01 7 11.8 La veille encore,
+01 8 12.9 le président réclamait des taux plus bas.
+01 9 15.2 Et le patron de la Fed,
+01 10 16.8 Kevin Warsh, c'est Donald Trump lui-même
+01 11 18.9 qui l'a choisi.
+02 0 0.0 Alors pourquoi la Fed tient-elle tête au
+02 1 1.6 président ? Et surtout,
+02 2 3.4 qu'est-ce que ça change pour ton crédit et
+02 3 5.1 pour ton plein,
+02 4 5.9 ici, en France ?
+02 5 7.8 Aujourd'hui, on reprend les faits,
+02 6 10.1 on remonte le temps pour comprendre
+02 7 11.6 pourquoi une banque centrale doit pouvoir
+02 8 13.3 dire non, et on regarde ce qui peut se
+02 9 15.4 passer.
+03 0 0.0 Reprenons. Mercredi neuf décembre,
+03 1 3.5 la Fed porte son taux directeur dans une
+03 2 5.2 fourchette de quatre à quatre virgule
+03 3 7.0 vingt-cinq pour cent.
+03 4 8.5 Il était à trois virgule soixante-quinze
+03 5 10.2 depuis le seize septembre.
+03 6 11.9 C'est la deuxième hausse en trois
+03 7 13.3 réunions. Et la décision est unanime :
+03 8 16.0 douze voix contre zéro.
+04 0 0.0 Pourquoi monter les taux ?
+04 1 1.4 Parce que l'inflation ne redescend pas.
+04 2 3.7 Selon l'indice suivi par la Fed,
+04 3 5.7 les prix ont augmenté de trois virgule
+04 4 7.5 huit pour cent sur un an en octobre.
+04 5 10.0 Hors énergie et alimentation,
+04 6 11.9 c'est trois virgule trois pour cent :
+04 7 13.8 le niveau le plus haut depuis mille neuf
+04 8 15.5 cent quatre-vingt-douze,
+04 9 16.9 si l'on met de côté la flambée de
+04 10 18.3 l'après-Covid. L'objectif officiel,
+04 11 20.7 lui, c'est deux pour cent.
+05 0 0.0 Le communiqué est clair :
+05 1 1.6 cette hausse doit aider l'inflation à
+05 2 3.2 revenir vers deux pour cent dans un délai
+05 3 5.5 raisonnable. Et Kevin Warsh prévient :
+05 4 8.1 l'inflation n'est pas un problème réservé
+05 5 9.7 aux États-Unis.
+05 6 11.2 Le même jour, la Banque du Canada a elle
+05 7 13.6 aussi relevé son taux,
+05 8 15.2 à deux virgule soixante-quinze pour cent.
+06 0 0.0 Le pari est risqué.
+06 1 1.5 En novembre, l'économie américaine a perdu
+06 2 3.8 six mille emplois,
+06 3 5.0 selon la première estimation officielle.
+06 4 7.4 D'après le site financier Stocktitan,
+06 5 9.4 c'est la première fois depuis deux mille
+06 6 10.8 cinq que la Fed monte ses taux juste
+06 7 12.7 après un mois de pertes d'emplois.
+06 8 14.9 Le chômage, lui,
+06 9 16.0 reste bas, à quatre pour cent.
+07 0 0.0 Et puis il y a la Maison-Blanche.
+07 1 2.4 Mardi, la veille de la décision,
+07 2 4.2 Donald Trump a fait parvenir un courriel
+07 3 6.0 aux responsables de la Fed,
+07 4 7.8 selon la presse américaine.
+07 5 9.5 Il y jugeait les taux américains «
+07 6 11.1 ridicules et injustes » par rapport aux
+07 7 13.4 autres pays. Interrogé,
+07 8 15.8 Kevin Warsh répond :
+07 9 17.2 « Je n'ai pas reçu ce courriel.
+07 10 18.8 » Ses collègues,
+07 11 20.0 eux, lui en ont parlé.
+08 0 0.0 Warsh ajoute une phrase qui résume tout :
+08 1 2.2 « Indépendant ne veut pas dire isolé.
+08 2 4.3 » Quelques heures plus tard,
+08 3 6.9 sur son réseau Truth Social,
+08 4 8.7 Donald Trump répond en lettres capitales :
+08 5 11.0 « Des taux plus bas !
+08 6 12.2 » Et il accuse la Fed de mettre en danger
+08 7 14.6 ce qui pourrait être,
+08 8 15.8 selon lui, la plus grande économie de
+08 9 17.8 l'histoire de l'Amérique.
+09 0 0.0 Pour comprendre ce bras de fer,
+09 1 1.7 il faut remonter le temps.
+09 2 3.4 La Fed naît en mille neuf cent treize,
+09 3 5.3 votée par le Congrès.
+09 4 7.0 Sa mission : garder le dollar stable,
+09 5 9.2 et depuis la fin des années soixante-dix,
+09 6 11.3 viser aussi le plein emploi.
+09 7 13.3 Le problème, c'est que ces deux missions
+09 8 15.3 tirent souvent en sens opposé.
+09 9 17.4 Et les présidents,
+09 10 18.3 eux, préfèrent toujours l'emploi,
+09 11 20.4 surtout avant une élection.
+10 0 0.0 Mille neuf cent soixante et onze.
+10 1 2.4 Richard Nixon prépare sa réélection.
+10 2 4.8 Les enregistrements de la Maison-Blanche
+10 3 6.4 le montrent : il presse le président de
+10 4 8.3 la Fed, Arthur Burns,
+10 5 10.4 de relancer l'économie.
+10 6 12.3 Burns finit par céder et baisse ses taux.
+10 7 15.9 À l'élection de novembre mille neuf cent
+10 8 17.6 soixante-douze,
+10 9 18.8 le chômage est retombé à cinq virgule
+10 10 20.7 trois pour cent.
+10 11 22.0 Nixon est réélu.
+11 0 0.0 Mais la facture arrive.
+11 1 2.0 En octobre mille neuf cent
+11 2 3.3 soixante-treize,
+11 3 4.4 l'embargo pétrolier arabe fait quadrupler
+11 4 6.4 le prix du pétrole.
+11 5 8.0 En mille neuf cent soixante-dix-neuf,
+11 6 9.9 la révolution iranienne le fait encore
+11 7 11.6 tripler. Selon les historiens de la Fed,
+11 8 14.6 la banque centrale a laissé filer la
+11 9 16.1 monnaie au lieu de résister.
+11 10 18.1 En mars mille neuf cent quatre-vingts,
+11 11 20.1 l'inflation américaine frôle les quinze
+11 12 21.7 pour cent.
+12 0 0.0 Août mille neuf cent soixante-dix-neuf :
+12 1 2.8 Paul Volcker prend la tête de la Fed,
+12 2 5.1 nommé par le président Jimmy Carter.
+12 3 7.7 Il fait l'inverse de Burns.
+12 4 9.4 Le taux de la Fed passe de dix pour cent
+12 5 11.6 début soixante-dix-neuf à dix-neuf pour
+12 6 13.7 cent à la mi-quatre-vingt-un.
+12 7 15.8 Le prix est énorme :
+12 8 17.1 une récession, et un chômage qui grimpe à
+12 9 19.3 près de onze pour cent.
+13 0 0.0 Mais l'inflation est vaincue.
+13 1 1.7 Et la leçon reste :
+13 2 3.1 quand une banque centrale cède au pouvoir
+13 3 4.7 politique, l'inflation finit par revenir,
+13 4 7.4 plus forte. En deux mille vingt-deux,
+13 5 9.9 après le Covid et l'invasion de l'Ukraine,
+13 6 12.2 Jerome Powell remonte à son tour les taux,
+13 7 14.8 jusqu'en juillet deux mille vingt-trois.
+13 8 17.0 Ensuite, plus aucune hausse pendant trois
+13 9 19.6 ans… jusqu'au seize septembre dernier.
+14 0 0.0 Kevin Warsh, lui,
+14 1 1.1 prête serment le vingt-deux mai deux mille
+14 2 2.9 vingt-six, à la Maison-Blanche.
+14 3 5.1 Ce jour-là, Donald Trump lui lance :
+14 4 7.4 « Ne me regarde pas,
+14 5 8.6 ne regarde personne.
+14 6 9.9 Fais ce que tu as à faire.
+14 7 11.2 » Mais il ajoute qu'il compte sur lui pour
+14 8 13.1 stimuler l'économie.
+14 9 14.9 Sept mois plus tard,
+14 10 16.1 Warsh a déjà remonté les taux deux fois.
+15 0 0.0 Pourquoi l'inflation résiste-t-elle autant
+15 1 1.9 ? Selon Yahoo Finance,
+15 2 4.1 trois moteurs se combinent :
+15 3 5.9 la guerre avec l'Iran,
+15 4 7.2 qui maintient le pétrole à un niveau
+15 5 8.6 élevé, les droits de douane,
+15 6 10.4 qui renchérissent les importations,
+15 7 12.3 et la course à l'intelligence
+15 8 13.4 artificielle.
+16 0 0.0 Le pétrole d'abord.
+16 1 2.4 Mercredi, le baril de Brent cotait autour
+16 2 4.6 de quatre-vingt-dix dollars.
+16 3 6.2 Dans le Golfe, les navires sont visés
+16 4 8.0 presque chaque jour,
+16 5 9.0 selon Bloomberg.
+16 6 10.5 Et d'après le secrétaire au Trésor Scott
+16 7 12.2 Bessent, plus de quatre mille navires de
+16 8 14.3 commerce ont franchi le détroit d'Ormuz
+16 9 16.5 sous protection militaire américaine ces
+16 10 18.3 derniers mois.
+17 0 0.0 En face, l'Iran s'épuise.
+17 1 2.6 Mercredi, Téhéran a fermé administrations,
+17 2 5.6 écoles et universités pour un jour férié
+17 3 7.7 national. Raison officielle :
+17 4 11.0 économiser l'énergie,
+17 5 12.5 et une épidémie de grippe.
+17 6 14.6 Selon le président iranien Massoud
+17 7 16.5 Pezeshkian, le pays manque de centaines
+17 8 18.8 de millions de mètres cubes de gaz par
+17 9 20.5 jour. Et sur un an,
+17 10 22.4 les prix y ont bondi d'environ
+17 11 23.8 quatre-vingt-six pour cent.
+18 0 0.0 Pour la Fed, la suite semble tracée.
+18 1 2.8 Selon les projections publiées mercredi,
+18 2 5.1 la médiane des responsables voit le taux à
+18 3 7.3 quatre virgule six pour cent fin deux
+18 4 9.8 mille vingt-sept.
+18 5 11.2 Autrement dit, deux ou trois hausses de
+18 6 13.2 plus. Et l'inflation ne reviendrait à
+18 7 15.2 deux pour cent qu'en deux mille
+18 8 16.6 vingt-neuf, selon l'analyse de Charles
+18 9 18.8 Schwab.
+19 0 0.0 Et toi, en France,
+19 1 1.5 ça te concerne ?
+19 2 3.0 Oui, directement.
+19 3 4.9 Quand les taux américains montent,
+19 4 6.5 le dollar a tendance à se renforcer.
+19 5 8.8 Or le pétrole s'achète en dollars.
+19 6 10.9 Un dollar fort rend donc le baril plus
+19 7 12.9 cher pour ceux qui paient dans une autre
+19 8 14.7 monnaie, comme l'euro.
+19 9 16.8 C'est ce que soulignent les analystes du
+19 10 18.4 marché pétrolier.
+20 0 0.0 Ensuite, la Banque centrale européenne.
+20 1 3.0 Elle se réunit les seize et dix-sept
+20 2 4.7 décembre. Son taux de dépôt est à deux
+20 3 6.9 virgule cinquante pour cent depuis
+20 4 8.4 septembre. Selon Reuters,
+20 5 10.8 les soixante et onze économistes
+20 6 12.3 interrogés à la mi-novembre attendent
+20 7 14.4 tous une hausse d'un quart de point.
+20 8 16.8 Christine Lagarde,
+20 9 17.9 elle, refuse de s'engager à l'avance.
+21 0 0.0 Car dans la zone euro aussi,
+21 1 1.7 les prix montent.
+21 2 3.0 Selon la première estimation d'Eurostat,
+21 3 5.2 l'inflation atteint trois virgule sept
+21 4 6.9 pour cent en novembre,
+21 5 8.5 après quatre pour cent en octobre.
+21 6 10.7 Et l'énergie, à elle seule,
+21 7 12.7 est en hausse de dix-huit pour cent sur un
+21 8 14.7 an. Le plein, le chauffage,
+21 9 17.0 l'électricité : tout y passe.
+22 0 0.0 Et ça se voit déjà sur ton crédit.
+22 1 2.0 Selon le courtier Pretto,
+22 2 3.8 le taux moyen d'un prêt immobilier sur
+22 3 5.4 vingt-cinq ans atteint trois virgule
+22 4 7.6 quatre-vingt-onze pour cent en décembre,
+22 5 10.1 hors assurance. Et Pretto s'attend à
+22 6 12.3 dépasser quatre pour cent sur vingt ans
+22 7 14.0 dès le début de deux mille vingt-sept.
+22 8 16.3 Pour ceux qui veulent acheter,
+22 9 17.8 la facture monte.
+23 0 0.0 Et maintenant ? Premier test :
+23 1 2.5 les chiffres de l'inflation américaine de
+23 2 4.2 novembre, publiés ce jeudi.
+23 3 6.5 S'ils sont élevés,
+23 4 7.7 la pression pour monter encore les taux va
+23 5 9.4 grandir. Kevin Warsh a aussi annoncé des
+23 6 12.3 changements dans la communication de la
+23 7 13.8 Fed en deux mille vingt-sept.
+23 8 16.1 Signe qu'il veut imprimer sa marque.
+24 0 0.0 Deuxième point à surveiller :
+24 1 1.9 le bras de fer avec Donald Trump.
+24 2 3.7 Le président veut des taux plus bas,
+24 3 5.6 la Fed les monte.
+24 4 7.1 Si l'emploi continue de caler,
+24 5 8.8 la pression politique va redoubler.
+24 6 10.7 Et l'histoire de Nixon et de Burns le
+24 7 12.3 montre : la tentation de céder est forte,
+24 8 15.0 mais la facture arrive toujours plus tard.
+25 0 0.0 Alors, qui paie l'addition ?
+25 1 2.1 Aujourd'hui, ceux qui empruntent,
+25 2 4.4 des deux côtés de l'Atlantique.
+25 3 6.3 Demain, peut-être tout le monde,
+25 4 8.4 si l'inflation s'installe.
+25 5 10.2 Et toi, qu'en penses-tu :
+25 6 12.3 une banque centrale doit-elle pouvoir dire
+25 7 14.3 non au président ?
+25 8 16.2 Dis-le en commentaire,
+25 9 17.3 et abonne-toi pour suivre la suite.

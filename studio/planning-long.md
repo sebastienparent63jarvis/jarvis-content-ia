@@ -67,3 +67,10 @@ dirigeant politique ou un État.
 - Faits : élections du 27/10 (bloc Netanyahou 53, bloc Eisenkot 48, partis arabes 19 — Al Jazeera) ; mandat confié le 08/11 (67 recommandations contre 46) ; Yashar 21 → 27 sièges ; coalition de 47 (ToI) ; Ra'am (8) pour depuis l'extérieur, Liste unifiée (11) abstention ; vote de confiance d'ici le 14/12, pas avant mercredi ; accusation d'Israël Katz (frappe sur l'Iran) démentie ; négociation avec Judaïsme unifié de la Torah (7) ; scénarios Ynet 55-53 / 47-47.
 - Retour en arrière : Israël 1948 → 2023 (doctrine de sécurité, 1967, 1973, 1979 Égypte et révolution iranienne, Oslo, Rabin, Netanyahou 1996, accords d'Abraham, réforme de la justice, 7 octobre).
 - **Produit le 08/12 au matin** : 508 s de voix, 120 plans, temps D 35 % / P 28 % / V 28 % / C 9 %.
+
+### Jeudi 10/12 — 18:00 — ÉCONOMIE / ÉNERGIE (aucun sujet prévu : choisi le 10/12 au matin)
+**La Fed remonte ses taux malgré Trump : qui paie l'addition ?** (slug `fed-warsh-taux`)
+- Pourquoi ce sujet : fait économique le plus fort de la semaine = hausse de taux de la Fed du 09/12 (+0,25 pt à 4-4,25 %, unanime 12-0) sous Kevin Warsh, malgré un courriel de Trump la veille ; Ormuz et l'OPEP déjà traités les 26/11 et 03/12.
+- Faits : PCE 3,8 % / cœur 3,3 % en octobre ; −6 000 emplois en novembre, chômage 4 % ; médiane 4,6 % fin 2027 ; Warsh « Je n'ai pas reçu ce courriel », « Indépendant ne veut pas dire isolé » ; Banque du Canada à 2,75 % ; Brent ≈ 90 $ ; jour férié énergétique en Iran (09/12) ; BCE 16-17/12 (dépôt 2,50 %, hausse attendue) ; inflation zone euro 3,7 % (énergie +18 %) ; Pretto 25 ans 3,91 %.
+- Retour en arrière : la Fed face au pouvoir (1913, Nixon et Burns 1971-1972, chocs pétroliers 1973 et 1979, Volcker 1979-1982, Powell 2022-2023, serment de Warsh le 22/05/2026).
+- **Produit le 10/12 au matin** : 488 s de voix, 136 plans, temps D 35 % / P 29 % / V 28 % / C 7 %.

@@ -1,0 +1,15 @@
+{"runId":"fed-warsh-taux-b","topic":"presidents of the United States, statesmen, economists, bankers and central bankers",
+"context":["President of the United States","Chair of the Federal Reserve","central banker","economist","American economist","banker","financier","United States Secretary of the Treasury","President of Iran","President of the European Central Bank","statesman","politician","businessman","surgeon"],
+"entities":[
+{"name":"Kevin Warsh","type":"person"},
+{"name":"Donald Trump","type":"person"},
+{"name":"Jerome Powell","type":"person"},
+{"name":"Richard Nixon","type":"person"},
+{"name":"Arthur F. Burns","type":"person"},
+{"name":"Paul Volcker","type":"person"},
+{"name":"Jimmy Carter","type":"person"},
+{"name":"Scott Bessent","type":"person"},
+{"name":"Masoud Pezeshkian","type":"person"},
+{"name":"Christine Lagarde","type":"person"},
+{"name":"Woodrow Wilson","type":"person"}],
+"keywords":["Kevin Warsh","Jerome Powell","Paul Volcker","Arthur Burns Federal Reserve","Richard Nixon 1971","Jimmy Carter 1979","Scott Bessent","Masoud Pezeshkian","Christine Lagarde","Woodrow Wilson Federal Reserve Act 1913","1973 oil crisis","gasoline line 1979"]}

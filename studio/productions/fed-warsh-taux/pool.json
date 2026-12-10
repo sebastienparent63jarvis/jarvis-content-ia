@@ -1,0 +1,362 @@
+[
+{
+"id": "warsh",
+"file": "imgs/warsh.jpg",
+"w": 1920,
+"h": 2489,
+"by": "Federalreserve",
+"lic": "Public domain",
+"person": "warsh"
+},
+{
+"id": "warsh2",
+"file": "imgs/warsh2.jpg",
+"w": 1920,
+"h": 1280,
+"by": "Federalreserve",
+"lic": "Public domain",
+"person": "warsh"
+},
+{
+"id": "warsh3",
+"file": "imgs/warsh3.jpg",
+"w": 1920,
+"h": 1280,
+"by": "The White House",
+"lic": "Public domain",
+"person": "warsh"
+},
+{
+"id": "warsh5",
+"file": "imgs/warsh5.jpg",
+"w": 1920,
+"h": 1280,
+"by": "The White House",
+"lic": "Public domain",
+"person": "warsh"
+},
+{
+"id": "warsh6",
+"file": "imgs/warsh6.jpg",
+"w": 635,
+"h": 900,
+"by": "The White House",
+"lic": "Public domain",
+"person": "warsh"
+},
+{
+"id": "warsh7",
+"file": "imgs/warsh7.jpg",
+"w": 1920,
+"h": 1013,
+"by": "The White House",
+"lic": "Public domain",
+"person": "warsh"
+},
+{
+"id": "trump",
+"file": "imgs/trump.jpg",
+"w": 1536,
+"h": 2048,
+"by": "Daniel Torok",
+"lic": "Public domain",
+"person": "trump"
+},
+{
+"id": "powell",
+"file": "imgs/powell.jpg",
+"w": 1024,
+"h": 1280,
+"by": "Federalreserve",
+"lic": "Public domain",
+"person": "powell"
+},
+{
+"id": "powell2",
+"file": "imgs/powell2.jpg",
+"w": 1920,
+"h": 1280,
+"by": "Federalreserve",
+"lic": "Public domain",
+"person": "powell"
+},
+{
+"id": "powell3",
+"file": "imgs/powell3.jpg",
+"w": 1200,
+"h": 800,
+"by": "Federalreserve",
+"lic": "Public domain",
+"person": "powell"
+},
+{
+"id": "nixon",
+"file": "imgs/nixon.jpg",
+"w": 1920,
+"h": 2323,
+"by": "Department of Defense. Department of the Army. Office of the Deputy Chief of Sta",
+"lic": "Public domain",
+"person": "nixon"
+},
+{
+"id": "nixon2",
+"file": "imgs/nixon2.jpg",
+"w": 1246,
+"h": 1616,
+"by": "Auteur inconnu (portrait officiel, 1971)",
+"lic": "Public domain",
+"person": "nixon"
+},
+{
+"id": "nixon3",
+"file": "imgs/nixon3.jpg",
+"w": 1920,
+"h": 1299,
+"by": "President (1969-1974 : Nixon). White House Photo Office. 1969-1974, General Serv",
+"lic": "Public domain",
+"person": "nixon"
+},
+{
+"id": "nixon4",
+"file": "imgs/nixon4.jpg",
+"w": 1920,
+"h": 1293,
+"by": "Oliver F. Atkins",
+"lic": "Public domain"
+},
+{
+"id": "burns",
+"file": "imgs/burns.jpg",
+"w": 1920,
+"h": 2246,
+"by": "Oscar Porter, U.S. Army Photograph",
+"lic": "Public domain",
+"person": "burns"
+},
+{
+"id": "volcker",
+"file": "imgs/volcker.jpg",
+"w": 1733,
+"h": 2600,
+"by": "Kenneth C. Zirkel",
+"lic": "CC BY-SA 3.0",
+"person": "volcker"
+},
+{
+"id": "volcker2",
+"file": "imgs/volcker2.jpg",
+"w": 1920,
+"h": 1277,
+"by": "President (1981-1989 : Reagan). White House Photographic Office. 1981-1989",
+"lic": "Public domain",
+"person": "volcker"
+},
+{
+"id": "volcker3",
+"file": "imgs/volcker3.jpg",
+"w": 884,
+"h": 960,
+"by": "Federalreserve",
+"lic": "Public domain",
+"person": "volcker"
+},
+{
+"id": "carter",
+"file": "imgs/carter.jpg",
+"w": 1650,
+"h": 2027,
+"by": "Department of Defense. Department of the Navy. Naval Photographic Center",
+"lic": "Public domain",
+"person": "carter"
+},
+{
+"id": "carter3",
+"file": "imgs/carter3.jpg",
+"w": 1459,
+"h": 1851,
+"by": "Ansel Adams",
+"lic": "CC0",
+"person": "carter"
+},
+{
+"id": "bessent",
+"file": "imgs/bessent.jpg",
+"w": 1200,
+"h": 1680,
+"by": "United States Department of the Treasury",
+"lic": "Public domain",
+"person": "bessent"
+},
+{
+"id": "pezeshkian2",
+"file": "imgs/pezeshkian2.jpg",
+"w": 1667,
+"h": 2500,
+"by": "khamenei.ir",
+"lic": "CC BY 4.0",
+"person": "pezeshkian"
+},
+{
+"id": "lagarde",
+"file": "imgs/lagarde.jpg",
+"w": 1200,
+"h": 1541,
+"by": "Français : Fonds monétaire international (identité du photographe non mentionnée",
+"lic": "Public domain",
+"person": "lagarde"
+},
+{
+"id": "lagarde2",
+"file": "imgs/lagarde2.jpg",
+"w": 1195,
+"h": 1384,
+"by": "European Parliament from EU",
+"lic": "CC BY 2.0",
+"person": "lagarde"
+},
+{
+"id": "lagarde3",
+"file": "imgs/lagarde3.jpg",
+"w": 1133,
+"h": 1502,
+"by": "European Parliament from EU",
+"lic": "CC BY 2.0",
+"person": "lagarde"
+},
+{
+"id": "eccles",
+"file": "imgs/eccles.jpg",
+"w": 1920,
+"h": 1306,
+"by": "Federalreserve",
+"lic": "Public domain"
+},
+{
+"id": "fed2",
+"file": "imgs/fed2.jpg",
+"w": 1920,
+"h": 1280,
+"by": "Tony Webster",
+"lic": "CC BY 2.0"
+},
+{
+"id": "fedeagle",
+"file": "imgs/fedeagle.jpg",
+"w": 1857,
+"h": 1309,
+"by": "dbking",
+"lic": "CC BY 2.0"
+},
+{
+"id": "fedflag",
+"file": "imgs/fedflag.jpg",
+"w": 1023,
+"h": 674,
+"by": "Tim Evanson",
+"lic": "CC BY-SA 2.0"
+},
+{
+"id": "fedjpg",
+"file": "imgs/fedjpg.jpg",
+"w": 1330,
+"h": 1914,
+"by": "Wikimedia Commons (auteur non renseigné)",
+"lic": "Public domain"
+},
+{
+"id": "ecb",
+"file": "imgs/ecb.jpg",
+"w": 1920,
+"h": 1480,
+"by": "Thomas Wolf, www.foto-tw.de",
+"lic": "CC BY-SA 3.0 de"
+},
+{
+"id": "eurotower",
+"file": "imgs/eurotower.jpg",
+"w": 1920,
+"h": 3269,
+"by": "Thomas Wolf, www.foto-tw.de",
+"lic": "CC BY-SA 3.0 de"
+},
+{
+"id": "ecbsky",
+"file": "imgs/ecbsky.jpg",
+"w": 1920,
+"h": 1008,
+"by": "DXR",
+"lic": "CC BY-SA 4.0"
+},
+{
+"id": "capitol",
+"file": "imgs/capitol.jpg",
+"w": 1920,
+"h": 994,
+"by": "United_States_Capitol_-_west_front.jpg: Architect of the Capitol derivative work",
+"lic": "Public domain"
+},
+{
+"id": "gasline",
+"file": "imgs/gasline.jpg",
+"w": 1920,
+"h": 1291,
+"by": "Warren K. Leffler",
+"lic": "Public domain"
+},
+{
+"id": "gasline2",
+"file": "imgs/gasline2.jpg",
+"w": 1024,
+"h": 708,
+"by": "pingnews.com",
+"lic": "PDM 1.0"
+},
+{
+"id": "hormuz",
+"file": "imgs/hormuz.jpg",
+"w": 1920,
+"h": 1273,
+"by": "PH1 Terry Cosgrove",
+"lic": "Public domain"
+},
+{
+"id": "hormuz3",
+"file": "imgs/hormuz3.jpg",
+"w": 1920,
+"h": 1371,
+"by": "U.S. Navy photo by Photographer’s Mate 3rd Class Angel Roman-Otero",
+"lic": "Public domain"
+},
+{
+"id": "tehran",
+"file": "imgs/tehran.jpg",
+"w": 1920,
+"h": 759,
+"by": "Amir Pashaei",
+"lic": "CC BY-SA 4.0"
+},
+{
+"id": "euros",
+"file": "imgs/euros.jpg",
+"w": 1054,
+"h": 1054,
+"by": "User:Mattes",
+"lic": "Public domain"
+},
+{
+"id": "opec",
+"file": "imgs/opec.jpg",
+"w": 1920,
+"h": 1468,
+"by": "C.Stadler/Bwag",
+"lic": "CC BY-SA 4.0"
+},
+{
+"id": "dollar5",
+"file": "imgs/dollar5.jpg",
+"w": 1920,
+"h": 809,
+"by": "MikeSwanson",
+"lic": "Public domain"
+}
+]
