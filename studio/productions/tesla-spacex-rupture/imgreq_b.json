@@ -1,0 +1,12 @@
+{"runId":"tesla-spacex-rupture-b","topic":"entrepreneurs, business executives, engineers and financial analysts",
+"context":["businessman","entrepreneur","engineer","business executive","chief executive officer","investor","financial analyst","politician","President of the United States"],
+"entities":[
+{"name":"Elon Musk","type":"person"},
+{"name":"Kimbal Musk","type":"person"},
+{"name":"Martin Eberhard","type":"person"},
+{"name":"Marc Tarpenning","type":"person"},
+{"name":"Robyn Denholm","type":"person"},
+{"name":"Gwynne Shotwell","type":"person"},
+{"name":"Dan Ives","type":"person"},
+{"name":"Donald Trump","type":"person"}],
+"keywords":["Elon Musk","Elon Musk SpaceX","Elon Musk Tesla","Martin Eberhard Tesla","Kimbal Musk"]}

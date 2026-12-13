@@ -1,0 +1,259 @@
+01 0 0.0 Lundi matin, avant même l'ouverture de
+01 1 2.7 Wall Street, une seule phrase dans un
+01 2 4.8 document boursier a effacé près de cent
+01 3 7.1 soixante-dix milliards de dollars.
+01 4 9.2 Tesla et SpaceX,
+01 5 10.7 les deux joyaux d'Elon Musk,
+01 6 12.3 renoncent à fusionner.
+01 7 14.0 Ce devait être le plus grand rapprochement
+01 8 15.6 d'entreprises de l'histoire.
+02 0 0.0 Alors pourquoi Elon Musk n'a-t-il pas
+02 1 1.5 réussi à marier ses propres entreprises ?
+02 2 3.5 Et qu'est-ce que ça dit de l'empire qu'il
+02 3 4.9 a bâti ? Aujourd'hui,
+02 4 7.0 on reprend les faits,
+02 5 8.1 on remonte trente ans en arrière pour
+02 6 9.8 comprendre comment cet empire est né,
+02 7 11.8 et on regarde ce qui peut se passer.
+03 0 0.0 Reprenons. Lundi sept décembre,
+03 1 3.6 Tesla dépose auprès du gendarme de la
+03 2 5.9 Bourse américaine un court avis,
+03 3 8.2 un seul paragraphe.
+03 4 10.3 Les comités chargés de négocier n'ont pas
+03 5 12.0 pu se mettre d'accord sur les conditions,
+03 6 14.2 notamment sur la valorisation.
+03 7 16.3 SpaceX confirme :
+03 8 18.1 pas d'accord sur le prix,
+03 9 19.3 ni sur le reste.
+04 0 0.0 Ces comités avaient été créés en octobre,
+04 1 2.1 de chaque côté, pour négocier sans Elon
+04 2 4.2 Musk. Car Musk est dans les deux camps.
+04 3 6.6 Il détient environ vingt pour cent de
+04 4 8.1 Tesla. Et chez SpaceX,
+04 5 10.1 il contrôle plus de quatre-vingts pour
+04 6 11.6 cent des droits de vote.
+04 7 13.3 Lundi, les deux comités sont dissous.
+05 0 0.0 Sur le papier, le mariage était
+05 1 2.4 vertigineux. Vendredi quatre décembre,
+05 2 6.1 à la clôture, SpaceX valait environ mille
+05 3 8.9 huit cents milliards de dollars en
+05 4 10.1 Bourse, et Tesla environ mille six cents
+05 5 12.9 milliards. Ensemble :
+05 6 15.4 trois mille quatre cents milliards de
+05 7 17.0 dollars, réunis sous un seul nom.
+06 0 0.0 La sanction tombe dans la journée.
+06 1 2.1 Lundi soir, l'action Tesla clôture à trois
+06 2 4.7 cent soixante-huit dollars,
+06 3 6.1 en baisse de plus de dix pour cent.
+06 4 8.4 Selon Yahoo Finance,
+06 5 9.8 environ cent soixante-huit milliards de
+06 6 11.2 dollars de valeur boursière se sont
+06 7 12.7 envolés. Sur la semaine,
+06 8 15.0 à la Bourse de Francfort,
+06 9 16.4 le titre a perdu plus de quinze pour cent.
+07 0 0.0 Et Elon Musk ? Il réagit le lendemain,
+07 1 2.5 sur son réseau X,
+07 2 3.8 par une pointe d'ironie :
+07 3 5.0 « Ce type, Elon,
+07 4 6.6 est vraiment difficile en affaires.
+07 5 8.0 » Une blague, sur lui-même.
+07 6 10.6 Mais derrière la blague,
+07 7 11.7 il y a une vraie question :
+07 8 13.4 comment le patron des deux entreprises
+07 9 14.9 n'a-t-il pas pu les réunir ?
+08 0 0.0 Pour le comprendre,
+08 1 1.1 il faut remonter le temps.
+08 2 2.8 Elon Musk naît le vingt-huit juin mille
+08 3 4.6 neuf cent soixante et onze à Pretoria,
+08 4 6.2 en Afrique du Sud.
+08 5 8.1 À dix-sept ans, il part au Canada,
+08 6 10.8 puis étudie aux États-Unis,
+08 7 12.3 à l'université de Pennsylvanie.
+08 8 14.7 En mille neuf cent quatre-vingt-quinze,
+08 9 16.6 il fonde avec son frère Kimbal une petite
+08 10 18.8 entreprise d'annuaires en ligne :
+08 11 20.7 Zip2.
+09 0 0.0 En mille neuf cent quatre-vingt-dix-neuf,
+09 1 2.2 Compaq rachète Zip2 trois cent sept
+09 2 4.6 millions de dollars.
+09 3 6.0 Musk empoche vingt-deux millions.
+09 4 8.6 Il fonde aussitôt X point com,
+09 5 11.2 une banque en ligne qui fusionne avec un
+09 6 12.9 concurrent et devient PayPal.
+09 7 15.5 En deux mille deux,
+09 8 16.5 eBay rachète PayPal un milliard et demi de
+09 9 18.4 dollars. Musk, premier actionnaire,
+09 10 21.4 touche environ cent soixante-seize
+09 11 22.8 millions.
+10 0 0.0 La même année, il met cent millions de
+10 1 1.9 dollars de sa poche dans une idée que
+10 2 4.0 tout le monde juge folle :
+10 3 5.5 SpaceX, une entreprise de fusées.
+10 4 8.5 Deux ans plus tard,
+10 5 9.4 en février deux mille quatre,
+10 6 11.1 il investit six millions de dollars dans
+10 7 12.9 une jeune marque de voitures électriques
+10 8 14.8 fondée par deux ingénieurs,
+10 9 16.7 Martin Eberhard et Marc Tarpenning :
+10 10 19.4 Tesla. Il en devient le président du
+10 11 21.7 conseil.
+11 0 0.0 Deux mille huit,
+11 1 1.2 l'année où tout aurait pu s'arrêter.
+11 2 3.5 Les trois premiers lancements de la fusée
+11 3 4.9 Falcon un ont échoué.
+11 4 6.8 Tesla manque d'argent en pleine crise
+11 5 8.3 financière, et Musk en prend la
+11 6 10.1 direction. Puis,
+11 7 11.7 le vingt-huit septembre,
+11 8 13.2 la quatrième Falcon un atteint l'orbite.
+11 9 16.1 En décembre, la NASA confie à SpaceX un
+11 10 18.8 contrat de un milliard six cents millions
+11 11 20.6 de dollars pour ravitailler la Station
+11 12 22.2 spatiale.
+12 0 0.0 La suite, c'est une ascension.
+12 1 2.6 En deux mille douze,
+12 2 3.6 Tesla lance la Model S,
+12 3 5.3 et la capsule Dragon de SpaceX s'amarre à
+12 4 7.2 la Station spatiale,
+12 5 8.5 une première pour une entreprise privée.
+12 6 11.1 En décembre deux mille quinze,
+12 7 12.6 SpaceX réussit à faire atterrir le premier
+12 8 14.6 étage d'une fusée Falcon neuf.
+12 9 16.8 En octobre deux mille vingt et un,
+12 10 19.3 Tesla dépasse mille milliards de dollars
+12 11 21.0 en Bourse.
+13 0 0.0 Puis l'empire s'élargit.
+13 1 1.7 En deux mille vingt-deux,
+13 2 2.8 Musk rachète Twitter pour environ
+13 3 4.3 quarante-quatre milliards de dollars,
+13 4 5.9 et le rebaptise X.
+13 5 7.9 En deux mille vingt-trois,
+13 6 9.1 il fonde xAI, sa société d'intelligence
+13 7 11.7 artificielle. Début deux mille
+13 8 13.6 vingt-cinq, il conseille même Donald
+13 9 15.3 Trump à la Maison-Blanche,
+13 10 16.7 avant de s'en éloigner fin mai.
+14 0 0.0 Et tout s'accélère.
+14 1 1.9 En novembre deux mille vingt-cinq,
+14 2 3.7 les actionnaires de Tesla approuvent pour
+14 3 5.6 Musk un plan de rémunération qui pourrait
+14 4 8.1 valoir mille milliards de dollars sur dix
+14 5 9.7 ans, si Tesla atteint des objectifs
+14 6 11.7 records. En février deux mille vingt-six,
+14 7 15.1 SpaceX absorbe xAI.
+14 8 17.0 Et le douze juin,
+14 9 18.2 SpaceX entre en Bourse :
+14 10 20.2 la plus grosse introduction de l'histoire.
+15 0 0.0 Alors pourquoi la fusion a-t-elle échoué ?
+15 1 2.2 D'abord, à cause d'un écart de
+15 2 3.9 rentabilité. Selon Electrek,
+15 3 6.0 les analystes attendent plus de cent dix
+15 4 7.7 milliards de dollars de résultat
+15 5 8.8 d'exploitation pour SpaceX en deux mille
+15 6 11.1 vingt-sept, contre environ dix-huit
+15 7 12.9 milliards pour Tesla.
+15 8 14.5 Et sur les quatre derniers trimestres,
+15 9 16.5 la marge d'exploitation de Tesla n'est que
+15 10 18.2 de trois virgule cinq pour cent.
+16 0 0.0 Autrement dit, SpaceX gagne beaucoup plus
+16 1 2.2 d'argent, mais les actionnaires de Tesla
+16 2 4.1 voulaient être payés cher pour céder leur
+16 3 5.7 entreprise. Selon le Wall Street Journal,
+16 4 8.5 cité par Electrek,
+16 5 10.0 les conseillers estimaient qu'il leur
+16 6 11.8 fallait une prime d'au moins vingt pour
+16 7 13.1 cent. L'analyste Dan Ives estime que
+16 8 16.2 Tesla devait être valorisée à plus de
+16 9 17.7 quatre cent soixante-quinze dollars par
+16 10 19.2 action pour qu'un accord se fasse.
+17 0 0.0 Pour les actionnaires de SpaceX,
+17 1 2.1 l'équation était inverse.
+17 2 3.7 Selon TechCrunch,
+17 3 5.0 une fusion entièrement en actions à ce
+17 4 6.7 prix aurait pu diluer leur part de près
+17 5 8.8 de moitié. Personne ne voulait payer pour
+17 6 11.1 l'autre. C'est tout le problème quand un
+17 7 13.2 même homme se trouve des deux côtés de la
+17 8 14.6 table.
+18 0 0.0 Musk le savait. Le vingt octobre,
+18 1 2.9 lors d'une conférence avec les
+18 2 4.0 investisseurs de SpaceX,
+18 3 5.8 il jugeait la fusion souhaitable,
+18 4 7.6 mais disait ne pas pouvoir y prendre part,
+18 5 9.6 en tant que partie en conflit d'intérêts.
+18 6 12.0 Il qualifiait même le processus d'«
+18 7 14.2 étrange numéro de kabuki »,
+18 8 16.1 du nom de ce théâtre japonais très
+18 9 17.5 codifié.
+19 0 0.0 D'autres obstacles pesaient.
+19 1 2.1 Selon Electrek, l'exposition de Tesla à la
+19 2 4.5 Chine se conciliait mal avec les contrats
+19 3 6.2 de sécurité nationale de SpaceX aux
+19 4 8.2 États-Unis. Et selon Al Jazeera,
+19 5 10.9 les autorités de contrôle auraient pu se
+19 6 12.5 montrer exigeantes,
+19 7 13.8 avec un Congrès qui passe aux démocrates
+19 8 15.6 en janvier.
+20 0 0.0 Qui gagne, qui perd ?
+20 1 1.9 Côté SpaceX, les investisseurs semblent
+20 2 3.6 soulagés. Vendredi onze décembre,
+20 3 6.2 l'action SpaceX a gagné près de quatre
+20 4 7.9 pour cent, à cent quarante-quatre dollars
+20 5 10.4 soixante-seize,
+20 6 11.3 selon The Motley Fool.
+20 7 13.6 Pour le site, la fin des négociations lève
+20 8 15.5 une incertitude.
+20 9 16.7 Le titre reste au-dessus de son prix
+20 10 18.2 d'introduction,
+20 11 19.3 fixé à cent trente-cinq dollars.
+21 0 0.0 Côté Tesla, c'est l'inverse.
+21 1 2.3 Une partie de la hausse récente reposait
+21 2 4.3 sur l'espoir de la fusion.
+21 3 6.0 Plusieurs banques ont abaissé leur
+21 4 7.4 objectif de cours :
+21 5 9.0 Baird, de quatre cent soixante-quinze à
+21 6 11.3 trois cent soixante-quinze dollars,
+21 7 13.4 JPMorgan, de quatre cent trente à trois
+21 8 15.9 cent quatre-vingts.
+21 9 17.4 Tesla doit maintenant prouver seule que
+21 10 19.0 ses robotaxis et son robot Optimus
+21 11 21.4 peuvent porter sa croissance.
+22 0 0.0 Pourtant, les deux entreprises restent
+22 1 1.9 liées. Selon TechCrunch,
+22 2 4.1 elles continuent de travailler ensemble,
+22 3 5.9 notamment sur Terafab,
+22 4 7.3 une usine de puces au Texas,
+22 5 9.2 avec au moins seize milliards huit cents
+22 6 10.8 millions de dollars déjà engagés.
+22 7 12.8 Le divorce est boursier,
+22 8 14.3 pas industriel.
+23 0 0.0 Et maintenant ? Le dossier peut-il revenir
+23 1 2.5 ? Pour la banque Macquarie,
+23 2 4.6 il n'y a pas de nouvelle transaction en
+23 3 5.9 vue, et toute fusion future exigerait un
+23 4 8.4 nouveau processus formel.
+23 5 10.3 Dan Ives, lui, pense qu'un accord pourrait
+23 6 12.6 encore se faire un jour,
+23 7 14.1 mais qu'il est clairement abandonné pour
+23 8 15.7 l'instant.
+24 0 0.0 Les parieurs, eux,
+24 1 1.4 ont changé d'avis très vite.
+24 2 3.3 Sur la plateforme de prédiction Kalshi,
+24 3 5.3 la probabilité d'un accord avant le
+24 4 6.8 premier janvier était de
+24 5 8.2 soixante-dix-sept pour cent le trois
+24 6 9.7 décembre. Le huit décembre,
+24 7 12.2 celle d'un accord avant le premier avril
+24 8 14.2 n'était plus que de vingt-cinq pour cent.
+24 9 16.7 Le signal à surveiller :
+24 10 18.2 la création d'un nouveau comité spécial,
+24 11 20.4 dans les documents boursiers.
+25 0 0.0 Au fond, cette semaine montre une limite
+25 1 1.9 de l'empire Musk :
+25 2 3.3 un homme peut tout contrôler,
+25 3 5.2 sauf le prix que ses actionnaires
+25 4 6.4 accordent à ses rêves.
+25 5 8.2 Et toi, qu'en penses-tu :
+25 6 10.3 Tesla et SpaceX doivent-elles finir par
+25 7 12.2 fusionner ? Dis-le en commentaire,
+25 8 14.5 et abonne-toi pour suivre la suite.

@@ -1,0 +1,39 @@
+{
+ "title": "Tesla et SpaceX : pourquoi la fusion du siècle a échoué",
+ "description": "Lundi 7 décembre, Tesla et SpaceX ont mis fin aux négociations de ce qui devait être le plus grand rapprochement d'entreprises de l'histoire : environ 3 400 milliards de dollars de valeur boursière réunis. En une séance, Tesla perd plus de 10 %. Pourquoi Elon Musk n'a-t-il pas réussi à marier ses propres entreprises ? On reprend les faits, on retrace l'histoire de Musk et de son empire (Zip2, PayPal, SpaceX, Tesla, l'année 2008, Twitter, xAI, l'entrée en Bourse de SpaceX), puis on regarde pourquoi la fusion a échoué et ce qui peut se passer.\n\nChapitres\n00:00 Introduction\n00:33 Le divorce\n02:08 1971 → 2026 : l'empire Musk\n04:46 Pourquoi ça a cassé\n06:22 Qui gagne, qui perd\n07:24 Et maintenant ?\n\nLes estimations de résultats 2027, la prime réclamée et la dilution possible sont des analyses de presse et d'analystes, pas des conditions officielles de la négociation, qui n'ont pas été publiées. La baisse de 15,4 % sur la semaine est mesurée en euros sur Xetra (Francfort).\n\nSources\n- Avis de Tesla à la SEC (8-K), 07/12/2026, et déclaration de SpaceX, via Electrek et The Motley Fool\n- Electrek, 07/12/2026 (8-K, comités, écart de rentabilité, prime selon le Wall Street Journal, marge de Tesla, propos de Musk du 20/10)\n- Al Jazeera, 07/12/2026 (valeurs en Bourse au 04/12, Dan Ives, Congrès)\n- Yahoo Finance, 07-08/12/2026 (clôture de Tesla à 368,12 $, −10,36 %, Macquarie)\n- TechCrunch, 08/12/2026 (participations de Musk, dilution, Terafab)\n- The Motley Fool, 11/12/2026 (message de Musk sur X, SpaceX +3,98 % à 144,76 $, objectifs de Baird et JPMorgan, Kalshi)\n- ad-hoc-news, 12/12/2026 (Tesla −15,44 % sur la semaine, Xetra)\n- Wikipédia (biographie d'Elon Musk, SpaceX, introduction en Bourse de SpaceX)\n\nPhotos : Wikimedia Commons (licences libres, auteurs crédités dans la vidéo). Vidéos : Pexels.",
+ "category": "TECH",
+ "chapters": {
+  "03": "LE DIVORCE",
+  "08": "1971 → 2026 : L'EMPIRE MUSK",
+  "15": "POURQUOI ÇA A CASSÉ",
+  "20": "QUI GAGNE, QUI PERD",
+  "23": "ET MAINTENANT ?"
+ },
+ "people": {
+  "musk": {
+   "name": "Elon Musk",
+   "role": "Patron de Tesla et de SpaceX"
+  },
+  "kimbal": {
+   "name": "Kimbal Musk",
+   "role": "Cofondateur de Zip2, frère d'Elon"
+  },
+  "eberhard": {
+   "name": "Martin Eberhard",
+   "role": "Cofondateur de Tesla (2003)"
+  },
+  "trump": {
+   "name": "Donald Trump",
+   "role": "Président des États-Unis"
+  },
+  "denholm": {
+   "name": "Robyn Denholm",
+   "role": "Présidente du conseil de Tesla"
+  },
+  "shotwell": {
+   "name": "Gwynne Shotwell",
+   "role": "Présidente de SpaceX"
+  }
+ },
+ "publishAt": "2026-12-13T10:00:00.000Z"
+}

@@ -74,3 +74,11 @@ dirigeant politique ou un État.
 - Faits : PCE 3,8 % / cœur 3,3 % en octobre ; −6 000 emplois en novembre, chômage 4 % ; médiane 4,6 % fin 2027 ; Warsh « Je n'ai pas reçu ce courriel », « Indépendant ne veut pas dire isolé » ; Banque du Canada à 2,75 % ; Brent ≈ 90 $ ; jour férié énergétique en Iran (09/12) ; BCE 16-17/12 (dépôt 2,50 %, hausse attendue) ; inflation zone euro 3,7 % (énergie +18 %) ; Pretto 25 ans 3,91 %.
 - Retour en arrière : la Fed face au pouvoir (1913, Nixon et Burns 1971-1972, chocs pétroliers 1973 et 1979, Volcker 1979-1982, Powell 2022-2023, serment de Warsh le 22/05/2026).
 - **Produit le 10/12 au matin** : 488 s de voix, 136 plans, temps D 35 % / P 29 % / V 28 % / C 7 %.
+
+## Semaine du 14 décembre 2026 (créneau du dimanche 13/12)
+### Dimanche 13/12 — 11:00 — TECH / IA / ENTREPRISES (aucun sujet prévu : choisi le 13/12 au matin)
+**Tesla et SpaceX : pourquoi la fusion du siècle a échoué** (slug `tesla-spacex-rupture`)
+- Pourquoi ce sujet : fait entreprises le plus fort de la semaine = fin des négociations Tesla–SpaceX annoncée le 07/12 (8-K de Tesla, comités spéciaux dissous) ; Nvidia, Anthropic et OpenAI déjà traités les 24/11, 29/11 et 06/12 ; GPT-6.3 Astra (11/12) sans impact boursier.
+- Faits : valeurs au 04/12 SpaceX 1 800 Md$ / Tesla 1 600 Md$ (Al Jazeera) ; Tesla 368,12 $ le 07/12 (−10,36 %, ≈ 168 Md$ effacés, Yahoo Finance) ; −15,44 % sur la semaine sur Xetra ; Musk ≈ 20 % de Tesla, > 80 % des votes de SpaceX ; message de Musk sur X le 08/12 ; écart de résultat 2027 > 110 contre ≈ 18 Md$, marge Tesla 3,5 % (Electrek) ; prime ≥ 20 % (WSJ via Electrek) ; Dan Ives > 475 $ ; dilution ≈ 50 % (TechCrunch) ; SpaceX +3,98 % à 144,76 $ le 11/12 ; Baird 475 → 375 $, JPMorgan 430 → 380 $ ; Kalshi 77 % → 25 % ; Terafab ≥ 16,8 Md$.
+- Retour en arrière : histoire d'Elon Musk (Pretoria 1971, Zip2, X.com/PayPal, SpaceX 2002, Tesla 2004, l'année 2008, Model S et Dragon 2012, atterrissage Falcon 9 2015, Twitter 2022, xAI 2023, DOGE 2025, plan de rémunération 11/2025, xAI dans SpaceX 02/2026, IPO SpaceX 12/06/2026).
+- **Produit le 13/12 au matin** : 479 s de voix, 128 plans, temps D 36 % / V 34 % / P 22 % / C 8 % (montage v2).
