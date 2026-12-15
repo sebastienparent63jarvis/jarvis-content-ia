@@ -1,0 +1,292 @@
+## 01 19.922
+0 0.0 Dans la nuit du vingt-trois au
+1 1.1 vingt-quatre décembre,
+2 2.3 à minuit et une minute,
+3 3.8 heure de Moscou,
+4 5.1 le front ukrainien est censé se taire.
+5 7.6 Plus d'artillerie,
+6 8.9 plus de missiles,
+7 10.1 plus de drones. Quarante-huit heures de
+8 12.3 silence, annoncées par Moscou et
+9 14.9 confirmées par Kiev.
+10 16.7 Et ce silence doit revenir deux autres
+11 18.3 fois avant le huit janvier.
+## 02 14.954
+0 0.0 Alors, cette trêve de Noël peut-elle
+1 1.9 vraiment tenir ?
+2 3.1 Et surtout, peut-elle ouvrir la porte à la
+3 5.3 paix ? Aujourd'hui,
+4 7.0 on reprend les faits,
+5 8.4 on remonte douze ans en arrière pour
+6 10.0 comprendre pourquoi les trêves
+7 11.0 précédentes ont échoué,
+8 12.7 et on regarde ce qui peut se passer en
+9 14.3 janvier.
+## 03 23.545
+0 0.0 Reprenons. Vendredi onze décembre,
+1 2.6 Donald Trump téléphone à Vladimir Poutine
+2 4.3 pendant quarante-cinq minutes,
+3 5.9 puis à Volodymyr Zelensky pendant une
+4 7.5 cinquantaine de minutes.
+5 8.9 Il annonce deux trêves,
+6 10.3 pour le Nouvel An et le Noël orthodoxe.
+7 13.2 Lundi quatorze décembre,
+8 14.4 au sommet du G20 à Miami,
+9 16.3 il en ajoute une troisième :
+10 18.0 Noël, le vingt-cinq décembre.
+11 20.9 Zelensky, lui, n'est pas invité à ce
+12 22.9 sommet.
+## 04 24.103
+0 0.0 Le ministère russe de la Défense publie
+1 2.0 les horaires. Du vingt-quatre au
+2 4.1 vingt-six décembre.
+3 5.4 Du trente et un décembre au deux janvier.
+4 8.1 Puis du six au huit janvier.
+5 9.9 Trois fois quarante-huit heures,
+6 11.5 toujours à partir de minuit et une minute.
+7 15.1 Petit détail : Trump parle des
+8 17.2 vingt-quatre, vingt-cinq et vingt-six.
+9 20.4 Dans le texte russe,
+10 21.9 tout s'arrête au tout début du vingt-six.
+## 05 20.991
+0 0.0 Le soir même, Volodymyr Zelensky confirme
+1 2.5 un accord sur les trois périodes.
+2 4.4 Mais il précise que les paramètres
+3 5.7 militaires doivent encore être finalisés
+4 7.3 avec Washington dans les prochains jours.
+5 9.8 Dès vendredi, il écrivait sur X :
+6 12.4 « Nous aimerions vraiment ne pas avoir à
+7 14.2 retourner à la guerre après cette trêve.
+8 15.9 » Car la pression monte sur lui.
+9 18.5 Trump lui a dit qu'il devait conclure un
+10 20.2 accord.
+## 06 13.932
+0 0.0 Pourquoi deux trêves de Noël ?
+1 1.8 Parce que la Russie orthodoxe célèbre Noël
+2 3.7 le sept janvier.
+3 5.0 L'Ukraine, elle,
+4 6.3 a déplacé sa fête officielle au vingt-cinq
+5 8.0 décembre, par une loi de deux mille
+6 9.9 vingt-trois. Même le calendrier raconte
+7 12.4 la rupture entre les deux pays.
+## 07 15.139
+0 0.0 À côté des trêves,
+1 1.1 il y a un échange de prisonniers.
+2 3.0 Trois mille quatre cent quatre personnes,
+3 5.4 mille sept cent deux de chaque côté,
+4 6.9 selon Donald Trump.
+5 8.7 Zelensky parle du plus grand échange de
+6 10.3 cette guerre. Le Kremlin évoque le quinze
+7 12.7 et le seize décembre,
+8 13.9 à titre provisoire.
+## 08 15.232
+0 0.0 Sur le papier, c'est un progrès réel.
+1 2.4 Il y a un an, en décembre deux mille
+2 4.4 vingt-cinq, le Kremlin avait refusé une
+3 6.7 trêve de Noël. Mais l'histoire invite à
+4 9.3 la prudence. Car entre Moscou et Kiev,
+5 12.4 on signe des cessez-le-feu depuis deux
+6 14.3 mille quatorze.
+## 09 24.009
+0 0.0 Tout commence cette année-là.
+1 1.9 En février, le président ukrainien Viktor
+2 4.4 Ianoukovitch, proche de Moscou,
+3 6.5 est renversé. En mars,
+4 8.7 la Russie annexe la Crimée.
+5 10.9 Au printemps, des séparatistes soutenus
+6 13.1 par Moscou prennent le contrôle d'une
+7 15.0 partie du Donbass,
+8 16.5 la grande région industrielle de l'est.
+9 18.8 L'enjeu est déjà là :
+10 20.3 l'Ukraine regarde vers l'Europe,
+11 21.9 et la Russie refuse de la voir partir.
+## 10 13.189
+0 0.0 Cinq septembre deux mille quatorze,
+1 2.3 à Minsk, en Biélorussie :
+2 4.4 premier cessez-le-feu.
+3 5.7 Il ne tient pas.
+4 7.0 Les combats reprennent,
+5 8.1 notamment autour de l'aéroport de Donetsk.
+6 10.5 Cinq mois plus tard,
+7 11.6 il faut tout recommencer.
+## 11 19.784
+0 0.0 Douze février deux mille quinze,
+1 2.1 toujours à Minsk.
+2 3.4 Angela Merkel, François Hollande,
+3 5.9 Vladimir Poutine et Petro Porochenko
+4 8.4 négocient pendant seize heures.
+5 10.0 Le cessez-le-feu entre en vigueur le
+6 12.0 quinze février.
+7 13.5 Trois jours plus tard,
+8 14.6 la ville de Debaltseve tombe quand même.
+9 17.0 Plus de deux mille cinq cents soldats
+10 18.4 ukrainiens s'en retirent.
+## 12 22.662
+0 0.0 Pourquoi cet échec ?
+1 1.7 À cause d'une question d'ordre.
+2 3.4 Pour Kiev, il fallait d'abord la sécurité
+3 5.8 : le retrait des forces russes et le
+4 8.0 contrôle de la frontière.
+5 9.6 Ensuite seulement,
+6 10.7 les élections dans le Donbass.
+7 12.6 Pour Moscou, c'était l'inverse :
+8 14.8 la politique d'abord,
+9 16.1 la frontière après.
+10 17.6 Personne n'a cédé.
+11 19.0 Retiens bien ce désaccord,
+12 20.4 il est au cœur de ce qui se joue
+13 21.7 aujourd'hui.
+## 13 17.973
+0 0.0 Le vingt-quatre février deux mille
+1 1.4 vingt-deux, la Russie envahit l'Ukraine.
+2 4.3 En septembre, Moscou proclame l'annexion
+3 6.7 de quatre régions,
+4 8.0 dont Donetsk et Zaporijjia,
+5 9.7 sans les contrôler entièrement.
+6 11.6 Depuis, la Russie veut obtenir ces terres.
+7 14.4 Et l'Ukraine veut des garanties pour ne
+8 16.1 pas être envahie une troisième fois.
+## 14 18.019
+0 0.0 Les trêves, elles,
+1 1.2 deviennent des parenthèses.
+2 3.0 Janvier deux mille vingt-trois :
+3 5.0 Poutine ordonne trente-six heures de pause
+4 6.7 pour le Noël orthodoxe.
+5 8.4 Kiev dénonce un piège cynique,
+6 10.0 et les combats continuent.
+7 11.6 Pâques deux mille vingt-cinq :
+8 13.5 trente heures de trêve.
+9 15.4 Zelensky compte deux mille neuf cent
+10 16.8 trente-cinq violations russes.
+## 15 17.044
+0 0.0 Pâques deux mille vingt-six :
+1 1.6 trente-deux heures.
+2 3.1 L'armée ukrainienne recense dix mille sept
+3 4.8 cent vingt et une violations.
+4 6.8 Moscou accuse Kiev à son tour,
+5 8.6 avec des bilans qui vont,
+6 9.8 selon les sources,
+7 11.1 de deux mille à plus de six mille cinq
+8 12.8 cents. Aucun de ces chiffres n'a été
+9 15.4 vérifié de façon indépendante.
+## 16 18.576
+0 0.0 Mais il y a un détail que l'on oublie.
+1 2.2 Pendant ces trente-deux heures,
+2 3.9 l'armée ukrainienne n'a enregistré aucun
+3 5.7 missile, aucun drone longue portée,
+4 8.2 aucune frappe aérienne.
+5 10.2 Le ciel s'était calmé.
+6 11.9 Le front, non. Une trêve peut donc échouer
+7 15.0 dans les tranchées,
+8 16.3 et offrir quand même une nuit de sommeil
+9 17.9 aux villes.
+## 17 19.272
+0 0.0 Dernier précédent,
+1 1.6 le onze octobre.
+2 3.2 Donald Trump proclame une trêve de
+3 4.6 l'énergie, avec effet immédiat.
+4 6.9 Zelensky dit en découvrir l'annonce.
+5 9.3 Deux jours plus tard,
+6 10.3 il signale six installations énergétiques
+7 12.7 touchées en une journée et trente-trois
+8 14.7 blessés. Trump,
+9 16.4 lui, assure que les deux camps ont commis
+10 18.3 des violations.
+## 18 26.517
+0 0.0 Alors, qu'est-ce qui a changé en décembre
+1 2.3 ? D'abord, le délai.
+2 4.5 À Pâques, la pause avait été annoncée deux
+3 6.5 jours avant. Cette fois,
+4 8.4 il reste dix jours pour fixer les règles.
+5 10.5 Ensuite, la répétition :
+6 12.9 trois pauses en quinze jours,
+7 14.6 donc trois tests successifs.
+8 17.5 Jared Kushner, négociateur de Donald
+9 19.3 Trump, l'admet :
+10 20.3 il n'y a aucune garantie de succès.
+11 22.5 Et à ce stade, aucun mécanisme de
+12 24.4 surveillance n'a été rendu public.
+## 19 19.179
+0 0.0 Car sur le terrain,
+1 1.6 rien ne s'est arrêté.
+2 3.3 Vendredi, le jour même de l'annonce,
+3 5.8 des drones russes ont frappé des bus à
+4 7.9 Zaporijjia : au moins vingt-cinq morts,
+5 10.6 selon Al Jazeera.
+6 12.8 Entre juin et novembre,
+7 14.2 les Nations unies ont recensé plus de deux
+8 16.1 mille quatre-vingts civils tués dans les
+9 17.8 zones tenues par Kiev.
+## 20 23.313
+0 0.0 Et sur la carte ?
+1 1.6 La Russie occupe environ un cinquième de
+2 3.4 l'Ukraine. Son état-major revendique plus
+3 5.8 de huit mille kilomètres carrés conquis
+4 7.3 cette année. Le média Euromaidan Press,
+5 10.3 à partir des cartes ukrainiennes
+6 11.6 DeepState, arrive à moins de neuf cents,
+7 14.3 une fois déduits les terrains repris.
+8 16.4 Neuf fois moins.
+9 17.7 Le patron de la CIA,
+10 19.1 John Ratcliffe, parle,
+11 21.2 lui, de quasi-impasse stratégique.
+## 21 22.106
+0 0.0 Pourtant, Vladimir Poutine ne baisse pas
+1 2.0 ses exigences. Le neuf décembre,
+2 4.4 il dit vouloir toute la région de
+3 5.7 Zaporijjia, et il fait du reste de
+4 7.7 Donetsk une priorité.
+5 9.6 Lundi, en visioconférence devant le G20,
+6 12.4 il nie toute invasion.
+7 13.9 Et il pose une condition :
+8 15.8 le pouvoir ukrainien doit d'abord
+9 17.1 confirmer sa légitimité.
+10 18.9 Sans cela, dit-il,
+11 20.8 pas de traité de paix.
+## 22 20.666
+0 0.0 Tu reconnais le désaccord de Minsk ?
+1 2.0 Zelensky veut un cessez-le-feu et des
+2 4.0 garanties d'abord,
+3 5.2 les élections et la question des
+4 6.8 territoires ensuite.
+5 8.5 Moscou veut la politique d'abord.
+6 10.4 Les Européens, eux,
+7 12.0 poussent pour la suite.
+8 13.9 Friedrich Merz prévient qu'une trêve seule
+9 15.7 ne suffit pas. Emmanuel Macron demande
+10 18.1 des propositions concrètes pour en faire
+11 19.7 une vraie trêve.
+## 23 16.068
+0 0.0 Et maintenant ? Premier scénario :
+1 2.9 les trois pauses tiennent à peu près,
+2 4.6 et les négociateurs s'en servent pour
+3 6.0 prolonger. C'est ce qu'espère Kiev.
+4 9.0 Deuxième scénario,
+5 10.0 celui de Pâques :
+6 11.2 le ciel se calme,
+7 12.3 le front continue,
+8 13.6 et chacun publie son décompte de
+9 14.9 violations.
+## 24 18.622
+0 0.0 Troisième scénario :
+1 1.7 un incident fait tout basculer.
+2 4.2 Moscou a déjà prévenu qu'elle répondrait à
+3 6.0 toute violation,
+4 7.2 ou à toute frappe sur son territoire.
+5 9.6 Trois choses à surveiller :
+6 11.6 l'échange de prisonniers,
+7 13.2 les règles militaires encore à fixer,
+8 15.6 et la nuit du vingt-trois au vingt-quatre
+9 17.5 décembre.
+## 25 22.152
+0 0.0 Alors, une trêve de Noël,
+1 2.4 est-ce le début de la paix,
+2 4.1 ou juste une pause avant la suite ?
+3 6.9 L'histoire des douze dernières années dit
+4 8.5 : méfiance. Mais pour les familles qui
+5 11.5 attendent un prisonnier,
+6 13.1 ou une nuit sans sirène,
+7 14.6 six jours, c'est déjà beaucoup.
+8 17.4 Et toi, tu y crois ?
+9 19.2 Dis-le en commentaire,
+10 20.4 et abonne-toi pour suivre la suite.
