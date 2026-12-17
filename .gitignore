@@ -4,3 +4,4 @@ dist
 
 # Studio : images sources téléchargées pour une production (non versionnées)
 studio/productions/*/imgs/
+studio/productions/*/pxthumbs/
