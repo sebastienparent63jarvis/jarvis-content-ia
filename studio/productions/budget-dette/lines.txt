@@ -1,0 +1,294 @@
+[01] 14.7s
+  0 0.0 Deux cents millions d'euros.
+  1 2.2 C'est ce que l'État français devrait payer
+  2 3.8 chaque jour, l'an prochain,
+  3 5.8 rien qu'en intérêts sur sa dette.
+  4 7.7 Pas pour la rembourser.
+  5 9.3 Juste pour avoir le droit de la garder.
+  6 11.5 Sur l'année, cela fait près de
+  7 13.1 soixante-treize milliards d'euros.
+[02] 17.6s
+  0 0.0 Et ce budget, celui de deux mille
+  1 1.6 vingt-sept, est en train d'être adopté
+  2 3.6 sans vote direct des députés.
+  3 6.0 Alors, qui va payer ?
+  4 8.8 Aujourd'hui, on regarde ce que contient ce
+  5 10.9 budget, on remonte cinquante ans en
+  6 12.9 arrière pour comprendre comment la dette
+  7 14.5 est arrivée là,
+  8 15.6 et on voit ce que cela change pour toi.
+[03] 18.1s
+  0 0.0 Reprenons. Mercredi seize décembre au
+  1 2.8 soir, le Premier ministre,
+  2 4.5 Sébastien Lecornu,
+  3 5.9 engage la responsabilité de son
+  4 7.3 gouvernement. Deux fois :
+  5 9.3 sur le budget de l'État,
+  6 10.8 puis sur celui de la Sécurité sociale.
+  7 13.3 C'est le fameux quarante-neuf trois.
+  8 15.5 Le sixième et le septième en deux
+  9 17.2 semaines.
+[04] 18.2s
+  0 0.0 Le principe est simple :
+  1 1.6 le texte passe sans vote,
+  2 3.1 sauf si une majorité de députés renverse
+  3 4.8 le gouvernement.
+  4 5.9 Il faut deux cent quatre-vingt-huit voix.
+  5 8.7 Quelques heures plus tôt,
+  6 10.3 la motion socialiste en a réuni cent
+  7 11.8 soixante-sept. Le Rassemblement national
+  8 14.2 n'a pas voulu censurer.
+  9 15.8 L'adoption définitive est attendue ce
+  10 17.4 vendredi.
+[05] 18.8s
+  0 0.0 Personne n'est vraiment satisfait.
+  1 2.1 La socialiste Christine Pirès Beaune
+  2 4.7 dénonce l'absence de dialogue du
+  3 6.0 gouvernement. Pour le Rassemblement
+  4 8.2 national, Christophe Bentz promet mieux
+  5 10.4 qu'une censure :
+  6 11.3 « une sanction, une élection ».
+  7 14.0 Sébastien Lecornu,
+  8 15.0 lui, vise le Sénat :
+  9 16.8 il n'aurait pas saisi la main tendue.
+[06] 19.1s
+  0 0.0 L'objectif affiché tient en un chiffre :
+  1 2.4 cinq pour cent. C'est le déficit prévu
+  2 4.6 l'an prochain, par rapport à la richesse
+  3 6.5 produite par le pays.
+  4 8.3 Cette année, il devrait finir à cinq
+  5 10.2 virgule quatre.
+  6 11.6 Le ministre de l'Économie,
+  7 13.0 Roland Lescure, parle d'une cible
+  8 15.0 intangible. Mais même à cinq pour cent,
+  9 17.5 la dette continue de grossir.
+[07] 19.5s
+  0 0.0 Car dans le budget de l'État,
+  1 1.4 la ligne qui augmente le plus,
+  2 3.1 ce n'est ni l'école,
+  3 4.3 ni l'armée. Ce sont les intérêts.
+  4 7.0 Cinquante et un virgule six milliards
+  5 8.7 payés par l'État en deux mille
+  6 10.0 vingt-cinq. Près de soixante-treize
+  7 11.9 milliards inscrits dans le projet pour
+  8 13.5 deux mille vingt-sept.
+  9 14.9 Plus vingt et un milliards en deux ans.
+  10 17.0 C'est presque autant que tout le budget de
+  11 18.8 la Défense.
+[08] 11.2s
+  0 0.0 Comment en est-on arrivé là ?
+  1 2.1 Pour le comprendre,
+  2 3.2 il faut remonter à une année précise :
+  3 5.4 mille neuf cent soixante-quatorze.
+  4 7.7 C'est la dernière fois que les comptes
+  5 9.0 publics français ont fini dans le vert.
+[09] 15.0s
+  0 0.0 À l'époque, le premier choc pétrolier
+  1 1.9 vient de frapper.
+  2 3.0 Le prix du baril s'envole,
+  3 4.5 la croissance ralentit,
+  4 5.9 le chômage s'installe.
+  5 7.7 Valéry Giscard d'Estaing arrive à
+  6 9.1 l'Élysée. L'État dépense pour soutenir
+  7 11.2 l'économie, et les déficits commencent.
+  8 13.7 Ils ne s'arrêteront plus.
+[10] 14.8s
+  0 0.0 En mille neuf cent quatre-vingt,
+  1 2.1 la dette ne pèse encore qu'environ vingt
+  2 3.6 et un pour cent de la richesse nationale.
+  3 6.5 Quinze ans plus tard,
+  4 7.6 elle dépasse la moitié.
+  5 9.3 La gauche a gouverné,
+  6 10.5 la droite aussi.
+  7 12.0 Les majorités changent,
+  8 13.4 le déficit reste.
+[11] 13.1s
+  0 0.0 En mille neuf cent quatre-vingt-douze,
+  1 2.0 l'Europe fixe pourtant des limites.
+  2 3.6 C'est le traité de Maastricht :
+  3 5.2 trois pour cent de déficit,
+  4 6.7 soixante pour cent de dette.
+  5 8.3 La France signe.
+  6 9.7 Elle finira par dépasser les deux limites.
+  7 11.8 Et pas qu'une fois.
+[12] 13.5s
+  0 0.0 Puis arrivent deux crises.
+  1 1.6 Deux mille huit :
+  2 2.6 la banque Lehman Brothers fait faillite,
+  3 4.7 et l'économie mondiale plonge.
+  4 6.4 En France, la dette passe d'environ
+  5 8.0 soixante-cinq pour cent en deux mille
+  6 9.7 sept à environ quatre-vingt-cinq pour
+  7 11.6 cent en deux mille dix.
+[13] 13.8s
+  0 0.0 Deux mille vingt :
+  1 1.4 le Covid. Emmanuel Macron promet de
+  2 4.6 protéger les entreprises et les salariés,
+  3 7.1 « quoi qu'il en coûte ».
+  4 9.4 En un an, la dette bondit d'environ
+  5 11.5 quatre-vingt-dix-huit à cent quinze pour
+  6 13.3 cent.
+[14] 17.9s
+  0 0.0 Et pourtant, à ce moment-là,
+  1 2.3 personne ne s'affole.
+  2 3.8 Pourquoi ? Parce que l'argent est presque
+  3 5.8 gratuit. En deux mille dix-neuf,
+  4 8.1 l'État emprunte en moyenne à zéro virgule
+  5 10.2 onze pour cent.
+  6 11.8 En juin deux mille vingt,
+  7 13.3 certains investisseurs acceptent même des
+  8 15.0 taux négatifs. Ils paient pour prêter à
+  9 17.1 la France.
+[15] 14.3s
+  0 0.0 Voilà l'anesthésie.
+  1 1.8 La dette montait,
+  2 2.6 mais la facture,
+  3 3.7 non. En deux mille vingt,
+  4 6.4 les intérêts ne pesaient que un virgule
+  5 8.6 deux pour cent de la richesse nationale.
+  6 10.7 Aujourd'hui, c'est environ deux virgule
+  7 12.7 cinq. Le double.
+[16] 16.7s
+  0 0.0 Car l'inflation est revenue,
+  1 1.5 et les banques centrales ont relevé leurs
+  2 3.3 taux. Or un État ne rembourse presque
+  3 5.7 jamais vraiment.
+  4 7.1 Quand un emprunt arrive à échéance,
+  5 9.1 il en signe un nouveau.
+  6 10.9 Les vieux prêts à taux zéro sont donc
+  7 12.5 remplacés, un par un,
+  8 14.5 par des prêts à plus de trois et demi pour
+  9 16.2 cent.
+[17] 21.3s
+  0 0.0 Pour cent milliards empruntés au taux de
+  1 1.8 deux mille dix-neuf,
+  2 3.4 l'État payait cent dix millions d'euros
+  3 4.9 par an. Au taux moyen de cette année,
+  4 7.8 il paie trois milliards et demi.
+  5 9.9 Trente fois plus,
+  6 11.2 pour la même somme.
+  7 12.7 Et en deux mille vingt-sept,
+  8 14.2 il prévoit d'emprunter trois cent quarante
+  9 15.8 milliards. Un record.
+  10 18.2 Plus de la moitié servira simplement à
+  11 19.8 rembourser d'anciens emprunts.
+[18] 15.2s
+  0 0.0 Entre-temps, la dette a fait tomber des
+  1 1.7 gouvernements. En décembre deux mille
+  2 3.8 vingt-quatre, Michel Barnier est renversé
+  3 5.8 sur le budget de la Sécurité sociale.
+  4 8.1 En septembre deux mille vingt-cinq,
+  5 10.4 François Bayrou demande la confiance des
+  6 11.9 députés, justement au nom de la dette.
+  7 14.2 Il la perd.
+[19] 28.6s
+  0 0.0 Mais le vrai juge,
+  1 1.5 ce sont les investisseurs.
+  2 3.4 Ce sont eux qui fixent le taux.
+  3 5.3 Des banques, des assureurs,
+  4 7.1 des fonds. Près de soixante pour cent de
+  5 9.5 la dette de l'État est détenue par des
+  6 11.0 investisseurs étrangers.
+  7 12.8 Le vingt-deux octobre,
+  8 14.0 le taux français à dix ans a dépassé cinq
+  9 15.7 pour cent, du jamais vu depuis deux mille
+  10 17.8 deux. Il est redescendu :
+  11 19.6 quatre virgule quarante et un pour cent,
+  12 21.5 mercredi. L'Allemagne,
+  13 23.3 elle, emprunte à trois virgule zéro neuf.
+  14 26.1 Cet écart, c'est le prix de la confiance.
+[20] 18.5s
+  0 0.0 Et les agences de notation ont prévenu.
+  1 2.4 Fitch, le trente octobre.
+  2 4.4 Standard and Poor's,
+  3 5.8 le vingt-sept novembre.
+  4 7.4 Les deux gardent la note A plus,
+  5 9.3 mais avec une perspective négative.
+  6 11.4 Dans le même temps,
+  7 12.4 l'économie recule :
+  8 13.9 moins zéro virgule deux pour cent au
+  9 15.8 troisième trimestre.
+  10 16.9 C'est une récession technique.
+[21] 16.9s
+  0 0.0 Alors, concrètement,
+  1 1.5 qui paie ? D'abord,
+  2 3.3 une partie des retraités.
+  3 4.7 Aujourd'hui, ils déduisent dix pour cent
+  4 6.3 de leurs pensions avant impôt,
+  5 7.9 jusqu'à quatre mille quatre cent
+  6 9.2 trente-neuf euros.
+  7 10.3 Ce plafond tomberait à mille euros.
+  8 12.0 Pour un foyer taxé à trente pour cent,
+  9 14.2 cela peut faire environ mille euros
+  10 15.7 d'impôt en plus par an.
+[22] 18.9s
+  0 0.0 Les foyers qui ne paient pas d'impôt
+  1 1.5 aujourd'hui seraient protégés.
+  2 3.2 Et les pensions suivraient bien
+  3 4.4 l'inflation, alors qu'une désindexation
+  4 6.8 partielle avait été envisagée.
+  5 8.9 Ensuite, les très grandes entreprises :
+  6 11.6 leur surtaxe est reconduite une troisième
+  7 13.2 année. Enfin, la télévision payante,
+  8 16.6 dont la TVA passerait de dix à vingt pour
+  9 18.4 cent.
+[23] 18.5s
+  0 0.0 À l'inverse, certains y gagnent.
+  1 2.5 Le plafond des dons familiaux exonérés
+  2 4.2 passerait d'environ trente-deux mille à
+  3 6.1 soixante-dix mille euros.
+  4 7.7 Et le prêt à taux zéro s'ouvrirait
+  5 9.2 davantage aux moins de trente-cinq ans.
+  6 11.5 Voilà le budget :
+  7 12.8 des impôts ciblés,
+  8 13.9 quelques cadeaux,
+  9 15.1 et une facture d'intérêts qui,
+  10 16.4 elle, ne se négocie pas.
+[24] 16.7s
+  0 0.0 Et maintenant ? Le gouvernement prévoit
+  1 2.4 lui-même près de quatre-vingt-sept
+  2 3.7 milliards d'intérêts en deux mille
+  3 4.9 vingt-huit, puis quatre-vingt-dix-sept en
+  4 7.0 deux mille vingt-neuf.
+  5 8.7 Le Sénat voit la barre des cent milliards
+  6 10.3 franchie en deux mille trente.
+  7 12.1 Sauf si les taux baissent,
+  8 13.4 si la croissance repart,
+  9 14.8 ou si le déficit se réduit pour de bon.
+[27] 26.0s
+  0 0.0 Quel effort faudrait-il ?
+  1 1.7 L'agence Fitch l'évalue à trois virgule
+  2 3.6 cinq pour cent de la richesse nationale,
+  3 5.3 au total, simplement pour stabiliser la
+  4 7.6 dette. À l'échelle de la France,
+  5 10.2 c'est une centaine de milliards d'euros.
+  6 12.4 Faut-il s'affoler ?
+  7 13.8 Pas forcément. La France continue
+  8 16.0 d'emprunter, et l'écart avec l'Allemagne
+  9 18.0 s'est même réduit depuis octobre.
+  10 20.1 Mais plus on attend,
+  11 21.4 plus la facture d'intérêts prend de la
+  12 22.9 place, et moins il en reste pour tout le
+  13 25.3 reste.
+[25] 17.5s
+  0 0.0 Trois choses à surveiller.
+  1 2.2 La Banque centrale européenne,
+  2 3.7 qui se réunit ce jeudi :
+  3 5.7 au moment où nous préparons cette vidéo,
+  4 7.9 une nouvelle hausse de taux est attendue.
+  5 10.1 Le vote final et le nouveau chiffre de la
+  6 12.1 dette, attendus ce vendredi.
+  7 14.2 Et la présidentielle,
+  8 15.5 les dix-huit avril et deux mai.
+[26] 17.6s
+  0 0.0 Parce qu'au fond,
+  1 0.9 la vraie question sera posée là.
+  2 3.0 Faut-il dépenser moins,
+  3 4.0 taxer davantage,
+  4 5.1 ou miser sur la croissance ?
+  5 6.9 Aucune réponse n'est gratuite.
+  6 8.5 Fin juin, la dette représentait
+  7 10.4 cinquante-deux mille euros par habitant.
+  8 12.4 Et toi, tu ferais quoi ?
+  9 14.6 Dis-le en commentaire,
+  10 15.7 et abonne-toi pour suivre la suite.

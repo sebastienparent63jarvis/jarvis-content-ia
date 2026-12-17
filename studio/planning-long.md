@@ -89,3 +89,10 @@ dirigeant politique ou un État.
 - Faits : 24-26/12, 31/12-2/01, 6-8/01, à partir de 00 h 01 heure de Moscou ; appels de Trump le 11/12 (45 et ≈ 50 min) ; échange de 3 404 prisonniers (dates provisoires 15-16/12) ; Poutine au G20 (14/12) : « légitimité » de Kiev avant tout traité ; trêve de Pâques 2026 : 10 721 violations selon Kiev, 1 971 (UPI) ou 6 558 (OSW) selon Moscou ; gains russes 2026 : > 8 100 km² revendiqués, 891 km² nets (Euromaidan Press / DeepState) ; ONU : ≥ 2 087 civils tués de juin à novembre.
 - Retour en arrière : 2014 → 2026 (Maïdan, Crimée, Donbass, Minsk 1 et 2, Debaltseve, invasion de 2022, trêves de 2023, 2025, 2026), fil rouge « sécurité d'abord ou politique d'abord ».
 - **Produit le 15/12 au matin** : 487 s de voix, 138 plans, temps D 35 % / V 29 % / P 26 % / C 10 %.
+
+### Jeudi 17/12 — 18:00 — ÉCONOMIE / ÉNERGIE (aucun sujet prévu : choisi le 17/12 au matin)
+**Budget 2027 : qui paie les 73 milliards d'intérêts ?** (slug `budget-dette`)
+- Pourquoi ce sujet : fait économique français le plus fort de la semaine = 49.3 de lecture définitive sur le budget 2027 (16/12 au soir), adoption attendue le 18/12. Écartés : la BCE (décision du 17/12 à 14 h 15, donc périmée à 18 h, et angle taux déjà traité le 10/12), le pétrole (déjà traité les 26/11 et 03/12).
+- Faits : charge de la dette de l'État 51,6 Md€ (2025) → 72,9 Md€ (PLF 2027 ; l'Ifrap donne 75,9 sur la copie de décembre) ; motion PS 167 voix sur 288 ; déficit 5,4 % → 5 % ; emprunts 2027 340 Md€ ; taux 10 ans 4,41 % contre 3,09 % pour l'Allemagne (16/12) ; Fitch (30/10) et S&P (27/11) A+ perspective négative ; PIB T3 −0,2 % ; plafond de l'abattement des retraités 4 439 → 1 000 €.
+- Retour en arrière : 1974 → 2020 (dernier excédent, choc pétrolier, Maastricht, crise de 2008, Covid, taux négatifs).
+- **Produit le 17/12 au matin** : 472 s de voix, 146 plans, temps D 37 % / V 37 % / P 20 % / C 5 %.

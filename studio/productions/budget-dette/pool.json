@@ -1,0 +1,296 @@
+[
+{
+"id": "bercy",
+"file": "imgs/bercy.jpg",
+"w": 1024,
+"h": 681,
+"by": "amerune",
+"lic": "CC BY 2.0",
+"landing": "https://www.flickr.com/photos/72511054@N00/3955909103"
+},
+{
+"id": "pbourbon",
+"file": "imgs/pbourbon.jpg",
+"w": 4511,
+"h": 3007,
+"by": "ZeusUpsistos",
+"lic": "CC BY-SA 4.0",
+"landing": "https://commons.wikimedia.org/w/index.php?curid=141130271"
+},
+{
+"id": "lecornu",
+"file": "imgs/lecornu.jpg",
+"w": 1307,
+"h": 1962,
+"by": "U.S. Secretary of Defense",
+"lic": "Public domain",
+"landing": "https://commons.wikimedia.org/wiki/File:S%C3%A9bastien_Lecornu_2024_(2x3_crop).jpg",
+"person": "lecornu"
+},
+{
+"id": "matignon2",
+"file": "imgs/matignon2.jpg",
+"w": 5616,
+"h": 3744,
+"by": "ScareCriterion12",
+"lic": "CC BY-SA 4.0",
+"landing": "https://commons.wikimedia.org/w/index.php?curid=76942033"
+},
+{
+"id": "hemi",
+"file": "imgs/hemi.jpg",
+"w": 4608,
+"h": 3456,
+"by": "Sunala",
+"lic": "CC BY-SA 3.0",
+"landing": "https://commons.wikimedia.org/w/index.php?curid=25058850"
+},
+{
+"id": "an",
+"file": "imgs/an.jpg",
+"w": 1920,
+"h": 1278,
+"by": "Jebulon",
+"lic": "CC0",
+"landing": "https://commons.wikimedia.org/wiki/File:Concorde_Assembl%C3%A9e_Nationale.jpg"
+},
+{
+"id": "pbourbon2",
+"file": "imgs/pbourbon2.jpg",
+"w": 4281,
+"h": 2408,
+"by": "ZeusUpsistos",
+"lic": "CC BY-SA 4.0",
+"landing": "https://commons.wikimedia.org/w/index.php?curid=141130261"
+},
+{
+"id": "lecgen",
+"file": "imgs/lecgen.jpg",
+"w": 6299,
+"h": 4201,
+"by": "Thomas Padilla / European Union, 2025 / EC - Audiovisual Service",
+"lic": "CC BY 4.0",
+"landing": "https://commons.wikimedia.org/w/index.php?curid=179526098"
+},
+{
+"id": "senat",
+"file": "imgs/senat.jpg",
+"w": 1920,
+"h": 1439,
+"by": "Soleil1409",
+"lic": "CC BY-SA 4.0",
+"landing": "https://commons.wikimedia.org/wiki/File:S%C3%A9nat,_h%C3%A9micycle.jpg"
+},
+{
+"id": "lescure",
+"file": "imgs/lescure.jpg",
+"w": 1920,
+"h": 1078,
+"by": "Actu44",
+"lic": "CC BY 4.0",
+"landing": "https://commons.wikimedia.org/wiki/File:Roland-Lescure.jpg",
+"person": "lescure"
+},
+{
+"id": "bercy3",
+"file": "imgs/bercy3.jpg",
+"w": 1024,
+"h": 683,
+"by": "corno.fulgur75",
+"lic": "CC BY 2.0",
+"landing": "https://www.flickr.com/photos/129231073@N06/22824880527"
+},
+{
+"id": "rafale2",
+"file": "imgs/rafale2.jpg",
+"w": 1024,
+"h": 683,
+"by": "bensljul",
+"lic": "CC BY 2.0",
+"landing": "https://www.flickr.com/photos/130134646@N06/35075332653"
+},
+{
+"id": "francs",
+"file": "imgs/francs.jpg",
+"w": 1830,
+"h": 923,
+"by": "Copyleft",
+"lic": "CC BY-SA 4.0",
+"landing": "https://commons.wikimedia.org/wiki/File:Pieces_type_Semeuse_5_francs_-_distinction_Argent_et_Ferronickel.jpg"
+},
+{
+"id": "vge",
+"file": "imgs/vge.jpg",
+"w": 2116,
+"h": 2808,
+"by": "Karel van Milleghem, Christian Lambiotte / European Communities, 1974 / EC - Aud",
+"lic": "CC BY 4.0",
+"landing": "https://commons.wikimedia.org/w/index.php?curid=137799581",
+"person": "vge"
+},
+{
+"id": "maas",
+"file": "imgs/maas.jpg",
+"w": 1920,
+"h": 1825,
+"by": "Kleon3",
+"lic": "CC BY-SA 4.0",
+"landing": "https://commons.wikimedia.org/wiki/File:2023_Maastricht,_Gouvernement_aan_de_Maas_(22).jpg"
+},
+{
+"id": "lehman",
+"file": "imgs/lehman.jpg",
+"w": 1920,
+"h": 2560,
+"by": "David Shankbone",
+"lic": "CC BY-SA 3.0",
+"landing": "https://commons.wikimedia.org/wiki/File:Lehman_Brothers_Times_Square_by_David_Shankbone.jpg"
+},
+{
+"id": "covid2",
+"file": "imgs/covid2.jpg",
+"w": 1920,
+"h": 1263,
+"by": "ERIC SALARD from Paris, FRANCE",
+"lic": "CC BY-SA 2.0",
+"landing": "https://commons.wikimedia.org/wiki/File:COVID-19_Paris_confinement,_Place_Charles_de_Gaulle,_26_mars_2020.jpg"
+},
+{
+"id": "macron",
+"file": "imgs/macron.jpg",
+"w": 1515,
+"h": 2096,
+"by": "Nebojša Tejić",
+"lic": "Public domain",
+"landing": "https://commons.wikimedia.org/wiki/File:Emmanuel_Macron_2025_(cropped).jpg",
+"person": "macron"
+},
+{
+"id": "covid3",
+"file": "imgs/covid3.jpg",
+"w": 1920,
+"h": 1080,
+"by": "ERIC SALARD from Paris, FRANCE",
+"lic": "CC BY-SA 2.0",
+"landing": "https://commons.wikimedia.org/wiki/File:COVID-19_Paris_confinement,_Avenue_de_la_Grande_Arm%C3%A9e,_26_mars_2020_002.jpg"
+},
+{
+"id": "euro10",
+"file": "imgs/euro10.jpg",
+"w": 960,
+"h": 540,
+"by": "Europa credito urgente",
+"lic": "CC BY-SA 4.0",
+"landing": "https://commons.wikimedia.org/wiki/File:983706158-billet-de-10-euros-billet-de-20-euros-billet-de-50-euros-liasse-de-billets_(1).jpg"
+},
+{
+"id": "bdf",
+"file": "imgs/bdf.jpg",
+"w": 1920,
+"h": 1859,
+"by": "Boubloub",
+"lic": "CC0",
+"landing": "https://commons.wikimedia.org/wiki/File:Paris_BdF.jpg"
+},
+{
+"id": "ecb3",
+"file": "imgs/ecb3.jpg",
+"w": 1920,
+"h": 1281,
+"by": "Norbert Nagel",
+"lic": "CC BY-SA 4.0",
+"landing": "https://commons.wikimedia.org/wiki/File:European_Central_Bank_Frankfurt_Germany_18_Feb_2023.jpg"
+},
+{
+"id": "barnier",
+"file": "imgs/barnier.jpg",
+"w": 1029,
+"h": 1610,
+"by": "Florian David Pm",
+"lic": "CC BY-SA 4.0",
+"landing": "https://commons.wikimedia.org/wiki/File:Barnier_cropped.jpg",
+"person": "barnier"
+},
+{
+"id": "bayrou2",
+"file": "imgs/bayrou2.jpg",
+"w": 1920,
+"h": 1281,
+"by": "Thomas Padilla / European Union, 2025 / EC - Audiovisual Service",
+"lic": "CC BY 4.0",
+"landing": "https://commons.wikimedia.org/wiki/File:Magnus_Brunner_%26_Fran%C3%A7ois_Bayrou_-_2025.jpg",
+"person": "bayrou"
+},
+{
+"id": "brong2",
+"file": "imgs/brong2.jpg",
+"w": 1920,
+"h": 1280,
+"by": "Arthur Weidmann",
+"lic": "CC BY-SA 4.0",
+"landing": "https://commons.wikimedia.org/wiki/File:Palais_Brongniart_Facade.jpg"
+},
+{
+"id": "fitch2",
+"file": "imgs/fitch2.jpg",
+"w": 1024,
+"h": 768,
+"by": "SolvencyIIWire",
+"lic": "CC BY 2.0",
+"landing": "https://www.flickr.com/photos/63355685@N02/6224011245"
+},
+{
+"id": "snp2",
+"file": "imgs/snp2.jpg",
+"w": 1024,
+"h": 683,
+"by": "eflon",
+"lic": "CC BY 2.0",
+"landing": "https://www.flickr.com/photos/23094783@N03/25477273332"
+},
+{
+"id": "bercy5",
+"file": "imgs/bercy5.jpg",
+"w": 5184,
+"h": 3456,
+"by": "Fred Romero from Paris, France",
+"lic": "CC BY 2.0",
+"landing": "https://commons.wikimedia.org/w/index.php?curid=97178810"
+},
+{
+"id": "senat2",
+"file": "imgs/senat2.jpg",
+"w": 1920,
+"h": 1440,
+"by": "Tangopaso",
+"lic": "Public domain",
+"landing": "https://commons.wikimedia.org/wiki/File:H%C3%A9micycle_du_S%C3%A9nat_(est).jpg"
+},
+{
+"id": "fitch",
+"file": "imgs/fitch.jpg",
+"w": 1024,
+"h": 768,
+"by": "Dirty S",
+"lic": "CC BY 2.0",
+"landing": "https://www.flickr.com/photos/8056362@N02/8358373419"
+},
+{
+"id": "classe2",
+"file": "imgs/classe2.jpg",
+"w": 1936,
+"h": 2592,
+"by": "Celette",
+"lic": "CC BY-SA 3.0",
+"landing": "https://commons.wikimedia.org/w/index.php?curid=15526187"
+},
+{
+"id": "ecb",
+"file": "imgs/ecb.jpg",
+"w": 1920,
+"h": 3001,
+"by": "NorbertNagel",
+"lic": "CC BY-SA 4.0",
+"landing": "https://commons.wikimedia.org/wiki/File:European_Central_Bank_-_Frankfurt_-_Germany_-_March_8th_2026.jpg"
+}
+]
