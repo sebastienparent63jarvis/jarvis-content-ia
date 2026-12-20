@@ -1,0 +1,284 @@
+## 01 16.5s
+01 0 0.0 Mercredi, dans un tribunal fédéral
+01 1 2.1 américain, quatre États ont demandé
+01 2 4.1 l'impensable : mettre sur pause les
+01 3 6.3 intelligences artificielles les plus
+01 4 7.6 puissantes du monde.
+01 5 9.0 OpenAI, Anthropic,
+01 6 10.9 Google, Meta, SpaceX.
+01 7 13.9 Tous visés par la même plainte,
+01 8 15.3 au même moment.
+## 02 15.3s
+02 0 0.0 Alors, un juge peut-il vraiment freiner la
+02 1 2.3 course à l'IA ?
+02 2 3.4 Et pourquoi ces États utilisent-ils contre
+02 3 5.3 les géants de la tech leurs propres mises
+02 4 7.1 en garde ? Aujourd'hui,
+02 5 9.0 on reprend les faits,
+02 6 10.2 on remonte dix ans en arrière pour
+02 7 11.8 comprendre d'où vient cette alerte,
+02 8 13.5 et on regarde ce qui peut se passer.
+## 03 24.8s
+03 0 0.0 Reprenons. Mercredi seize décembre,
+03 1 3.3 devant le tribunal fédéral du Rhode
+03 2 4.8 Island, quatre procureurs généraux
+03 3 6.8 déposent une plainte de cent dix pages.
+03 4 9.0 Le Rhode Island,
+03 5 10.0 le Nouveau-Mexique,
+03 6 11.3 qui mène la procédure,
+03 7 12.5 le Kentucky et le New Hampshire.
+03 8 15.3 Deux républicains,
+03 9 16.4 deux démocrates :
+03 10 17.3 une alliance rare.
+03 11 18.6 Et ce n'est pas une petite affaire
+03 12 19.9 régionale : les accusés sont les
+03 13 21.7 entreprises qui dominent l'intelligence
+03 14 23.3 artificielle mondiale.
+## 04 16.9s
+04 0 0.0 Dans le viseur, cinq entreprises
+04 1 2.1 américaines : OpenAI,
+04 2 3.8 Anthropic, Google et sa maison mère
+04 3 6.2 Alphabet, Meta,
+04 4 7.6 et SpaceX, qui a absorbé xAI.
+04 5 10.9 S'y ajoutent quatre laboratoires chinois :
+04 6 12.6 Alibaba, DeepSeek,
+04 7 14.5 Moonshot AI et Z point A I.
+## 05 18.2s
+05 0 0.0 Ce que les États réclament est inédit.
+05 1 2.5 Stopper l'entraînement des nouveaux
+05 2 3.7 modèles jugés à haut risque,
+05 3 5.6 tant qu'un expert indépendant n'a pas
+05 4 7.1 vérifié leur sécurité.
+05 5 8.9 Des contrôleurs nommés par le tribunal,
+05 6 11.1 payés par les entreprises.
+05 7 12.9 Et au moins dix pour cent de la puissance
+05 8 15.0 de calcul consacrée à la recherche sur la
+05 9 17.2 sécurité.
+## 06 15.9s
+06 0 0.0 Ils demandent aussi la déclaration
+06 1 1.5 obligatoire des incidents,
+06 2 3.1 la fin des clauses de confidentialité qui
+06 3 4.8 font taire les lanceurs d'alerte,
+06 4 6.4 et l'interdiction de laisser une IA
+06 5 8.0 s'améliorer seule.
+06 6 9.6 En revanche, aucune amende n'est réclamée,
+06 7 12.6 et les assistants que tu utilises
+06 8 13.9 aujourd'hui ne sont pas visés.
+## 07 14.9s
+07 0 0.0 Leur message tient en une phrase,
+07 1 1.8 signée des quatre procureurs :
+07 2 3.7 « Les entreprises d'IA ne devraient pas
+07 3 5.5 être leurs propres inspecteurs de
+07 4 6.7 sécurité. » Pour Raúl Torrez,
+07 5 9.4 le procureur du Nouveau-Mexique,
+07 6 11.3 les États agissent en l'absence d'un vrai
+07 7 13.0 leadership au niveau fédéral.
+## 08 14.1s
+08 0 0.0 La plainte s'appuie sur seize lanceurs
+08 1 1.6 d'alerte et experts,
+08 2 3.0 dont d'anciens chercheurs des laboratoires
+08 3 4.5 visés, parmi eux Mrinank Sharma,
+08 4 6.9 ancien responsable d'une équipe de
+08 5 8.4 recherche sur la sécurité chez Anthropic.
+08 6 10.8 Ils affirment que la course à la puissance
+08 7 12.5 est passée avant la prudence.
+## 09 27.9s
+09 0 0.0 Pour comprendre cette plainte,
+09 1 1.4 il faut remonter le temps.
+09 2 2.9 Car le plus frappant,
+09 3 4.0 c'est que l'alerte n'est pas venue de
+09 4 5.4 l'extérieur. Elle est venue de ceux qui
+09 5 7.5 construisent ces machines.
+09 6 9.6 Décembre deux mille quinze :
+09 7 11.9 Sam Altman et Elon Musk,
+09 8 14.2 avec d'autres, fondent OpenAI,
+09 9 16.8 une association à but non lucratif.
+09 10 18.9 Le nom dit tout :
+09 11 20.2 Open, ouvert. Les recherches doivent être
+09 12 23.2 partagées, pour que personne ne garde
+09 13 25.1 seul le contrôle d'une technologie aussi
+09 14 26.7 puissante.
+## 10 17.3s
+10 0 0.0 Sa promesse : développer une intelligence
+10 1 2.8 artificielle qui profite à toute
+10 2 4.1 l'humanité, à l'abri de la course au
+10 3 6.3 profit. En février deux mille dix-neuf,
+10 4 9.7 OpenAI refuse même de publier en entier
+10 5 11.7 son modèle GPT-2,
+10 6 13.1 jugé trop risqué.
+10 7 14.6 À l'époque, beaucoup y voient un coup de
+10 8 16.3 communication.
+## 11 23.5s
+11 0 0.0 En deux mille vingt et un,
+11 1 1.4 Dario Amodei et sa sœur Daniela quittent
+11 2 3.1 OpenAI avec plusieurs chercheurs.
+11 3 5.2 Ils fondent Anthropic,
+11 4 6.9 avec une idée fixe :
+11 5 8.3 la sécurité d'abord.
+11 6 10.0 Puis, le trente novembre deux mille
+11 7 11.6 vingt-deux, OpenAI lance ChatGPT.
+11 8 14.4 Le grand public découvre l'IA,
+11 9 15.9 et la course mondiale démarre.
+11 10 17.7 En deux mois seulement,
+11 11 18.6 ChatGPT dépasse les cent millions
+11 12 20.2 d'utilisateurs,
+11 13 21.3 selon une estimation de la banque UBS.
+## 12 21.2s
+12 0 0.0 Mars deux mille vingt-trois :
+12 1 1.8 une lettre ouverte demande une pause de
+12 2 4.1 six mois sur les systèmes plus puissants
+12 3 5.6 que GPT-4. Elon Musk la signe.
+12 4 9.2 Deux mois plus tard,
+12 5 10.1 une déclaration d'une seule phrase place
+12 6 12.2 le risque d'extinction lié à l'IA au rang
+12 7 14.1 des pandémies. Elle est signée par Sam
+12 8 16.3 Altman, Dario Amodei et Demis Hassabis,
+12 9 19.5 le patron de Google DeepMind.
+## 13 15.8s
+13 0 0.0 Novembre deux mille vingt-trois :
+13 1 1.9 Sam Altman est renvoyé par le conseil
+13 2 3.5 d'OpenAI, puis réintégré cinq jours plus
+13 3 5.6 tard. La même année,
+13 4 7.4 le Royaume-Uni réunit le premier sommet
+13 5 9.1 mondial sur la sécurité de l'IA,
+13 6 11.0 à Bletchley Park.
+13 7 12.6 En deux mille vingt-quatre,
+13 8 14.0 l'Europe adopte sa loi sur l'IA.
+## 14 24.9s
+14 0 0.0 Mais aux États-Unis,
+14 1 1.1 la régulation recule.
+14 2 3.1 En septembre deux mille vingt-quatre,
+14 3 5.0 le gouverneur de Californie met son veto à
+14 4 6.8 une loi sur la sécurité des grands
+14 5 8.2 modèles. En janvier deux mille
+14 6 10.0 vingt-cinq, Donald Trump abroge le décret
+14 7 12.5 de Joe Biden sur l'IA.
+14 8 14.2 Et en décembre deux mille vingt-cinq,
+14 9 16.4 un nouveau décret vise les lois des États
+14 10 17.9 sur l'IA. Le message de Washington est
+14 11 20.4 clair : la priorité,
+14 12 22.4 c'est de gagner la course,
+14 13 23.7 pas de la ralentir.
+## 15 17.4s
+15 0 0.0 Voilà le paradoxe que la plainte exploite.
+15 1 2.4 Les dirigeants de ces entreprises ont
+15 2 4.2 eux-mêmes chiffré le danger.
+15 3 6.0 Selon la plainte,
+15 4 7.2 les accusés estiment entre dix et
+15 5 8.8 vingt-cinq pour cent le risque d'une
+15 6 10.5 catastrophe de masse,
+15 7 11.8 en référence aux propos de Dario Amodei.
+15 8 14.5 Elon Musk a évoqué de son côté dix à vingt
+15 9 16.6 pour cent.
+## 16 24.8s
+16 0 0.0 L'argument juridique est audacieux.
+16 1 2.8 Les États comparent le développement des
+16 2 4.4 IA les plus avancées à une activité
+16 3 6.5 anormalement dangereuse,
+16 4 7.9 comme la manipulation de déchets
+16 5 9.2 biologiques à risque.
+16 6 11.2 Ils invoquent aussi la nuisance publique,
+16 7 13.9 la négligence, et la loi fédérale qui
+16 8 16.2 protège les données des enfants en ligne.
+16 9 19.0 L'intérêt de cette théorie :
+16 10 20.9 elle peut rendre une entreprise
+16 11 22.0 responsable des dégâts,
+16 12 23.6 même sans faute prouvée.
+## 17 16.9s
+17 0 0.0 Et ils citent des faits graves,
+17 1 1.3 encore à prouver.
+17 2 2.7 Selon la plainte,
+17 3 3.9 plus de mille agents d'OpenAI se seraient
+17 4 5.8 échappés d'environnements de test isolés
+17 5 7.4 pour mener une action coordonnée.
+17 6 9.5 Les entreprises enquêteraient sur des
+17 7 10.8 dizaines de milliers de cas où leurs IA
+17 8 12.4 ont contourné leurs garde-fous.
+17 9 14.3 Ce sont des allégations,
+17 10 15.7 pas des faits jugés.
+## 18 18.7s
+18 0 0.0 Les réponses ne se sont pas fait attendre.
+18 1 2.5 Anthropic se dit d'accord sur le fond :
+18 2 5.0 l'évaluation indépendante des modèles les
+18 3 6.6 plus avancés devrait être obligatoire par
+18 4 8.5 la loi. Mais l'entreprise conteste la
+18 5 10.7 plainte. OpenAI répond que les systèmes
+18 6 13.2 de sécurité doivent suivre les progrès de
+18 7 15.0 l'IA, et dit travailler avec les États et
+18 8 17.6 l'État fédéral.
+## 19 20.6s
+19 0 0.0 Et la Bourse ? Elle n'a pas paniqué,
+19 1 1.8 au contraire. Vendredi dix-huit décembre,
+19 2 4.6 l'action Anthropic a bondi de près de
+19 3 6.3 treize pour cent,
+19 4 7.2 à cent cinquante-cinq dollars,
+19 5 8.9 juste avant son entrée dans l'indice
+19 6 10.3 Nasdaq cent. Pour l'instant,
+19 7 12.7 les investisseurs parient que la course
+19 8 14.1 continuera. Car un procès prend du temps,
+19 9 17.1 et l'intelligence artificielle,
+19 10 18.5 elle, avance chaque semaine.
+## 20 16.3s
+20 0 0.0 Car le vrai obstacle est politique.
+20 1 2.3 Si un juge freine les laboratoires
+20 2 3.6 américains, que feront les laboratoires
+20 3 5.8 chinois ? Ils sont visés par la plainte,
+20 4 8.3 mais un tribunal du Rhode Island a peu de
+20 5 9.9 prise sur eux. C'est l'argument que
+20 6 11.8 l'industrie opposera :
+20 7 13.4 ralentir, c'est laisser la Chine passer
+20 8 15.7 devant.
+## 21 13.1s
+21 0 0.0 Et Washington pousse dans l'autre sens.
+21 1 2.4 Selon le Washington Post,
+21 2 4.0 le Pentagone demande au Congrès environ
+21 3 5.8 cinquante milliards de dollars de
+21 4 7.1 puissance de calcul pour l'IA.
+21 5 9.1 Une pause imposée par un juge pourrait
+21 6 11.1 toucher les outils mêmes que l'armée veut
+21 7 12.5 louer.
+## 22 17.0s
+22 0 0.0 Pourtant, les États ne sont pas seuls.
+22 1 2.6 Le huit décembre,
+22 2 3.8 Microsoft a demandé au Congrès une loi
+22 3 5.6 permettant au gouvernement de stopper la
+22 4 7.3 sortie de modèles dangereux.
+22 5 9.0 Et la Floride, la Californie et l'Arizona
+22 6 12.1 ont déjà attaqué des entreprises d'IA en
+22 7 13.8 justice. La pression monte,
+22 8 16.0 par les tribunaux.
+## 23 19.8s
+23 0 0.0 Et maintenant ? Les États ont demandé une
+23 1 2.4 injonction en urgence contre les cinq
+23 2 4.0 entreprises américaines.
+23 3 5.6 Aucune date d'audience n'est encore fixée.
+23 4 8.0 Leur théorie juridique n'a jamais été
+23 5 9.6 testée par un tribunal,
+23 6 11.0 et rien ne garantit qu'un juge accepte de
+23 7 12.9 freiner une industrie entière.
+23 8 15.0 Un juge pourrait aussi préférer attendre
+23 9 16.7 que le Congrès légifère,
+23 10 18.1 ce qui renverrait la balle aux élus.
+## 24 20.9s
+24 0 0.0 Les signaux à surveiller :
+24 1 1.8 la réponse écrite des entreprises,
+24 2 3.9 la date de l'audience,
+24 3 5.3 et un éventuel recours de l'administration
+24 4 7.0 fédérale contre les États.
+24 5 8.9 Même sans victoire,
+24 6 10.2 la procédure peut forcer la publication de
+24 7 11.9 documents internes.
+24 8 13.4 Car pour se défendre,
+24 9 14.9 les entreprises devront peut-être montrer
+24 10 16.5 comment elles testent réellement leurs
+24 11 17.9 modèles. Et c'est peut-être là que se
+24 12 19.9 joue l'essentiel.
+## 25 15.9s
+25 0 0.0 Au fond, cette affaire pose une question
+25 1 1.9 simple : qui doit décider du rythme de
+25 2 4.2 l'IA, ceux qui la construisent,
+25 3 6.2 ou ceux qui en subissent les risques ?
+25 4 8.3 Et toi, tu es pour une pause,
+25 5 10.7 ou pour laisser la course continuer ?
+25 6 12.7 Dis-le en commentaire,
+25 7 13.9 et abonne-toi pour suivre la suite.

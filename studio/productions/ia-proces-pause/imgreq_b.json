@@ -1,0 +1,15 @@
+{"runId":"ia-proces-pause-b","topic":"entrepreneurs, business executives, computer scientists, lawyers and politicians",
+"context":["businessman","entrepreneur","computer scientist","artificial intelligence researcher","business executive","chief executive officer","investor","lawyer","attorney general","politician","President of the United States","Governor of California"],
+"entities":[
+{"name":"Sam Altman","type":"person"},
+{"name":"Elon Musk","type":"person"},
+{"name":"Daniela Amodei","type":"person"},
+{"name":"Demis Hassabis","type":"person"},
+{"name":"Peter Neronha","type":"person"},
+{"name":"Raúl Torrez","type":"person"},
+{"name":"Russell Coleman","type":"person"},
+{"name":"John Formella","type":"person"},
+{"name":"Donald Trump","type":"person"},
+{"name":"Joe Biden","type":"person"},
+{"name":"Gavin Newsom","type":"person"}],
+"keywords":["Sam Altman","Demis Hassabis","Elon Musk","Raúl Torrez attorney general","Peter Neronha"]}
