@@ -1,0 +1,252 @@
+[
+{
+"id": "plant2",
+"file": "imgs/plant2.jpg",
+"w": 1920,
+"h": 1080,
+"by": "Bjoertvedt",
+"lic": "CC BY-SA 4.0",
+"landing": "https://commons.wikimedia.org/wiki/File:Sava_by_Bari%C4%8D_IMG_0802_baric_explosives_plant.jpg"
+},
+{
+"id": "kremlin2",
+"file": "imgs/kremlin2.jpg",
+"w": 1920,
+"h": 1280,
+"by": "Vyacheslav Argenberg",
+"lic": "CC BY 4.0",
+"landing": "https://commons.wikimedia.org/wiki/File:Iconic_view_of_Moscow_Kremlin,_Moscow,_Russia.jpg"
+},
+{
+"id": "plant",
+"file": "imgs/plant.jpg",
+"w": 1500,
+"h": 1146,
+"by": "Bjoertvedt",
+"lic": "CC BY 4.0",
+"landing": "https://commons.wikimedia.org/wiki/File:Explosives_factory_Prva_Iskra_in_Bari%C4%8D_2015.jpg"
+},
+{
+"id": "baric",
+"file": "imgs/baric.jpg",
+"w": 1920,
+"h": 1283,
+"by": "Radak111",
+"lic": "CC BY-SA 4.0",
+"landing": "https://commons.wikimedia.org/wiki/File:Pogled_sa_brda_iz_Bari%C4%8Da.jpg"
+},
+{
+"id": "senate",
+"file": "imgs/senate.jpg",
+"w": 1920,
+"h": 1280,
+"by": "Angel Miklashevsky",
+"lic": "CC BY-SA 4.0",
+"landing": "https://commons.wikimedia.org/wiki/File:Kremlin_Senate_03.jpg"
+},
+{
+"id": "kremlin",
+"file": "imgs/kremlin.jpg",
+"w": 1920,
+"h": 1212,
+"by": "A.Savin",
+"lic": "CC BY-SA 3.0",
+"landing": "https://commons.wikimedia.org/wiki/File:Moscow_05-2012_Kremlin_22.jpg"
+},
+{
+"id": "eurojust",
+"file": "imgs/eurojust.jpg",
+"w": 1200,
+"h": 800,
+"by": "Eurojust",
+"lic": "CC0",
+"landing": "https://commons.wikimedia.org/wiki/File:Eurojust-building-2017.jpg"
+},
+{
+"id": "sulina",
+"file": "imgs/sulina.jpg",
+"w": 1920,
+"h": 1440,
+"by": "Nenea hartia",
+"lic": "CC BY-SA 4.0",
+"landing": "https://commons.wikimedia.org/wiki/File:Danube_in_Sulina,_Romania.01.jpg"
+},
+{
+"id": "f16",
+"file": "imgs/f16.jpg",
+"w": 1280,
+"h": 924,
+"by": "VictorCozmei",
+"lic": "CC BY-SA 4.0",
+"landing": "https://commons.wikimedia.org/wiki/File:Romanian_F-16.jpg"
+},
+{
+"id": "dan",
+"file": "imgs/dan.jpg",
+"w": 405,
+"h": 540,
+"by": "U.S. Embassy Romania",
+"lic": "Public domain",
+"landing": "https://commons.wikimedia.org/wiki/File:Nicusor_Dan_in_2026.jpg",
+"person": "dan"
+},
+{
+"id": "kremlin3",
+"file": "imgs/kremlin3.jpg",
+"w": 1920,
+"h": 1276,
+"by": "Vyacheslav Argenberg",
+"lic": "CC BY 4.0",
+"landing": "https://commons.wikimedia.org/wiki/File:Moscow_Kremlin,_Moscow,_Russia.jpg"
+},
+{
+"id": "munich",
+"file": "imgs/munich.jpg",
+"w": 1920,
+"h": 1080,
+"by": "kremlin.ru",
+"lic": "CC BY 4.0",
+"landing": "https://commons.wikimedia.org/wiki/File:Putin_in_Munchen.jpg",
+"person": "putin"
+},
+{
+"id": "msc",
+"file": "imgs/msc.jpg",
+"w": 1920,
+"h": 1254,
+"by": "Cherie A. Thurlby",
+"lic": "Public domain",
+"landing": "https://commons.wikimedia.org/wiki/File:Defense.gov_photo_essay_070210-D-7203T-015.jpg"
+},
+{
+"id": "bronze",
+"file": "imgs/bronze.jpg",
+"w": 1600,
+"h": 1200,
+"by": "User:Leena Hietanen",
+"lic": "CC BY-SA 3.0",
+"landing": "https://commons.wikimedia.org/w/index.php?curid=2004812"
+},
+{
+"id": "geras2",
+"file": "imgs/geras2.jpg",
+"w": 720,
+"h": 556,
+"by": "mil.ru",
+"lic": "CC BY-SA 4.0",
+"landing": "https://commons.wikimedia.org/wiki/File:Waleri_Wassiljewitsch_Gerassimow.png",
+"person": "geras"
+},
+{
+"id": "geras",
+"file": "imgs/geras.jpg",
+"w": 1920,
+"h": 2715,
+"by": "Vadim Savitsky",
+"lic": "CC BY 4.0",
+"landing": "https://commons.wikimedia.org/wiki/File:%D0%9D%D0%93%D0%A8_%D0%92%D0%A1_%D0%A0%D0%A4_%D0%92.%D0%92._%D0%93%D0%B5%D1%80%D0%B0%D1%81%D0%B8%D0%BC%D0%BE%D0%B2.jpg",
+"person": "geras"
+},
+{
+"id": "czernin",
+"file": "imgs/czernin.jpg",
+"w": 1920,
+"h": 1074,
+"by": "Perituss",
+"lic": "CC0",
+"landing": "https://commons.wikimedia.org/wiki/File:Czernin_Palace.jpg"
+},
+{
+"id": "salis",
+"file": "imgs/salis.jpg",
+"w": 1295,
+"h": 1096,
+"by": "Andrew Dunn (Website: http://www.andrewdunnphoto.com/)",
+"lic": "CC BY-SA 2.0",
+"landing": "https://commons.wikimedia.org/wiki/File:Salisbury_Cathedral.jpg"
+},
+{
+"id": "dhl3",
+"file": "imgs/dhl3.jpg",
+"w": 1920,
+"h": 1440,
+"by": "Jemimus",
+"lic": "CC BY 2.0",
+"landing": "https://commons.wikimedia.org/wiki/File:DHL_Netherlands_warehouse_working_area_-_IMG_3173.jpg"
+},
+{
+"id": "dhl",
+"file": "imgs/dhl.jpg",
+"w": 1920,
+"h": 1080,
+"by": "BWard 1997",
+"lic": "CC BY 4.0",
+"landing": "https://commons.wikimedia.org/wiki/File:DHL_G-DHLP_B767-316(ER)(BCF)_EMA_10-4-2025.jpg"
+},
+{
+"id": "putin3",
+"file": "imgs/putin3.jpg",
+"w": 1880,
+"h": 1160,
+"by": "Presidential Executive Office of Russia",
+"lic": "CC BY 4.0",
+"landing": "https://commons.wikimedia.org/w/index.php?curid=123041577",
+"person": "putin"
+},
+{
+"id": "rutte2",
+"file": "imgs/rutte2.jpg",
+"w": 1920,
+"h": 1281,
+"by": "U.S. Army Staff Sergeant Annalise Guckenberger",
+"lic": "Public domain",
+"landing": "https://commons.wikimedia.org/wiki/File:Mark_Rutte_-_260923-Z-XK345-1001.jpg"
+},
+{
+"id": "themis",
+"file": "imgs/themis.jpg",
+"w": 1920,
+"h": 1280,
+"by": "Milrem Robotics",
+"lic": "CC BY-SA 4.0",
+"landing": "https://commons.wikimedia.org/wiki/File:THeMIS_5th_generation_UGV.jpg"
+},
+{
+"id": "rutte",
+"file": "imgs/rutte.jpg",
+"w": 1738,
+"h": 2471,
+"by": "European Commission (Christophe Licoppe)",
+"lic": "CC BY 4.0",
+"landing": "https://commons.wikimedia.org/wiki/File:Mark_Rutte,_23.03.23_(cropped).jpg",
+"person": "rutte"
+},
+{
+"id": "macron",
+"file": "imgs/macron.jpg",
+"w": 1515,
+"h": 2096,
+"by": "Nebojša Tejić",
+"lic": "Public domain",
+"landing": "https://commons.wikimedia.org/wiki/File:Emmanuel_Macron_2025_(cropped).jpg",
+"person": "macron"
+},
+{
+"id": "f16b",
+"file": "imgs/f16b.jpg",
+"w": 1920,
+"h": 1225,
+"by": "Capt. Andrew Layton",
+"lic": "Public domain",
+"landing": "https://commons.wikimedia.org/wiki/File:Romanian_F-16_during_Operation_Castle_Forge.jpg"
+},
+{
+"id": "sulinalh",
+"file": "imgs/sulinalh.jpg",
+"w": 1920,
+"h": 1280,
+"by": "HaSt",
+"lic": "CC BY-SA 4.0",
+"landing": "https://commons.wikimedia.org/wiki/File:Sulina_-_alter_Leuchtturm_(1802).jpg"
+}
+]

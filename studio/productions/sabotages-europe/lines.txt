@@ -1,0 +1,255 @@
+01 0 0 Douze décembre, trois heures trente-huit
+01 1 2.4 du matin. À Barič,
+01 2 4.3 dans la banlieue de Belgrade,
+01 3 5.5 le sol tremble. Une usine qui travaille
+01 4 7.9 pour l'industrie de défense part en
+01 5 9.2 fumée. Six jours plus tard,
+01 6 11.4 en mer Noire, trois navires marchands sont
+01 7 13.6 touchés par des drones au large de la
+01 8 15.1 Roumanie.
+02 0 0 Deux pays européens,
+02 1 1.6 deux drames, et un même nom qui revient :
+02 2 4.5 la Russie. Alors,
+02 3 6.8 Moscou est-elle derrière ?
+02 4 8.4 Et surtout, jusqu'où peut aller cette
+02 5 10.7 campagne de sabotages ?
+02 6 12.3 Aujourd'hui, on reprend les faits,
+02 7 14.7 on remonte trente-cinq ans en arrière pour
+02 8 16.5 comprendre la stratégie russe,
+02 9 18.2 et on regarde ce qui peut se passer en
+02 10 20.0 deux mille vingt-sept.
+03 0 0 Commençons par la Serbie.
+03 1 1.7 L'usine s'appelle Prva Iskra.
+03 2 4.0 Fondée en mille neuf cent trente-huit,
+03 3 5.9 elle recycle surtout des matières
+03 4 7.2 explosives tirées de vieilles munitions.
+03 5 9.5 Entre trois heures trente-huit et trois
+03 6 11.5 heures cinquante-cinq,
+03 7 13.4 plusieurs déflagrations se succèdent.
+03 8 15.4 On les entend jusqu'à Timișoara,
+03 9 16.9 en Roumanie.
+04 0 0 Le bilan, donné le dix-neuf décembre par
+04 1 2.3 le président par intérim Aleksandar Čupić
+04 2 4.3 : seize morts et plus de mille sept cents
+04 3 7.4 blessés. Selon le ministère de
+04 4 9.6 l'Intérieur, quarante-huit personnes ont
+04 5 11.7 été sorties des décombres,
+04 6 13.3 et des milliers d'habitants ont dû être
+04 7 14.8 évacués. La Serbie décrète trois jours de
+04 8 17.7 deuil national.
+04 9 18.9 Le feu n'est éteint que le seize décembre,
+04 10 21.2 quatre jours après le drame.
+05 0 0 Pourquoi cette usine intéresse autant ?
+05 1 2.6 Selon un document interne du gouvernement
+05 2 4.3 serbe, cité par le New York Times,
+05 3 6.5 seize tonnes de pentolite devaient partir
+05 4 8.2 le quatorze décembre,
+05 5 9.5 deux jours après le drame,
+05 6 11.0 vers la branche logistique du groupe
+05 7 12.4 tchèque STV. Un groupe qui compte parmi
+05 8 14.5 les grands fournisseurs de munitions de
+05 9 15.9 l'Ukraine.
+06 0 0 Le dix-neuf décembre,
+06 1 1.4 le New York Times affirme que le
+06 2 2.6 renseignement américain attribue le drame
+06 3 4.3 au GRU, le service de renseignement
+06 4 6.7 militaire russe.
+06 5 8.2 Les sources sont anonymes,
+06 6 9.7 aucune preuve n'est publiée.
+06 7 11.9 Le lendemain, Bloomberg ajoute que l'usine
+06 8 14.2 figurait sur une liste de cibles
+06 9 15.6 potentielles du renseignement russe,
+06 10 17.7 ce qui, précisent ses sources,
+06 11 20.2 ne prouve pas que Moscou soit responsable.
+07 0 0 Côté serbe, la prudence domine.
+07 1 2.3 Le patron du renseignement militaire dit
+07 2 3.9 ne détenir aucun élément pointant vers un
+07 3 5.7 sabotage. Le président par intérim répète
+07 4 8.2 qu'aucune piste n'est écartée.
+07 5 10.1 Moscou, elle, dénonce des insinuations.
+07 6 13.2 Lundi, Bruxelles s'est dite profondément
+07 7 15.5 préoccupée par ces informations,
+07 8 17.5 et une équipe d'enquêteurs européens
+07 9 18.9 d'Eurojust est attendue en Serbie.
+08 0 0 Deuxième front :
+08 1 2.1 la mer Noire. Vendredi dix-huit décembre,
+08 2 5.4 près de Sulina, le port roumain à
+08 3 7.2 l'embouchure du Danube,
+08 4 8.7 trois navires sont touchés en quelques
+08 5 10.2 heures. Le pétrolier Oris Sofi,
+08 6 12.8 sous pavillon panaméen,
+08 7 14.4 prend feu. Il naviguait à vide vers le
+08 8 16.8 port ukrainien d'Izmaïl.
+09 0 0 Le cargo GMA Sultan et le porte-conteneurs
+09 1 2.8 Queen B Two sont touchés à leur tour.
+09 2 5.6 Selon Al Jazeera,
+09 3 6.8 tout l'équipage du pétrolier est secouru,
+09 4 8.9 sauf son capitaine,
+09 5 10.0 porté disparu. Les trois navires venaient
+09 6 12.6 de ports turcs et faisaient route vers
+09 7 14.1 des ports du Danube,
+09 8 15.3 deux en Ukraine,
+09 9 16.7 un en Roumanie. Le lendemain,
+09 10 19.7 un F-16 roumain abat un drone entré dans
+09 11 22.0 l'espace aérien du pays.
+10 0 0 Cette fois, le président roumain Nicușor
+10 1 2.0 Dan ne prend plus de gants.
+10 2 3.9 Samedi, il affirme que les drones sont,
+10 3 6.0 sans aucun doute,
+10 4 7.1 des drones russes envoyés depuis la
+10 5 8.5 Crimée. Sa preuve :
+10 6 10.6 leur trajectoire.
+10 7 12.6 Moscou accuse Kiev de faire monter la
+10 8 14.2 tension. Selon le média The Insider,
+10 9 16.9 au moins dix-huit navires civils ont été
+10 10 18.6 touchés au large de la Roumanie et de la
+10 11 20.5 Bulgarie depuis début octobre.
+11 0 0 Pour comprendre cette stratégie,
+11 1 2.0 il faut remonter à mille neuf cent
+11 2 3.4 quatre-vingt-onze.
+11 3 4.6 L'Union soviétique disparaît.
+11 4 6.5 La Russie perd son glacis en Europe de
+11 5 8.1 l'Est. En mille neuf cent
+11 6 9.7 quatre-vingt-dix-neuf,
+11 7 11.1 la Pologne, la Tchéquie et la Hongrie
+11 8 13.6 entrent dans l'OTAN.
+11 9 14.9 En deux mille quatre,
+11 10 16.1 les pays baltes,
+11 11 16.9 la Roumanie et la Bulgarie suivent.
+12 0 0 Pour Moscou, c'est la grande crainte :
+12 1 2.8 l'Alliance à ses portes.
+12 2 4.9 En février deux mille sept,
+12 3 6.4 à Munich, Vladimir Poutine dénonce
+12 4 8.7 publiquement l'élargissement de l'OTAN.
+12 5 11.1 Deux mois plus tard,
+12 6 12.3 l'Estonie subit une vague de cyberattaques
+12 7 14.1 massives, après le déplacement d'un
+12 8 16.0 monument soviétique.
+12 9 17.6 En deux mille huit,
+12 10 18.7 c'est la guerre en Géorgie.
+13 0 0 En février deux mille treize,
+13 1 1.7 le chef d'état-major russe,
+13 2 3.4 Valeri Guerassimov,
+13 3 5.1 publie un article resté célèbre.
+13 4 7.2 Il y écrit que, dans les conflits
+13 5 9.1 modernes, les moyens non militaires
+13 6 11.0 pèsent davantage que les armes,
+13 7 12.8 dans un rapport de quatre contre un.
+13 8 14.9 Désinformation, pression économique,
+13 9 17.4 opérations clandestines :
+13 10 19.1 la frontière entre guerre et paix devient
+13 11 20.6 floue.
+14 0 0 Deux mille quatorze,
+14 1 1.0 en République tchèque.
+14 2 2.5 À Vrbětice, deux dépôts de munitions
+14 3 4.4 explosent, en octobre puis en décembre.
+14 4 7.4 Deux employés perdent la vie.
+14 5 9.3 Il faudra attendre avril deux mille vingt
+14 6 11.1 et un pour que Prague accuse l'unité
+14 7 13.1 vingt-neuf mille cent cinquante-cinq du
+14 8 14.8 GRU, et expulse dix-huit diplomates
+14 9 17.1 russes.
+15 0 0 Deux mille dix-huit,
+15 1 1.3 Salisbury, au Royaume-Uni :
+15 2 3.4 l'ancien agent Sergueï Skripal est
+15 3 4.9 empoisonné au Novitchok.
+15 4 6.7 Londres accuse le GRU et expulse
+15 5 9.1 vingt-trois diplomates russes.
+15 6 10.8 Puis, en juillet deux mille vingt-quatre,
+15 7 13.2 des colis incendiaires prennent feu dans
+15 8 14.7 des centres logistiques DHL,
+15 9 16.5 à Leipzig, près de Birmingham et près de
+15 10 18.8 Varsovie.
+16 0 0 Le fil rouge est toujours le même.
+16 1 2.0 Frapper sans revendiquer.
+16 2 3.7 Rester sous le seuil de l'article cinq,
+16 3 5.9 celui qui oblige les alliés de l'OTAN à se
+16 4 7.9 défendre mutuellement.
+16 5 9.5 Et faire monter le prix du soutien à
+16 6 11.0 l'Ukraine, usine par usine,
+16 7 13.4 entrepôt par entrepôt,
+16 8 15.2 sans jamais laisser de preuve
+16 9 16.2 incontestable. C'est ce que les
+16 10 18.3 spécialistes appellent la guerre hybride.
+17 0 0 Et deux mille vingt-six marque un
+17 1 1.9 changement d'échelle.
+17 2 3.5 Selon le cabinet Dragonfly,
+17 3 5.5 cent quatre-vingt-quatorze incidents de
+17 4 7.0 sabotage soupçonnés d'être russes ont été
+17 5 9.3 recensés en Europe sur les huit premiers
+17 6 10.8 mois de l'année.
+17 7 12.1 C'est soixante-deux pour cent de plus que
+17 8 13.5 sur la même période de deux mille
+17 9 14.8 vingt-cinq, et déjà plus que sur toute
+17 10 16.7 l'année deux mille vingt-quatre.
+18 0 0 Une enquête commune de dix-sept médias
+18 1 1.7 publics européens,
+18 2 3.1 coordonnée par l'Union européenne de
+18 3 4.6 radio-télévision,
+18 4 6.0 compte au moins cinquante-quatre attaques
+18 5 7.8 physiques ou projets d'attaques liés à la
+18 6 9.8 Russie, entre avril et mi-octobre.
+18 7 13.5 La Pologne, la Roumanie et la Lettonie
+18 8 16.2 sont les plus visées.
+19 0 0 Les cibles ont changé,
+19 1 1.9 elles aussi. Selon Dragonfly,
+19 2 4.2 depuis juin, la moitié des sabotages
+19 3 6.3 soupçonnés visent des sites militaires ou
+19 4 8.5 des entreprises de défense.
+19 5 10.6 En août, à Tallinn,
+19 6 12.4 la police de sécurité estonienne conclut
+19 7 14.3 qu'un incendie chez le fabricant de
+19 8 15.6 robots militaires Milrem a été commis à
+19 9 17.8 la demande des services russes.
+20 0 0 Le trente et un août,
+20 1 1.3 en Pologne, un incendie frappe WB
+20 2 3.8 Electronics, qui fabrique des drones pour
+20 3 5.8 l'armée. Le Premier ministre Donald Tusk
+20 4 8.6 parle d'un incendie criminel.
+20 5 10.4 Une usine serbe,
+20 6 11.8 des drones en mer Noire,
+20 7 13.2 des usines de drones en Pologne et en
+20 8 15.2 Estonie : le point commun,
+20 9 17.5 c'est la chaîne d'approvisionnement de
+20 10 18.8 l'Ukraine.
+21 0 0 Et maintenant ? Premier scénario :
+21 1 2.9 l'Europe reste dans le flou.
+21 2 4.8 Chaque pays enquête seul,
+21 3 6.4 l'attribution reste nationale,
+21 4 8.1 et Moscou continue de nier.
+21 5 10.3 C'est ce qui se passe depuis dix ans.
+21 6 12.5 Le secrétaire général de l'OTAN,
+21 7 14.2 Mark Rutte, a lui-même qualifié l'article
+21 8 16.4 cinq de délibérément ambigu.
+22 0 0 Deuxième scénario :
+22 1 1.8 l'Europe durcit le ton.
+22 2 3.1 La Commission veut un protocole d'urgence
+22 3 4.9 face aux actes hostiles qui restent sous
+22 4 7.0 le seuil d'une agression armée.
+22 5 9.1 Et selon Dragonfly,
+22 6 10.5 il y a vingt-cinq pour cent de chances
+22 7 12.0 d'une riposte européenne directe en deux
+22 8 14.2 mille vingt-sept,
+22 9 15.5 comme la saisie de pétroliers de la flotte
+22 10 17.1 fantôme russe.
+23 0 0 Troisième scénario,
+23 1 1.5 le plus inquiétant :
+23 2 2.9 l'escalade. Le renseignement danois évoque
+23 3 5.7 un risque faible mais croissant d'une
+23 4 7.3 attaque militaire limitée contre un pays
+23 5 9.3 de l'OTAN voisin de la Russie.
+23 6 11.5 Trois choses à surveiller :
+23 7 13.5 les conclusions de l'enquête serbe,
+23 8 15.5 l'extension des trêves de Noël à la mer
+23 9 17.0 Noire, réclamée par Emmanuel Macron,
+23 10 19.6 et la réponse de l'OTAN à la Roumanie.
+24 0 0 Alors, la Russie mène-t-elle déjà une
+24 1 2.1 guerre de l'ombre contre l'Europe ?
+24 2 3.8 Pour Barič, rien n'est prouvé à ce stade.
+24 3 6.3 Pour la mer Noire,
+24 4 7.5 Bucarest n'a plus de doute.
+24 5 9.2 Et toi, tu penses que l'Europe doit
+24 6 11.0 riposter, ou attendre des preuves ?
+24 7 13.0 Dis-le en commentaire,
+24 8 14.2 et abonne-toi pour ne rien rater de la
+24 9 15.7 suite.
