@@ -1,0 +1,262 @@
+01  0   0.00-  0.92 Dans huit jours,
+01  1   1.16-  2.51 l'Europe va faire ce qu'elle n'a jamais
+01  2   2.53-  4.69 osé : fermer la porte au gaz liquéfié
+01  3   4.74-  6.48 russe, celui qui arrive encore par
+01  4   6.53-  8.17 bateau, jusqu'à Dunkerque et
+01  5   8.21-  9.12 Montoir-de-Bretagne.
+01  6   9.82- 11.20 Et elle le fait au pire moment :
+01  7  11.59- 13.86 en plein hiver, avec des réserves au plus
+01  8  13.88- 15.08 bas depuis plus de dix ans,
+01  9  15.46- 16.81 pendant que des méthaniers sont touchés
+01 10  16.83- 18.07 dans le Golfe.
+02  0   0.00-  2.26 Alors, est-ce qu'on va manquer de gaz ?
+02  1   2.47-  4.35 Est-ce que ta facture va encore grimper ?
+02  2   5.31-  7.29 Aujourd'hui, on reprend les faits,
+02  3   7.57-  9.00 on remonte plus de cinquante ans en
+02  4   9.09- 10.61 arrière pour comprendre comment l'Europe
+02  5  10.63- 12.29 est devenue dépendante du gaz russe,
+02  6  12.74- 14.62 et on regarde ce qui peut se passer d'ici
+02  7  14.66- 15.51 le printemps.
+03  0   0.00-  1.11 Commençons par la date.
+03  1   1.56-  3.24 Le premier janvier deux mille vingt-sept,
+03  2   3.45-  5.22 l'interdiction européenne du gaz naturel
+03  3   5.26-  7.14 liquéfié russe s'applique à tous les
+03  4   7.16-  8.84 contrats, y compris les contrats de long
+03  5   8.88- 10.93 terme, qui étaient jusqu'ici épargnés.
+03  6  11.44- 12.50 Les achats ponctuels,
+03  7  12.59- 14.27 eux, sont déjà interdits depuis le
+03  8  14.30- 16.61 printemps. Et le gaz russe qui arrive par
+03  9  16.65- 17.74 gazoduc doit suivre,
+03 10  17.98- 19.50 fin deux mille vingt-sept.
+04  0   0.00-  1.15 Ce n'est pas un détail.
+04  1   1.75-  2.72 Selon Bloomberg,
+04  2   2.96-  4.39 la Russie est le deuxième fournisseur de
+04  3   4.43-  6.09 gaz liquéfié de l'Union européenne :
+04  4   6.34-  8.17 environ un navire tous les deux jours,
+04  5   8.56- 10.02 et sept pour cent des besoins en gaz de
+04  6  10.07- 12.43 l'Union. Selon S&P Global,
+04  7  12.71- 14.09 l'interdiction va retirer environ
+04  8  14.15- 15.79 trente-cinq pour cent des volumes
+04  9  15.81- 17.94 européens de gaz liquéfié sous contrat de
+04 10  17.97- 19.13 long terme.
+05  0   0.00-  2.06 Le paradoxe, c'est que l'Europe n'en a
+05  1   2.17-  3.22 jamais autant acheté.
+05  2   3.66-  5.19 Selon l'ONG Urgewald,
+05  3   5.40-  6.88 à partir des données de Kpler,
+05  4   7.27-  9.14 l'Union a dépensé environ dix virgule
+05  5   9.46- 10.95 trois milliards d'euros en gaz liquéfié
+05  6  10.98- 12.91 du site russe de Yamal sur les onze
+05  7  12.93- 14.71 premiers mois de deux mille vingt-six.
+05  8  14.99- 16.21 C'est trois milliards de plus que sur
+05  9  16.25- 17.55 toute l'année deux mille vingt-cinq.
+05 10  18.00- 19.09 En novembre seulement,
+05 11  19.53- 20.80 dix-huit cargaisons.
+06  0   0.00-  0.88 Et le premier client,
+06  1   0.92-  1.75 c'est la France.
+06  2   2.36-  4.42 Selon Euronews, elle a reçu quarante-trois
+06  3   4.45-  6.57 pour cent de ces importations européennes
+06  4   6.59-  7.75 de gaz arctique russe,
+06  5   8.00-  9.51 entre janvier et novembre.
+06  6  10.02- 11.82 Quarante-cinq cargaisons à Dunkerque,
+06  7  12.14- 13.66 trente-neuf à Montoir-de-Bretagne.
+06  8  14.05- 15.53 Autant de bateaux qui ne viendront plus à
+06  9  15.58- 16.95 partir du premier janvier.
+07  0   0.00-  1.59 Deuxième problème :
+07  1   2.03-  4.85 le Golfe. Mardi vingt-deux décembre,
+07  2   5.10-  6.50 le méthanier Al Shamal,
+07  3   6.94-  8.64 de l'armateur qatari Nakilat,
+07  4   9.15- 11.02 est touché par un objet non identifié.
+07  5  11.83- 13.17 Le navire est endommagé,
+07  6  13.38- 14.77 l'équipage est sain et sauf.
+07  7  15.46- 17.10 C'est le troisième navire de Nakilat
+07  8  17.27- 18.87 touché en un peu plus de deux semaines.
+07  9  19.31- 20.71 Personne n'a revendiqué.
+08  0   0.00-  2.11 Le même jour, selon l'agence maritime
+08  1   2.14-  3.52 britannique UKMTO,
+08  2   4.03-  5.39 un autre méthanier est frappé par un
+08  3   5.43-  7.95 projectile à sept milles nautiques au
+08  4   8.00-  9.12 large de Khor Fakkan,
+08  5   9.24- 10.81 aux Émirats arabes unis.
+08  6  11.76- 12.95 L'incendie est maîtrisé,
+08  7  13.12- 14.38 l'équipage est au complet.
+08  8  15.34- 16.37 Depuis fin février,
+08  9  16.49- 19.11 les flux de gaz qui passent par le détroit
+08 10  19.14- 21.47 d'Ormuz sont inférieurs de plus de moitié
+08 11  21.49- 22.89 à leur niveau d'avant-guerre.
+09  0   0.00-  1.56 Or le Qatar est l'un des tout premiers
+09  1   1.58-  3.19 producteurs mondiaux de gaz liquéfié.
+09  2   3.70-  4.69 Selon Bloomberg,
+09  3   5.02-  6.17 deux de ses quatorze unités de
+09  4   6.20-  8.14 liquéfaction à Ras Laffan ont été
+09  5   8.19-  9.15 touchées en mars,
+09  6   9.39- 11.24 soit dix-sept pour cent de ses capacités,
+09  7  11.68- 13.14 et elles ne reviendront pas avant mi-deux
+09  8  13.18- 14.01 mille vingt-neuf.
+09  9  14.45- 16.13 En novembre, selon Kpler,
+09 10  16.73- 18.32 les chargements qataris ne représentaient
+09 11  18.36- 19.55 que quarante pour cent de leur niveau
+09 12  19.60- 20.48 d'avant-guerre.
+10  0   0.00-  2.36 Résultat : les réserves européennes
+10  1   2.38-  4.64 fondent. Le vingt et un décembre,
+10  2   5.16-  6.66 les stockages de l'Union étaient remplis à
+10  3   6.72-  8.80 cinquante-cinq virgule sept pour cent,
+10  4   9.18- 10.94 environ douze points de moins qu'il y a un
+10  5  11.02- 12.76 an, selon les données des gestionnaires
+10  6  12.78- 15.00 européens. Mi-décembre,
+10  7  15.60- 17.01 l'Allemagne était à quarante-cinq pour
+10  8  17.06- 19.18 cent et la France à cinquante-cinq pour
+10  9  19.23- 21.32 cent : des records à la baisse pour la
+10 10  21.37- 23.39 saison, depuis le début des relevés en
+10 11  23.46- 24.61 deux mille onze.
+11  0   0.00-  1.68 Pour comprendre comment on en est arrivé
+11  1   1.72-  3.85 là, il faut remonter à mille neuf cent
+11  2   3.89-  6.95 soixante-dix. En pleine guerre froide,
+11  3   7.13-  9.29 l'Allemagne de l'Ouest signe avec l'Union
+11  4   9.32- 11.33 soviétique un accord resté célèbre :
+11  5  11.77- 12.70 gaz contre tubes.
+11  6  13.40- 15.26 Les Allemands livrent des tuyaux d'acier,
+11  7  15.70- 17.51 les Soviétiques les remboursent en gaz.
+11  8  18.11- 19.88 Pour Bonn, c'est du commerce,
+11  9  20.20- 21.70 et un pari sur le rapprochement avec
+11 10  21.77- 22.38 l'Est.
+12  0   0.00-  1.59 En mille neuf cent quatre-vingt-deux,
+12  1   1.83-  3.48 Ronald Reagan tente de bloquer un nouveau
+12  2   3.52-  5.62 gazoduc géant entre la Sibérie et
+12  3   5.67-  8.28 l'Europe. Washington craint que Moscou ne
+12  4   8.31-  9.60 tienne l'Europe par l'énergie.
+12  5   9.81- 11.11 Les Européens passent outre,
+12  6  11.36- 12.82 et le gazoduc est construit.
+12  7  13.63- 14.58 Pendant des décennies,
+12  8  14.76- 16.93 le gaz russe a un argument imbattable :
+12  9  17.21- 18.05 il est abondant,
+12 10  18.33- 20.25 proche, et bon marché.
+13  0   0.00-  1.74 Premier avertissement en janvier deux
+13  1   1.76-  4.10 mille six, puis surtout en janvier deux
+13  2   4.12-  6.50 mille neuf : un conflit entre la Russie
+13  3   6.53-  8.66 et l'Ukraine, pays de transit,
+13  4   9.10- 10.49 coupe les livraisons vers une partie de
+13  5  10.54- 12.72 l'Europe pendant près de deux semaines,
+13  6  12.82- 15.70 en plein hiver. La Bulgarie et la
+13  7  15.74- 17.24 Slovaquie sont les plus touchées.
+13  8  17.75- 18.91 Pour contourner l'Ukraine,
+13  9  19.16- 21.23 Moscou et Berlin inaugurent en deux mille
+13 10  21.26- 23.29 onze le gazoduc Nord Stream,
+13 11  23.50- 24.75 sous la mer Baltique.
+14  0   0.00-  1.73 La dépendance atteint son sommet en deux
+14  1   1.75-  2.59 mille vingt et un :
+14  2   2.91-  4.27 selon la Commission européenne,
+14  3   4.52-  6.13 quarante-cinq pour cent des importations
+14  4   6.15-  7.74 de gaz de l'Union viennent de Russie.
+14  5   8.56- 10.93 Puis, en février deux mille vingt-deux,
+14  6  11.25- 12.56 la Russie envahit l'Ukraine.
+14  7  13.37- 15.07 Les livraisons par gazoduc s'effondrent,
+14  8  15.22- 16.49 et en août deux mille vingt-deux,
+14  9  17.09- 18.70 le prix du gaz européen dépasse les trois
+14 10  18.73- 19.97 cents euros le mégawattheure,
+14 11  20.12- 20.99 du jamais vu.
+15  0   0.00-  1.93 En septembre deux mille vingt-deux,
+15  1   2.25-  4.04 les gazoducs Nord Stream sont endommagés
+15  2   4.06-  5.80 par des explosions sous la mer Baltique.
+15  3   6.50-  8.35 L'Europe se tourne vers le gaz liquéfié,
+15  4   8.63-  9.51 venu par bateau :
+15  5   9.89- 11.69 des États-Unis, devenus son premier
+15  6  11.73- 13.30 fournisseur, du Qatar,
+15  7  13.58- 14.64 et paradoxalement,
+15  8  14.88- 16.75 de Russie, car ce gaz-là n'était pas
+15  9  16.78- 18.55 sanctionné. C'est cette dernière porte
+15 10  18.58- 20.02 que l'Union referme maintenant.
+16  0   0.00-  2.07 Le problème, c'est que les deux béquilles
+16  1   2.09-  3.50 de l'Europe vacillent en même temps.
+16  2   3.94-  5.42 Le gaz russe s'arrête par décision
+16  3   5.47-  7.67 politique, et le gaz qatari est freiné
+16  4   7.72-  8.80 par la crise dans le Golfe.
+16  5   9.50- 11.02 Il reste surtout un fournisseur :
+16  6  11.17- 13.92 les États-Unis. Un responsable de Repsol
+16  7  14.30- 15.77 le résume auprès de Bloomberg :
+16  8  16.28- 17.21 l'offre restante,
+16  9  17.36- 18.95 c'est principalement l'Amérique.
+17  0   0.00-  1.54 Et ta facture, dans tout ça ?
+17  1   2.24-  4.27 Fin octobre, le prix du gaz européen,
+17  2   4.31-  6.07 sur le marché néerlandais de référence,
+17  3   6.40-  7.62 avait dépassé les cent euros le
+17  4   7.65-  9.83 mégawattheure. Le trente octobre,
+17  5  10.08- 11.54 il clôturait à cent trois virgule
+17  6  11.60- 12.93 quatre-vingt-quatorze euros.
+17  7  13.54- 14.85 Depuis, il a reculé :
+17  8  15.06- 16.24 autour de soixante-huit euros le
+17  9  16.29- 17.12 vingt-trois décembre,
+17 10  17.45- 19.39 après que Donald Trump a dit n'avoir aucun
+17 11  19.45- 20.80 projet immédiat de nouvelles frappes
+17 12  20.83- 21.92 contre l'Iran.
+18  0   0.00-  1.35 Mais la facture des ménages suit avec
+18  1   1.39-  3.09 retard. En France,
+18  2   3.30-  4.48 le prix repère du gaz,
+18  3   4.66-  6.26 publié par la Commission de régulation de
+18  4   6.29-  8.63 l'énergie, a augmenté de cinq virgule
+18  5   8.68- 10.33 huit pour cent au premier décembre.
+18  6  10.94- 12.46 C'est la quatrième hausse d'affilée.
+18  7  12.90- 13.73 Pour le chauffage,
+18  8  13.98- 15.79 le kilowattheure prend sept virgule deux
+18  9  15.81- 16.53 pour cent.
+19  0   0.00-  1.52 Concrètement, pour un logement chauffé au
+19  1   1.57-  2.72 gaz qui consomme treize mille
+19  2   2.74-  3.80 kilowattheures par an,
+19  3   4.18-  5.71 la facture annuelle passe de deux mille
+19  4   5.99-  7.86 quatre cent dix à deux mille cinq cent
+19  5   7.88-  8.73 cinquante-sept euros :
+19  6   9.01- 10.37 cent quarante-sept euros de plus.
+19  7  10.88- 12.35 Et environ quarante pour cent des ménages
+19  8  12.38- 14.13 sont protégés par une offre à prix fixe,
+19  9  14.37- 15.65 selon le régulateur.
+20  0   0.00-  2.59 Et maintenant ? Premier scénario :
+20  1   2.72-  3.62 l'hiver reste doux.
+20  2   4.06-  5.74 Pour l'instant, la météo aide :
+20  3   6.12-  7.62 la douceur limite les prélèvements,
+20  4   7.94-  9.58 et les arrivées record de gaz américain
+20  5   9.60- 11.05 ont fait baisser les prix en décembre.
+20  6  11.75- 13.87 Dans ce cas, l'Europe passe l'hiver sans
+20  7  13.90- 15.66 casse, avec des réserves basses au
+20  8  15.70- 17.47 printemps et une facture qui reste
+20  9  17.50- 18.07 élevée.
+21  0   0.00-  1.09 Deuxième scénario :
+21  1   1.30-  2.63 une vague de froid tardive.
+21  2   3.33-  5.26 Chez Engie, Laurent Nery prévient :
+21  3   5.41-  6.68 la période la plus risquée,
+21  4   6.88-  7.98 c'est la fin de l'hiver,
+21  5   8.22-  9.93 en février et en mars.
+21  6  10.62- 12.27 Selon un scénario central de Goldman
+21  7  12.33- 14.47 Sachs, les stocks européens pourraient
+21  8  14.49- 16.02 tomber autour de dix-neuf pour cent fin
+21  9  16.07- 18.41 mars. Le pire scénario de l'Agence
+21 10  18.44- 20.12 internationale de l'énergie évoque moins
+21 11  20.14- 21.08 de dix pour cent.
+22  0   0.00-  1.15 Troisième scénario :
+22  1   1.66-  4.10 la pause. Des opérateurs parient que
+22  2   4.14-  5.62 Bruxelles pourrait activer une clause
+22  3   5.64-  7.42 d'urgence pour suspendre l'interdiction.
+22  4   8.23-  9.36 Mais selon Bloomberg,
+22  5   9.64- 11.77 les responsables européens ont à plusieurs
+22  6  11.80- 13.34 reprises écarté tout report.
+22  7  14.15- 15.57 Trois choses à surveiller :
+22  8  16.08- 17.18 la météo de janvier,
+22  9  17.43- 18.68 les méthaniers dans le Golfe,
+22 10  19.06- 21.18 et le niveau des stocks chaque semaine.
+23  0   0.00-  1.83 Un dirigeant de Shell l'a résumé en une
+23  1   1.86-  4.09 phrase : le premier janvier arrive.
+23  2   4.78-  6.30 L'Europe a choisi de ne plus financer
+23  3   6.34-  7.95 l'effort de guerre russe avec son gaz.
+23  4   8.46-  9.89 Pour l'ONG Urgewald,
+23  5  10.17- 11.71 l'Europe va enfin débrancher un commerce
+23  6  11.75- 13.25 qui a aidé à financer la guerre de la
+23  7  13.29- 14.41 Russie contre l'Ukraine.
+23  8  15.10- 16.10 Pour les industriels,
+23  9  16.28- 18.36 le risque, c'est un printemps avec des
+23 10  18.38- 19.53 stocks presque vides.
+23 11  20.13- 21.71 Reste à savoir qui paiera la note,
+23 12  21.88- 22.75 et combien.
+24  0   0.00-  2.31 Et toi, tu penses que l'Europe a raison de
+24  1   2.35-  3.60 couper le gaz russe maintenant,
+24  2   4.04-  5.36 ou qu'elle aurait dû attendre la fin de
+24  3   5.41-  7.63 l'hiver ? Dis-le en commentaire,
+24  4   7.78-  9.91 et abonne-toi pour ne rien rater de la
+24  5   9.96- 10.59 suite.

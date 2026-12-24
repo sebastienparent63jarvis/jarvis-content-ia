@@ -1,0 +1,249 @@
+[
+{
+"id": "lngt",
+"file": "imgs/lngt.jpg",
+"w": 1920,
+"h": 1285,
+"by": "Leonhard Lenz",
+"lic": "CC0",
+"landing": "https://commons.wikimedia.org/wiki/File:LNG_tanker_seen_from_Sellin_S%C3%BCdstrand_2023-05-28_01.jpg"
+},
+{
+"id": "urengoy",
+"file": "imgs/urengoy.jpg",
+"w": 1920,
+"h": 812,
+"by": "nn",
+"lic": "Public domain",
+"landing": "https://commons.wikimedia.org/wiki/File:Gaspipe_Urengoj_Uzhorod.jpg"
+},
+{
+"id": "berlay",
+"file": "imgs/berlay.jpg",
+"w": 1920,
+"h": 1280,
+"by": "Andersen Pecorone",
+"lic": "CC BY 2.0",
+"landing": "https://commons.wikimedia.org/wiki/File:Berlaymont_building_2015.jpg"
+},
+{
+"id": "gulfe",
+"file": "imgs/gulfe.jpg",
+"w": 1920,
+"h": 1277,
+"by": "Gordon Leggett",
+"lic": "CC BY-SA 4.0",
+"landing": "https://commons.wikimedia.org/wiki/File:2023-05-20_01_LNG_tanker,_GULF_ENERGY_-_IMO_7390143.jpg"
+},
+{
+"id": "margerie",
+"file": "imgs/margerie.jpg",
+"w": 1880,
+"h": 1160,
+"by": "kremlin.ru website team",
+"lic": "CC BY-SA 4.0",
+"landing": "https://commons.wikimedia.org/w/index.php?curid=64685844"
+},
+{
+"id": "arkat",
+"file": "imgs/arkat.jpg",
+"w": 1920,
+"h": 1280,
+"by": "Pangalau",
+"lic": "CC BY-SA 4.0",
+"landing": "https://commons.wikimedia.org/wiki/File:LNG_Tanker,_ARKAT.jpg"
+},
+{
+"id": "sabetta",
+"file": "imgs/sabetta.jpg",
+"w": 1280,
+"h": 960,
+"by": "Almakmak",
+"lic": "CC BY 4.0",
+"landing": "https://commons.wikimedia.org/wiki/File:%D0%A1%D0%B0%D0%B1%D0%B5%D1%82%D1%82%D0%B0._%D0%A1%D0%9F%D0%93.jpg"
+},
+{
+"id": "montoir",
+"file": "imgs/montoir.jpg",
+"w": 1920,
+"h": 911,
+"by": "Jibi44",
+"lic": "CC BY-SA 4.0",
+"landing": "https://commons.wikimedia.org/wiki/File:Terminal_m%C3%A9thanier_Montoir.jpg"
+},
+{
+"id": "gaselys",
+"file": "imgs/gaselys.jpg",
+"w": 1023,
+"h": 551,
+"by": "kees torn",
+"lic": "CC BY-SA 2.0",
+"landing": "https://www.flickr.com/photos/68359921@N08/20569657625"
+},
+{
+"id": "rlaffan",
+"file": "imgs/rlaffan.jpg",
+"w": 1920,
+"h": 1440,
+"by": "Matthew Smith @ Flickr",
+"lic": "CC BY 2.0",
+"landing": "https://commons.wikimedia.org/wiki/File:Ras_Laffan_LNG_terminal_in_2012.jpg"
+},
+{
+"id": "rlaffan3",
+"file": "imgs/rlaffan3.jpg",
+"w": 1920,
+"h": 1307,
+"by": "NASA",
+"lic": "Public domain",
+"landing": "https://commons.wikimedia.org/wiki/File:Ras_Laffan_satellite_imagery_in_2006.jpg"
+},
+{
+"id": "dkres",
+"file": "imgs/dkres.jpg",
+"w": 1920,
+"h": 1080,
+"by": "Serge Ottaviani",
+"lic": "CC BY-SA 3.0",
+"landing": "https://commons.wikimedia.org/wiki/File:Therminal_m%C3%A9thanier_de_Loon-Plage_-_r%C3%A9servoir_cryog%C3%A9nique.JPG"
+},
+{
+"id": "brandt",
+"file": "imgs/brandt.jpg",
+"w": 1280,
+"h": 1799,
+"by": "Engelbert Reineke / Bundesarchiv",
+"lic": "CC BY-SA 3.0 de",
+"landing": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_B_145_Bild-F057884-0009%2C_Willy_Brandt.jpg",
+"person": "brandt"
+},
+{
+"id": "reagan",
+"file": "imgs/reagan.jpg",
+"w": 1280,
+"h": 1601,
+"by": "Michael Evans (White House)",
+"lic": "Public domain",
+"landing": "https://commons.wikimedia.org/wiki/File:Official_Portrait_of_President_Reagan_1981.jpg",
+"person": "reagan"
+},
+{
+"id": "nspipe",
+"file": "imgs/nspipe.jpg",
+"w": 1600,
+"h": 1200,
+"by": "Assenmacher",
+"lic": "CC BY-SA 3.0",
+"landing": "https://commons.wikimedia.org/w/index.php?curid=16054921"
+},
+{
+"id": "berlay3",
+"file": "imgs/berlay3.jpg",
+"w": 1920,
+"h": 1280,
+"by": "Fred Romero from Paris, France",
+"lic": "CC BY 2.0",
+"landing": "https://commons.wikimedia.org/wiki/File:Bruxelles_-_Commission_Europ%C3%A9enne_Berlaymont_(23191436909).jpg"
+},
+{
+"id": "gazvienna",
+"file": "imgs/gazvienna.jpg",
+"w": 989,
+"h": 1340,
+"by": "Psychonaut",
+"lic": "CC BY-SA 4.0",
+"landing": "https://commons.wikimedia.org/wiki/File:Sign_removal_at_Gazprom%27s_Vienna_office,_March_2022.jpg"
+},
+{
+"id": "stena",
+"file": "imgs/stena.jpg",
+"w": 1024,
+"h": 576,
+"by": "Frans Berkelaar",
+"lic": "CC BY-SA 2.0",
+"landing": "https://www.flickr.com/photos/28169156@N03/20022744202"
+},
+{
+"id": "gazprom",
+"file": "imgs/gazprom.jpg",
+"w": 1920,
+"h": 2637,
+"by": "Mark Freeth",
+"lic": "CC BY 2.0",
+"landing": "https://commons.wikimedia.org/wiki/File:Gazprom_tower_(Lakhta_Center)_St_Petersburg._Russia.jpg"
+},
+{
+"id": "repsol",
+"file": "imgs/repsol.jpg",
+"w": 1920,
+"h": 1019,
+"by": "Luis García (Zaqarbal)",
+"lic": "CC BY-SA 3.0 es",
+"landing": "https://commons.wikimedia.org/wiki/File:Repsol_headquarters_(Madrid)_03.jpg"
+},
+{
+"id": "trump",
+"file": "imgs/trump.jpg",
+"w": 1280,
+"h": 1707,
+"by": "Daniel Torok",
+"lic": "Public domain",
+"landing": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29_%283x4%29.jpg",
+"person": "trump"
+},
+{
+"id": "meter2",
+"file": "imgs/meter2.jpg",
+"w": 1920,
+"h": 3413,
+"by": "Rakoon",
+"lic": "CC0",
+"landing": "https://commons.wikimedia.org/wiki/File:20190918_192129_Gas_meter_in_Lodz,_Poland_2019.jpg"
+},
+{
+"id": "radiator",
+"file": "imgs/radiator.jpg",
+"w": 1920,
+"h": 2412,
+"by": "Tiia Monto",
+"lic": "CC BY-SA 3.0",
+"landing": "https://commons.wikimedia.org/wiki/File:Heat_radiator.jpg"
+},
+{
+"id": "dkterm",
+"file": "imgs/dkterm.jpg",
+"w": 1359,
+"h": 907,
+"by": "DunkerqueLNG",
+"lic": "CC BY-SA 4.0",
+"landing": "https://commons.wikimedia.org/wiki/File:Terminal_m%C3%A9thanier_de_Dunkerque.jpg"
+},
+{
+"id": "berlay2",
+"file": "imgs/berlay2.jpg",
+"w": 1920,
+"h": 1296,
+"by": "Euro Pictures",
+"lic": "CC BY 2.0",
+"landing": "https://commons.wikimedia.org/wiki/File:Berlaymont_building_2022.jpg"
+},
+{
+"id": "shell",
+"file": "imgs/shell.jpg",
+"w": 1920,
+"h": 2560,
+"by": "Reading Tom from Reading, UK",
+"lic": "CC BY 2.0",
+"landing": "https://commons.wikimedia.org/wiki/File:The_Shell_Centre_(8709496019).jpg"
+},
+{
+"id": "uvdl",
+"file": "imgs/uvdl.jpg",
+"w": 1920,
+"h": 2558,
+"by": "European People's Party",
+"lic": "CC BY 2.0",
+"landing": "https://commons.wikimedia.org/wiki/File:Ursula_von_der_Leyen_2024.jpg",
+"person": "uvdl"
+}
+]

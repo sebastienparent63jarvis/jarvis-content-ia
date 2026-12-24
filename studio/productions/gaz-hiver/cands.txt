@@ -1,0 +1,424 @@
+a0 portrait Ursula von der Leyen | Ursula von der Leyen 2024.jpg | 3344x4456 CC BY 2.0
+a1 portrait Gazprom | Gazprom tower (Lakhta Center) St Petersburg. Russia.jpg | 3483x4783 CC BY 2.0
+a2 portrait Shell plc | The Shell Centre (8709496019).jpg | 2736x3648 CC BY 2.0
+a3 portrait Repsol | Repsol headquarters (Madrid) 03.jpg | 4272x2268 CC BY-SA 3.0 es
+a4 portrait TotalEnergies | Arceaux vélo pleins devant la tour Total, La Défense .jpg | 4032x3024 CC BY 3.0
+a5 portrait European Commission | Reunión con Vicepresidenta de la Comisión Europea y Alta Represen | 5555x3703 CC BY-SA 2.0
+a6 portrait Yamal LNG | NASA FIRMS 2026-07-10 Yamal LNG.png | 3828x1865 Public domain
+a7 portrait Ras Laffan Industrial  | Ras Laffan satellite imagery in 2006.jpg | 3032x2064 Public domain
+a8 portrait Dunkirk | Dunkirk New York aerial view.jpg | 1500x1053 Public domain
+a9 portrait Montoir-de-Bretagne | GDF Aeroport Montoir.jpg | 3456x2304 CC BY-SA 2.0 fr
+a10 portrait Khor Fakkan | Khorfakkan beach.jpg | 1024x575 CC BY-SA 3.0
+a11 person Ursula von der Leyen | Zensursula21beta.png | 744x1052 CC BY-SA 3.0 de
+a12 person Ursula von der Leyen | KAS-Leyen, Ursula von der-Bild-26780-2.jpg | 790x1119 CC BY-SA 3.0 de
+a13 person Ursula von der Leyen | KAS-Leyen, Ursula von der-Bild-31961-2.jpg | 796x1127 CC BY-SA 3.0 de
+a14 person Ursula von der Leyen | Sken 6.jpeg | 2480x3508 Public domain
+a15 person Ursula von der Leyen | GT UvdL.ogg | 0x0 CC BY-SA 3.0
+a16 person Ursula von der Leyen | GT Betonung von der Leyen.ogg | 0x0 CC BY-SA 3.0
+a17 person Ursula von der Leyen | Ursula von der Leyen CDU 2005.jpg | 700x732 CC BY-SA 3.0 de
+a18 person Ursula von der Leyen | Albrecht von der Leyen (cropped).jpg | 790x619 CC BY-SA 3.0 de
+a19 person Ursula von der Leyen | Зустріч Президента України з Президентом Європейської Комісії 24. | 3000x2000 CC BY 4.0
+a20 person Ursula von der Leyen | Választás 2024 (57).jpg | 2736x2520 CC BY 4.0
+a21 person Ursula von der Leyen | Választás 2024 (92).jpg | 3648x1344 CC BY 4.0
+a22 person Ursula von der Leyen | Ursula von der Leyen voice.ogg | 0x0 CC BY 4.0
+a23 person Ursula von der Leyen | Brussels puppets want to raise taxes (Hungarian government appeal | 4080x3060 CC0
+a24 person Ursula von der Leyen | Választás 2026 (1).jpg | 4096x3072 CC BY 4.0
+a25 person Ursula von der Leyen | Választás 2026 (5).jpg | 4096x2693 CC BY 4.0
+a26 person Ursula von der Leyen | Választás 2026 (11).jpg | 4096x2398 CC BY 4.0
+a27 person Ursula von der Leyen | Választás 2026 (12).jpg | 4096x3072 CC BY 4.0
+a28 person Ursula von der Leyen | Választás 2026 (13).jpg | 4096x3072 CC BY 4.0
+a29 person Ursula von der Leyen | Választás 2026 (15).jpg | 4096x2537 CC BY 4.0
+a30 person Ursula von der Leyen | Választás 2026 (16).jpg | 3072x4096 CC BY 4.0
+a31 person Ursula von der Leyen | Választás 2026 (32).jpg | 4096x3072 CC BY 4.0
+a32 person Ursula von der Leyen | Választás 2026 (37).jpg | 4096x3072 CC BY 4.0
+a33 person Ursula von der Leyen | Választás 2026 (98).jpg | 4096x3072 CC BY 4.0
+a34 person Ursula von der Leyen | Választás 2026 (108).jpg | 4096x3072 CC BY 4.0
+a35 person Ursula von der Leyen | Választás 2026 (111).jpg | 4096x3072 CC BY 4.0
+a36 person Ursula von der Leyen | Választás 2026 (114).jpg | 4096x3072 CC BY 4.0
+a37 person Ursula von der Leyen | Falla Tio Pep 2026 05.jpg | 6000x4000 CC BY-SA 4.0
+a38 photo Gazprom | AntiOkhtaCenterMarch2009-10-10-030.jpg | 2112x2816 Public domain
+a39 photo Gazprom | AntiOkhtaCenterMarch2009-10-10-105.jpg | 2816x2112 Public domain
+a40 photo Gazprom | 2010-06-03 Arena AufSchalke 10.jpg | 3888x2592 CC BY-SA 3.0 de
+a41 photo Gazprom | 2010-06-03 Arena AufSchalke 19.jpg | 3888x2592 CC BY-SA 3.0 de
+a42 photo Gazprom | City of Manc Stadium 2008 exterior.jpg | 3872x2592 CC BY 2.0
+a43 photo Gazprom | Cathodic protection of a gas pipeline.jpg | 2592x1944 CC0
+a44 photo Gazprom | Krasnopresnenskaya Embankment 2 30.06.2013.jpg | 1920x1280 CC BY 3.0
+a45 photo Gazprom | Basmanny District, Moscow, Russia - panoramio (253).jpg | 2048x1365 CC BY 3.0
+a46 photo Gazprom | Gasa forumo 2017 09.jpg | 4608x2592 CC BY-SA 4.0
+a47 photo Gazprom | Gasa forumo 2017 08.jpg | 4608x2592 CC BY-SA 4.0
+a48 photo Gazprom | Gasa forumo 2017 11.jpg | 2592x4608 CC BY-SA 4.0
+a49 photo Gazprom | Gasa forumo 2017 10.jpg | 4608x2592 CC BY-SA 4.0
+a50 photo Gazprom | Gasa forumo 2017 12.jpg | 2592x4608 CC BY-SA 4.0
+a51 photo Gazprom | Gasa forumo 2017 14.jpg | 2592x4608 CC BY-SA 4.0
+a52 photo Gazprom | Gasa forumo 2017 13.jpg | 2592x4608 CC BY-SA 4.0
+a53 photo Gazprom | Gasa forumo 2017 21.jpg | 4608x2592 CC BY-SA 4.0
+a54 photo Gazprom | Gazpromano 02.jpg | 2592x4608 CC BY-SA 4.0
+a55 photo Gazprom | Gazpromano 01.jpg | 2592x4608 CC BY-SA 4.0
+a56 photo Gazprom | Gazpromano 03.jpg | 2592x4608 CC BY-SA 4.0
+a57 photo Gazprom | M0509906.jpg | 2048x1365 CC BY-SA 4.0
+a58 photo Gazprom | Kanchurinsko-Musinsky underground gas storage complex in Bashkort | 1280x853 CC BY 4.0
+a59 photo Gazprom | Medvedev in Kamchatka 29 September 2010 01.jpg | 735x1100 CC BY 4.0
+a60 photo Gazprom | Medvedev in Kamchatka 29 September 2010 03.jpg | 1100x678 CC BY 4.0
+a61 photo Gazprom | Medvedev in Kamchatka 29 September 2010 02.jpg | 1100x678 CC BY 4.0
+a62 photo Gazprom | Medvedev in Kamchatka 29 September 2010 04.jpg | 1100x678 CC BY 4.0
+a63 photo Gazprom | Medvedev in Kamchatka 29 September 2010 05.jpg | 1100x678 CC BY 4.0
+a64 photo Gazprom | Medvedev in Kamchatka 29 September 2010 06.jpg | 1100x678 CC BY 4.0
+a65 photo Gazprom | Irek Yalalov on Gazprom Transgaz Ufa 01.jpg | 4032x3024 CC BY 4.0
+a66 photo Gazprom | Irek Yalalov on Gazprom Transgaz Ufa 03.jpg | 5000x3333 CC BY 4.0
+a67 photo Gazprom | Irek Yalalov on Gazprom Transgaz Ufa 02.jpg | 4032x3024 CC BY 4.0
+a68 photo Gazprom | Irek Yalalov on Gazprom Transgaz Ufa 04.jpg | 5000x3333 CC BY 4.0
+a69 photo Gazprom | Irek Yalalov on Gazprom Transgaz Ufa 05.jpg | 4706x3235 CC BY 4.0
+a70 photo Gazprom | Irek Yalalov on Gazprom Transgaz Ufa 06.jpg | 5000x3333 CC BY 4.0
+a71 photo Gazprom | Irek Yalalov on Gazprom Transgaz Ufa 07.jpg | 3952x2994 CC BY 4.0
+a72 photo Gazprom | Irek Yalalov on Gazprom Transgaz Ufa 09.jpg | 4032x3024 CC BY 4.0
+a73 photo Gazprom | Irek Yalalov on Gazprom Transgaz Ufa 10.jpg | 4032x3024 CC BY 4.0
+a74 photo Gazprom | Gazprom Trans cistern2026.jpg | 3264x2448 CC0
+a75 photo Gazprom | Night Ekb UraltransGaz.jpg | 2411x3219 CC BY-SA 3.0
+a76 photo Gazprom | SPB Newski house 52.jpg | 1728x1152 CC BY-SA 3.0
+a77 photo Gazprom | RIAN archive 318542 Thermal power station TETs-21.jpg | 1024x696 CC BY-SA 3.0
+a78 photo Gazprom | RIAN archive 1008091 Presentation of "E-mobile" models at Gazprom | 1024x709 CC BY-SA 3.0
+a79 photo Gazprom | RIAN archive 1008060 Yo-mobile models presented at Gazprom.jpg | 1024x703 CC BY-SA 3.0
+a80 photo Gazprom | RIAN archive 1008090 Yo-mobile models presented at Gazprom.jpg | 1024x682 CC BY-SA 3.0
+a81 photo Gazprom | Reklama tabulego de Gazpromo en Hanojo 01.jpg | 3264x2448 CC BY-SA 3.0
+a82 photo Gazprom | PRIRAZLOMNAYA 216 wpk.jpg | 1920x1080 CC BY-SA 3.0
+a83 photo Gazprom | OOO "Gazprom mezhregiongaz Tver" at Krylov Street 40-29 in Tver,  | 3264x1836 CC BY 3.0
+a84 photo Gazprom | Stando de Vostokgazprom.jpg | 2048x1536 CC BY-SA 4.0
+a85 photo Gazprom | Reklama tabulego de Gazpromo en Hanojo.jpg | 2448x3264 CC BY-SA 4.0
+a86 photo Gazprom | Nankina teknoparko 05.jpg | 3264x2448 CC BY-SA 4.0
+a87 photo Gazprom | Panorama-dks-3-i-ukpg-14-iyun-2014-goda.jpg | 2048x1433 CC BY-SA 4.0
+a88 photo Gazprom | Resize-of.jpg | 2048x1166 CC BY-SA 4.0
+a89 photo Gazprom | Tjumena Naftogasa Forumo (2021) 05.jpg | 4608x2592 CC BY-SA 4.0
+a90 photo Gazprom | Sign removal at Gazprom's Vienna office, March 2022.jpg | 989x1340 CC BY-SA 4.0
+a91 photo Gazprom | Moscú, nocturnas (2006) 04.jpg | 1047x677 CC BY-SA 4.0
+a92 photo Gazprom | Order For Valiant Labor by Gazprom Urengov.jpg | 2048x1365 Public domain
+a93 photo Engie | Cofely GDF Suez - Bedrijfswagen.JPG | 2592x1952 CC BY 3.0
+a94 photo Engie | COMUNIDAD SUEZ.jpg | 2127x1333 CC BY-SA 3.0
+a95 photo Engie | BW GDF Suez Boston (14942810222).jpg | 3008x2000 CC BY-SA 2.0
+a96 photo Engie | Salon du livre de Paris 2015 WTF.jpg | 2448x3264 CC BY-SA 2.0
+a97 photo Engie | Rotterdam boyneweg GDF Suez Nederland and Air Products IMG 8053.J | 4203x1443 CC BY-SA 4.0
+a98 photo Engie | Rotterdam boyneweg GDF SUez Nederland IMG 8052.JPG | 4573x1094 CC BY-SA 4.0
+a99 photo Engie | ENGIE global markets solid BLUE RGB.jpg | 3780x2288 CC BY-SA 4.0
+a100 photo Engie | Station du Maine, Mussidan.jpg | 4608x3175 CC BY-SA 4.0
+a101 photo Engie | North Sea Oil Rig (7573694644).jpg | 4896x3672 CC BY 2.0
+a102 photo Engie | Coast Guard Station Boston on security patrol in Boston Harbor (2 | 3300x2550 Public domain
+a103 photo Engie | DE NIEUWE PRINS & BW GDF SUEZ PARIS (28243268035).jpg | 5033x2443 CC BY-SA 2.0
+a104 photo Engie | Embaixada de Portugal em Berlim.jpg | 2592x4608 CC BY-SA 4.0
+a105 photo Engie | BRO ALMA , FAIRPLAY X , BW GDF SUEZ PARIS & FAIRPLAY I (276276039 | 3726x1690 CC BY-SA 2.0
+a106 photo Engie | AL ZUBARA , BW GDF SUEZ PARIS & PRINS WILLEM ALEXANDER (276524179 | 3822x1659 CC BY-SA 2.0
+a107 photo Engie | Renault Master Ineo.jpg | 3264x2448 CC BY-SA 4.0
+a108 photo Engie | Jean-Michel Carboni - Engie Tower.jpg | 600x969 CC BY-SA 4.0
+a109 photo Engie | 20220511 ENGIE UNILIN Wind Turbine 036.jpg | 6016x4016 CC BY 4.0
+a110 photo Engie | 20220511 ENGIE UNILIN Wind Turbine 184.jpg | 5568x3712 CC BY 4.0
+a111 photo Engie | 20220511 ENGIE UNILIN Wind Turbine 147.jpg | 5568x3712 CC BY 4.0
+a112 photo Engie | 20220511 ENGIE UNILIN Wind Turbine 016.jpg | 4016x6016 CC BY 4.0
+a113 photo Engie | 20220511 ENGIE UNILIN Wind Turbine 015.jpg | 6016x4016 CC BY 4.0
+a114 photo Engie | MATAMOROS FUGA DE GAS.jpg | 5568x3712 CC0
+a115 photo Engie | OFICINA ENGIE MATAMOROS.jpg | 4032x3024 CC0
+a116 photo Engie | EXPLOSION FUGA DE GAS NATURAL MATAMOROS.jpg | 576x1024 CC0
+a117 photo Engie | W4964 Bourges ZAMoutetRueAristideAuxenfans EngieGNL 14470XA2.jpg | 5984x3376 CC BY-SA 4.0
+a118 photo Engie | 2025 Charging StationEngieVianeo.jpg | 4125x2750 CC BY-SA 4.0
+a119 photo Engie | W9919 Semi GnlEngie Vallet TrsBarre 4258XA2.jpg | 5984x3376 CC BY-SA 4.0
+a120 photo Engie | W9920 Semi GnlEngie Vallet TrsBarre 4257XA2.jpg | 5984x3376 CC BY-SA 4.0
+a121 photo Engie | Electrabel GDF SUEZ 338.jpg | 1600x960 Public domain
+a122 photo Engie | Bobbejaanland windmill.jpg | 2304x3072 CC BY-SA 3.0
+a123 photo Engie | Electrabel Infrared advertisement at Brussels Airport.jpg | 1842x722 CC BY-SA 3.0
+a124 photo Engie | Ebes 1980.png | 1485x1050 CC BY-SA 4.0
+a125 photo Engie | Centrale électrique des flandres - Langerbrugge - 1919.jpg | 1264x824 Public domain
+a126 photo Engie | Merxem société d'électricité de l'escaut 001.jpg | 1002x626 Public domain
+a127 photo Engie | Merksem Electrickfabrick (Escaui) postcard.jpg | 950x610 Public domain
+a128 photo Engie | Buried cable warning plaque, Brussels - 2018-03-23 - Andy Mabbett | 3872x2592 CC BY-SA 4.0
+a129 photo Engie | Den Haag - Madurodam - Electrabel centrale Nijmegen.jpg | 4174x3130 CC BY-SA 4.0
+a130 photo Engie | 360 view Wind Turbine Eeklo.webm | 3840x2160 CC BY 4.0
+a131 photo Engie | 360 degree view Wind Turbine Maldegem.webm | 3840x2160 CC BY 4.0
+a132 photo Engie | 20220511 ENGIE UNILIN Wind Turbine 354.jpg | 5568x3712 CC BY 4.0
+a133 photo Engie | 20220511 ENGIE UNILIN Wind Turbine 242.jpg | 5568x3712 CC BY 4.0
+a134 photo Novatek | Novatek’s Annual General Meeting of Shareholders 2016-04-22 09.JP | 3384x1900 CC0
+a135 photo Novatek | Novatek’s Annual General Meeting of Shareholders 2016-04-22 08.JP | 3384x1900 CC0
+a136 photo Novatek | Novatek’s Annual General Meeting of Shareholders 2016-04-22 07.JP | 3384x1900 CC0
+a137 photo Novatek | Novatek’s Annual General Meeting of Shareholders 2016-04-22 10.JP | 3500x1965 CC0
+a138 photo Novatek | Novatek’s Annual General Meeting of Shareholders 2016-04-22 11.JP | 3384x1900 CC0
+a139 photo Novatek | Novatek’s Annual General Meeting of Shareholders 2016-04-22 12.JP | 3384x1900 CC0
+a140 photo Novatek | Novatek’s Annual General Meeting of Shareholders 2016-04-22 14.JP | 3384x1900 CC0
+a141 photo Novatek | Novatek’s Annual General Meeting of Shareholders 2016-04-22 19.JP | 3500x1965 CC0
+a142 photo Novatek | Novatek’s Annual General Meeting of Shareholders 2016-04-22 21.JP | 3600x2021 CC0
+a143 photo Novatek | Novatek’s Annual General Meeting of Shareholders 2016-04-22 24.JP | 3563x2000 CC0
+a144 photo Novatek | Novatek’s Annual General Meeting of Shareholders 2016-04-22 22.JP | 3563x2000 CC0
+a145 photo Novatek | Novatek’s Annual General Meeting of Shareholders 2016-04-22 26.JP | 1800x1521 CC0
+a146 photo Novatek | Novatek’s Annual General Meeting of Shareholders 2016-04-22 25.JP | 3563x2000 CC0
+a147 photo Novatek | Novatek’s Annual General Meeting of Shareholders 2016-04-22 27.JP | 1864x2800 CC0
+a148 photo Novatek | Novatek’s Annual General Meeting of Shareholders 2016-04-22 28.JP | 3563x2000 CC0
+a149 photo Novatek | Novatek’s Annual General Meeting of Shareholders 2016-04-22 33.JP | 2955x2016 CC0
+a150 photo Novatek | Novatek’s Annual General Meeting of Shareholders 2016-04-22 35.JP | 2021x3600 CC0
+a151 photo Novatek | Novatek’s Annual General Meeting of Shareholders 2016-04-22 36.JP | 2000x3563 CC0
+a152 photo Novatek | Novatek’s Annual General Meeting of Shareholders 2016-04-22 39.JP | 1728x1300 CC0
+a153 photo Novatek | Novatek’s Annual General Meeting of Shareholders 2016-04-22 38.JP | 3563x2000 CC0
+a154 photo Novatek | Ceremony of loading of the first LNG tanker within the project of | 1880x1160 CC BY 4.0
+a155 photo Novatek | Ceremony of loading of the first LNG tanker within the project of | 1880x1160 CC BY 4.0
+a156 photo Novatek | Novatek rus.jpg | 900x836 Public domain
+a157 photo Novatek | Leninsky 83 113 1843 (31835971348).jpg | 3024x4032 CC BY 2.0
+a158 photo Novatek | Leninsky 83 113 1844 (31835969888).jpg | 3024x4032 CC BY 2.0
+a159 photo Novatek | Vladimir Putin, Leonid Mikhelson, Dmitry Konov.jpg | 1880x1160 CC BY 4.0
+a160 photo Novatek | Vladimir Putin, Leonid Mikhelson, Dmitry Konov 02.jpg | 1880x1160 CC BY 4.0
+a161 photo Novatek | Дом культуры ГЭС—2. В. Путин и С. Собянин. 2021.jpg | 1880x1160 CC BY 4.0
+a162 photo Novatek | Russian billionaires.jpg | 2400x1800 CC BY-SA 4.0
+a163 photo Novatek | Moscow-1254 - 32 Ленинский проспект.jpg | 3984x2656 CC BY 4.0
+a164 photo Novatek | Moscow Leninsky Avenue 90 drob 2 2024-09 1725815086.jpg | 3872x2592 CC BY 4.0
+a165 photo Novatek | Moscow Leninsky Avenue 90 drob 2 2024-09 1725815209.jpg | 3872x2592 CC BY 4.0
+a166 photo Novatek | Moscow Leninsky Avenue 90 drob 2 2024-09 1725815238.jpg | 3872x2592 CC BY 4.0
+a167 photo Novatek | Moscow Leninsky Avenue 90 drob 2 2024-09 1725815303.jpg | 3872x2592 CC BY 4.0
+a168 photo Novatek | Moscow Leninsky Avenue 90 drob 2 2024-09 1725815385.jpg | 3872x2592 CC BY 4.0
+a169 photo Novatek | Moscow Leninsky Avenue 90 drob 2 2024-12 59.tif | 3872x2592 CC BY 4.0
+a170 photo Novatek | Leninsky 83 113 1845 (43890246480).jpg | 3024x4032 CC BY 2.0
+a171 photo Novatek | Leninsky 83 113 1859 (31835947728).jpg | 3024x4032 CC BY 2.0
+a172 photo Novatek | Leninsky 83 113 1860 (43890232870).jpg | 3024x4032 CC BY 2.0
+a173 photo Novatek | Leninsky 83 113 1864 (43890227670).jpg | 3024x4032 CC BY 2.0
+a174 photo Novatek | Leninsky 83 113 1865 (43890226400).jpg | 3024x4032 CC BY 2.0
+a175 photo Novatek | Leninsky 83 113 1866 (43890225100).jpg | 3024x4032 CC BY 2.0
+a176 photo Novatek | Leninsky 83 113 1867 (30767511127).jpg | 3024x4032 CC BY 2.0
+a177 photo Novatek | Leninsky 83 113 1868 (30767509887).jpg | 3024x4032 CC BY 2.0
+a178 photo Novatek | Leninsky 83 113 1869 (43890216390).jpg | 3024x4032 CC BY 2.0
+a179 photo Novatek | Leninsky 83 113 1872 (44793921935).jpg | 3024x4032 CC BY 2.0
+a180 photo Novatek | Leninsky 83 113 1873 (31835916538).jpg | 3024x4032 CC BY 2.0
+a181 photo Novatek | Leninsky 83 113 1874 (44793915925).jpg | 3024x4032 CC BY 2.0
+a182 photo Novatek | Leninsky 83 113 1875 (31835913938).jpg | 3024x4032 CC BY 2.0
+a183 photo Novatek | Leninsky 83 113 1876 (44793907515).jpg | 3024x4032 CC BY 2.0
+a184 photo Novatek | Leninsky 83 113 1877 (31835911568).jpg | 3024x4032 CC BY 2.0
+a185 photo Novatek | Leninsky 83 113 1883 (45707963561).jpg | 3024x4032 CC BY 2.0
+a186 photo Novatek | Leninsky 83 113 1884 (45707961891).jpg | 3024x4032 CC BY 2.0
+a187 photo Novatek | Leninsky 83 113 1885 (44983216564).jpg | 3024x4032 CC BY 2.0
+a188 photo Novatek | Leninsky 83 113 1886 (44983215514).jpg | 3024x4032 CC BY 2.0
+a189 photo Novatek | Leninsky 83 113 1887 (44983214454).jpg | 3024x4032 CC BY 2.0
+a190 photo Repsol | Honda CBR125R.jpg | 1280x960 CC BY-SA 2.5
+a191 photo Repsol | El Saharara oil field, Libya.jpg | 2560x1920 CC BY-SA 3.0
+a192 photo Repsol | Petroleum company headquarters - bp, repsol.jpg | 1024x768 Public domain
+a193 photo Repsol | Honda CBR150R Repsol.jpg | 2560x1920 CC BY-SA 3.0
+a194 photo Repsol | Honda CBR 1000RR Fireblade Repsol SE.JPG | 3264x2448 CC BY-SA 3.0
+a195 photo Repsol | Repsol sede.jpg | 3224x1813 CC BY-SA 3.0
+a196 photo Repsol | CBR1000rrRepsol.jpg | 2445x1809 CC BY-SA 4.0
+a197 photo Repsol | Estación de bombeo del oleoducto Cartagena-Puertollano en la Sier | 3648x2736 CC BY-SA 3.0
+a198 photo Repsol | Puerto del Rosario - Avenida de los Reyes de España 05 ies.jpg | 5616x3744 CC BY-SA 3.0
+a199 photo Repsol | Antoni Brufau, Lliurament del Premi Llotja 2010 a Repsol YPF, 23  | 776x1192 CC BY-SA 3.0
+a200 photo Repsol | Honda CBR250R Consumer Market.JPG | 3872x2592 CC BY-SA 3.0
+a201 photo Repsol | Honda CBR250R Repsol.JPG | 2936x1936 CC BY-SA 3.0
+a202 photo Repsol | Ace Cafe 1.jpg | 2005x1324 CC BY-SA 3.0
+a203 photo Repsol | El mundo de la energía, Fundación Repsol.jpg | 3264x2448 CC BY-SA 3.0
+a204 photo Repsol | Noche, de Antonio López.jpg | 3072x2304 CC BY 2.0
+a205 photo Repsol | GUIA REPSOL 2015.jpg | 1469x1503 CC BY-SA 4.0
+a206 photo Repsol | 2014 Honda CBR150R Repsol Edition.JPG | 1024x768 CC BY-SA 4.0
+a207 photo Repsol | 2009 Honda Blade Repsol edition.jpg | 3264x2448 CC BY-SA 3.0
+a208 photo Repsol | CBR150R Repsol Edition.JPG | 4896x3264 CC BY-SA 4.0
+a209 photo Repsol | 17-12-2016, Hervas, Extremadura (1).JPG | 4608x3456 CC BY-SA 4.0
+a210 photo Repsol | Honda CBR300R@Motodays 2017 11.jpg | 3000x4000 CC BY-SA 4.0
+a211 photo Repsol | Citroën C3 GLP.jpg | 3996x3158 CC BY-SA 4.0
+a212 photo Repsol | Bike Girls (65946363).jpeg | 1000x713 CC BY 3.0
+a213 photo Repsol | Móstoles - Centro Superior de Formación Repsol.jpg | 2045x1200 CC0
+a214 photo Repsol | Honda EM1B0086 (48075198047).jpg | 4533x2410 CC BY 2.0
+a215 photo Repsol | A orange motorcycle.jpg | 4000x3000 CC BY-SA 4.0
+a216 photo Repsol | Punto de recarga vehículo eléctrico, Cale Alfonso XII, Madrid, 01 | 4648x6972 CC BY-SA 4.0
+a217 photo Repsol | Punto de recarga vehículo eléctrico, Cale Ibiza, Madrid, 02.jpg | 4648x6972 CC BY-SA 4.0
+a218 photo Repsol | Punto de recarga vehículo eléctrico, Cale Alfonso XII, Madrid, 02 | 5832x3888 CC BY-SA 4.0
+a219 photo Repsol | 2005 Honda CBR 125 JC 34.jpg | 2869x2869 CC BY-SA 4.0
+a220 photo Repsol | Honda CB 190R Repsol.jpg | 3000x1700 CC BY-SA 2.0
+a221 photo Repsol | Charging Station in Ciudad Jardín 01.jpg | 4000x3000 CC BY-SA 4.0
+a222 photo Repsol | Charging Station in Ciudad Jardín 02.jpg | 4000x3000 CC BY-SA 4.0
+a223 photo Repsol | Mallorca Soller Railway Lisbon '734' + '704' Palma 0305 (53177054 | 1600x1091 CC BY-SA 2.0
+a224 photo Repsol | Repsol Cubelles.jpg | 5712x4284 CC0
+a225 photo Repsol | Boat, Barcelona (P1170708).jpg | 3456x4608 CC BY-SA 4.0
+a226 photo Repsol | Repsol moto jacket.jpg | 3024x4032 CC0
+a227 photo Repsol | Gasolinera y estación de servicio Repsol en Torreblanca, Castelló | 5184x3888 CC BY 4.0
+a228 photo Repsol | Pdvsa y Repsol firman memorando de entendimiento en petróleo y ga | 1920x1080 Public domain
+a229 photo Repsol | HondaCBR.jpg | 1600x1200 Public domain
+a230 photo Repsol | Parcmotor Castellolí 02 Circuit de velocitat.jpg | 2048x1536 CC BY-SA 3.0
+a231 photo Repsol | Melbourne International Motor Show 2011 - 034 - -20110709 D5100 ( | 4928x3264 CC BY 2.0
+a232 photo Repsol | Model de vaixell - Castillo de Montearagon - repsol - mnactec.JPG | 2048x1536 CC BY-SA 3.0
+a233 photo Repsol | Central de Escatrón.JPG | 4320x3240 CC BY-SA 3.0
+a234 photo Repsol | ホンダCBR125R.JPG | 2048x1536 CC BY-SA 3.0
+a235 photo Repsol | Service Area Puebla de San Vicente, 13 November 2015 (5).JPG | 5152x3864 CC BY-SA 4.0
+a236 photo Repsol | Motodays 2016@Nuova Fiera di Roma 55.JPG | 4000x3000 CC BY-SA 4.0
+a237 photo Repsol | Rowing (41931856).jpeg | 2048x1365 CC BY 3.0
+a238 photo Repsol | Flight Madeira-Lisbon - 2018-11-01 - IMG 1737.jpg | 4608x3456 CC BY-SA 4.0
+a239 photo Repsol | Honda NSR 150 SP 01.jpg | 2576x1932 CC0
+a240 photo Repsol | Honda NSR 150 SP 02.jpg | 2576x1932 CC0
+a241 photo Repsol | Honda NSR 150 SP 03.jpg | 2576x1932 CC0
+a242 photo Repsol | Honda Hornet 2.0 Repsol Edition.jpg | 2608x1204 CC BY-SA 4.0
+a243 photo Repsol | Central Térmica de ciclo combinado de Escatrón, provincia de Zara | 5184x3888 CC BY 4.0
+a244 photo Repsol | Central Térmica de Escatrón (de 1953), comarca Ribera Baja del Eb | 5184x3888 CC BY 4.0
+a245 photo Repsol | W11729 Honda CBR 600RR Repsol VillageMoto 20261010 140110127Pxl.j | 2256x4000 CC BY-SA 4.0
+a246 photo Repsol | W11728 Honda CBR 600RR Repsol VillageMoto 20261010 140104677Pxl.j | 4000x2256 CC BY-SA 4.0
+a247 photo Repsol | Mercearia do Charoto, Santo António, Funchal, Madeira - 2014-12-2 | 5152x3864 CC BY-SA 4.0
+a248 photo Shell plc | Europride 2006 023.JPG | 2592x1944 CC BY-SA 3.0
+a249 photo Shell plc | To restore something broken (539979818).jpg | 768x1024 CC BY-SA 2.0
+a250 photo Shell plc | Shell-Gas-Station-Receipt-MasterCard.jpg | 915x1415 Public domain
+a251 photo Shell plc | Republicans Work to Protect Tax Breaks For Oil Companies (6815804 | 1064x782 CC BY 2.0
+a252 photo Shell plc | Opening day of Shell at Haifa LOC matpc.16922.jpg | 4973x3632 Public domain
+a253 photo Shell plc | Blik Shell motorolie, objectnr 75956.JPG | 1181x1765 CC BY-SA 3.0
+a254 photo Shell plc | Rood petroleumblik, “SHELL”, objectnr 45547.JPG | 1536x2048 CC BY-SA 3.0
+a255 photo Shell plc | HK 中環 Central Des Voeux Road 租庇利街 Jubilee Street tram stop red tr | 4128x3096 CC BY-SA 4.0
+a256 photo Shell plc | Brief 1890 aan Shell voor voeren predicaat Koninklijk.jpg | 960x1265 Public domain
+a257 photo Shell plc | Carte Shell. Routes de Chine... 1 - 4 000 000 - Par H. Barué - bt | 10388x7690 Public domain
+a258 photo Shell plc | Oxygen injection in open hearth furnace Roof burner from Shell.pn | 1152x769 CC BY-SA 4.0
+a259 photo Shell plc | Shell Transport and Trading Company 1937.jpg | 5859x4399 CC0
+a260 photo Shell plc | Kuril Islands-40.jpg | 1200x903 CC BY 2.0
+a261 photo Shell plc | Station-Service Shell International, 1967.jpg | 6884x6854 CC BY-SA 4.0
+a262 photo Shell plc | Admiralty Chart No 602 Gamba Oil Terminal, Published 1966.jpg | 8254x11218 Public domain
+a263 photo Shell plc | Photo Detail of the Shell Fegino (Genoa) - Pero (Milan) oil pipel | 855x1125 CC BY-SA 4.0
+a264 photo Shell plc | Major John Leroy Haynes Memorial Highway sign (north).jpg | 1705x1643 CC BY-SA 4.0
+a265 photo Shell plc | Shell Kanister.jpg | 5712x4074 CC BY 4.0
+a266 photo Shell plc | EXCON 2025, Bangalore International Exhibition Centre (309).jpg | 3148x2294 CC BY-SA 4.0
+a267 photo Shell plc | Chaqueta Shell.jpg | 6000x4000 CC BY-SA 4.0
+a268 photo Shell plc | Venezuela y empresas Shell fortalecen alianzas estratégicas para  | 1920x1080 Public domain
+a269 photo Shell plc | Oy Shell Ab, Sörnäisten varasto; Sörnäinen, Helsinki, 1930-luku.j | 1920x1540 PDM-owner
+a270 photo Shell plc | Cañete Bamboo cane, Peru.jpg | 1727x1133 CC BY-SA 2.0
+a271 photo Shell plc | Shell Benzinzapfsäulen alt.jpg | 2231x1920 CC BY-SA 4.0
+a272 photo Shell plc | Shell, Malibu.jpg | 5472x3648 CC BY-SA 4.0
+a273 photo Shell plc | Axel Törneman 1925.jpg | 2232x1694 Public domain
+a274 photo Shell plc | 24 en lager, straatoverzicht - Maastricht - 20148252 - RCE.jpg | 2953x2362 CC BY-SA 4.0
+a275 photo Shell plc | Collectie Fotocollectiie Afdrukken ANEFO Rousel, fotonummer 157-0 | 4454x3218 CC0
+a276 photo Shell plc | Bloemencorso op boulevard Scheveningen Met Haagse bloemenkoningin | 4226x3304 CC0
+a277 photo Shell plc | 1966 24 Hours of Le Mans 2 (4770959219).jpg | 1726x1159 CC BY-SA 2.0
+a278 photo Shell plc | Blackpool№735(48349403456).jpg | 9302x9169 CC BY 2.0
+a279 photo Shell plc | Dood gaan we allemaal, Shell helpt sticker, Hillegersberg, Rotter | 2736x4864 CC BY-SA 4.0
+a280 photo Shell plc | Dood gaan we allemaal, Shell helpt sticker, Hillegersberg, Rotter | 4864x2736 CC BY-SA 4.0
+a281 photo Shell plc | Smart winning 1972 Imola 200 ahead Ducati's teammate Spaggiari.jp | 1024x691 Public domain
+a282 photo Shell plc | At Ecclesbourne Valley Railway 2023 002.jpg | 6480x4640 CC BY-SA 4.0
+a283 photo Shell plc | At Ecclesbourne Valley Railway 2023 021.jpg | 4640x6960 CC BY-SA 4.0
+a284 photo Shell plc | 2024 Gran Premio Buenos Aires Shell, Sunday main race - 11.jpg | 4000x3000 CC BY 4.0
+a285 photo Shell plc | 2024 Gran Premio Buenos Aires Shell, Sunday main race - 10.jpg | 4000x3000 CC BY 4.0
+a286 photo Shell plc | 2024 Gran Premio Buenos Aires Shell, Sunday main race - 46.jpg | 4160x3120 CC BY 4.0
+a287 photo Shell plc | (Neuilly-sur-Seine) 16-1-28, pesage, 6 jours (d'hiver, course de  | 8514x6118 Public domain
+a288 photo TotalEnergies | Magirus Rundhauber Feuerwehr Rüstwagen.jpg | 2048x1536 CC BY-SA 3.0
+a289 photo TotalEnergies | Mercedes KK Feuerwehrtankwagen.jpg | 1809x1240 CC BY-SA 3.0
+a290 photo TotalEnergies | Flugplatz Herzogenaurach 002.JPG | 1942x3233 Public domain
+a291 photo TotalEnergies | Easterton3.jpg | 1600x1200 CC BY-SA 3.0
+a292 photo TotalEnergies | Total gas pump (8539045024).jpg | 2432x3648 CC BY 2.0
+a293 photo TotalEnergies | Geneva MotorShow 2013 - Citroen DS3 WRC hood.jpg | 4928x3264 CC BY-SA 3.0
+a294 photo TotalEnergies | Centre de Lavage Kärcher, Avenue Daumesnil, Paris 2011.jpg | 4320x2432 CC BY-SA 2.0
+a295 photo TotalEnergies | Ghost sign "Total" à Lyon.JPG | 1663x1390 CC0
+a296 photo TotalEnergies | Ghost sign "Total" at Chaneins.JPG | 4320x3240 CC0
+a297 photo TotalEnergies | Ghost sign "Total" Meximieux.JPG | 3264x2448 CC0
+a298 photo TotalEnergies | Planta Cañadon Alfa Total.jpg | 10300x2545 CC BY-SA 4.0
+a299 photo TotalEnergies | Planta Rio Cullen Total.jpg | 4928x3264 CC BY-SA 4.0
+a300 photo TotalEnergies | Sainte-Bazeille Publicité ancienne Total Pepsi-Cola.jpg | 2576x1932 CC BY-SA 3.0
+a301 photo TotalEnergies | MAN fire engine, Brandweer Antwerpen, Unit 57 pic1.JPG | 4376x3282 CC0
+a302 photo TotalEnergies | Maimarkt Mannheim 2015 - Volkswagen Transporter T1 Werkfeuerwehr  | 2220x1743 CC BY-SA 4.0
+a303 photo TotalEnergies | CSTJF Pau 2.jpg | 5184x3888 CC BY-SA 4.0
+a304 photo TotalEnergies | CSTJF Pau.jpg | 3888x5184 CC BY-SA 4.0
+a305 photo TotalEnergies | Chantier Réhabilitation du Pont Adolphe-106.jpg | 2962x3686 CC BY-SA 3.0 lu
+a306 photo TotalEnergies | Marche pour le climat du 8 décembre 2018 (Paris) – 07.jpg | 6000x4000 CC BY-SA 4.0
+a307 photo TotalEnergies | Chaîne humaine à Paris avant l’ouverture de la COP21 - Human Chai | 5184x3888 CC BY 2.0
+a308 photo TotalEnergies | Autohof Kirchheim 1.jpg | 4032x3024 CC BY-SA 4.0
+a309 photo TotalEnergies | Autohof Kirchheim 2.jpg | 4032x3024 CC BY-SA 4.0
+a310 photo TotalEnergies | Effigie de Total Energie.jpg | 5184x3456 CC BY-SA 4.0
+a311 photo TotalEnergies | Total depot on Pottery Lane, Ferrybridge - geograph.org.uk - 4121 | 1600x1064 CC BY-SA 2.0
+a312 photo TotalEnergies | Netherlands, Voorburg, Nieuwe Havenstraat (1), former Total Build | 4032x3024 CC BY-SA 4.0
+a313 photo TotalEnergies | Netherlands, Voorburg, Nieuwe Havenstraat (3), former Total Build | 4032x3024 CC BY-SA 4.0
+a314 photo TotalEnergies | Construction site of The Link tower, future headquarters of Total | 4032x3024 CC BY-SA 4.0
+a315 photo TotalEnergies | Total Energies messroom and gulls.jpg | 5472x3648 CC BY-SA 4.0
+a316 photo TotalEnergies | Letzte Generation Farbattacke TotalEnergies Berlin 01.jpg | 2217x3941 CC BY-SA 4.0
+a317 photo TotalEnergies | Letzte Generation Farbattacke TotalEnergies Berlin 02.jpg | 2268x4032 CC BY-SA 4.0
+a318 photo TotalEnergies | Letzte Generation Farbattacke TotalEnergies Berlin 03.jpg | 4032x2268 CC BY-SA 4.0
+a319 photo TotalEnergies | Letzte Generation Farbattacke TotalEnergies Berlin 04.jpg | 2268x4032 CC BY-SA 4.0
+a320 photo TotalEnergies | AERO 2025, Friedrichshafen (P1046811).jpg | 3888x5184 CC BY-SA 4.0
+a321 photo None | LNG tanker seen from Sellin Südstrand 2023-05-28 01.jpg | 8384x5612 CC0
+a322 photo None | LNG tanker seen from Sellin Südstrand 2023-05-28 02.jpg | 8384x5612 CC0
+a323 photo None | LNG tanker seen from Sellin Südstrand 2023-05-28 03.jpg | 8384x5612 CC0
+a324 photo None | LNG tanker seen from Sellin Südstrand 2023-05-28 04.jpg | 8384x5612 CC0
+a325 photo None | LNG tanker seen from Sellin Südstrand 2023-05-28 05.jpg | 8384x5612 CC0
+a326 photo None | LNG tanker seen from Sellin Südstrand 2023-05-28 06.jpg | 8384x5612 CC0
+a327 photo None | LNG tanker seen from Sellin Südstrand 2023-05-28 07.jpg | 8384x5612 CC0
+a328 photo None | LNG tanker seen from Sellin Südstrand 2023-05-28 08.jpg | 8384x5612 CC0
+a329 photo None | LNG tanker seen from Sellin Südstrand 2023-05-28 11.jpg | 8384x5612 CC0
+a330 photo None | LNG tanker seen from Sellin Südstrand 2023-05-28 12.jpg | 8384x5612 CC0
+a331 photo None | LNG tanker seen from Sellin Südstrand 2023-05-28 13.jpg | 8384x5612 CC0
+a332 photo None | LNG tanker seen from Sellin Südstrand 2023-05-28 14.jpg | 8384x5612 CC0
+a333 photo None | LNG tanker seen from Sellin Südstrand 2023-05-28 16.jpg | 8384x5612 CC0
+a334 photo None | LNG tanker seen from Sellin Südstrand 2023-05-28 17.jpg | 8384x5612 CC0
+a335 photo None | LNG tanker seen from Sellin Südstrand 2023-05-28 18.jpg | 8384x5612 CC0
+a336 photo None | LNG tanker seen from Sellin Südstrand 2023-05-28 19.jpg | 8384x5612 CC0
+a337 photo None | LNG tanker seen from Sellin Südstrand 2023-05-28 20.jpg | 8384x5612 CC0
+a338 photo None | LNG tanker seen from Sellin Südstrand 2023-05-28 21.jpg | 8384x5612 CC0
+a339 photo None | LNG tanker seen from Sellin Südstrand 2023-05-28 22.jpg | 8384x5612 CC0
+a340 photo None | LNG tanker seen from Sellin Südstrand 2023-05-28 23.jpg | 8384x5612 CC0
+a341 photo None | LNG tanker seen from Sellin Südstrand 2023-05-28 24.jpg | 8384x5612 CC0
+a342 photo None | LNG tanker seen from Sellin Südstrand 2023-05-28 25.jpg | 8384x5612 CC0
+a343 photo None | 2023-05-20 01 LNG tanker, GULF ENERGY - IMO 7390143.jpg | 5525x3676 CC BY-SA 4.0
+a344 photo None | 2023-05-20 02 LNG tanker, GULF ENERGY - IMO 7390143.jpg | 9867x2500 CC BY-SA 4.0
+a345 photo None | LNG Tanker, ARKAT.jpg | 2885x1923 CC BY-SA 4.0
+a346 photo None | Ras Laffan LNG terminal in 2012.jpg | 3264x2448 CC BY 2.0
+a347 photo None | Gaspipe Urengoj Uzhorod.jpg | 1932x817 Public domain
+a348 photo None | Berlaymont buildingbryssels2010frontside.JPG | 1220x874 CC BY-SA 3.0
+a349 photo None | Bruksela 2013 (12).JPG | 2672x4000 CC BY-SA 4.0
+a350 photo None | Bruksela 2013 (13).JPG | 2672x4000 CC BY-SA 4.0
+a351 photo None | Conference room in the Berlaymont building.JPG | 2448x3264 CC BY-SA 4.0
+a352 photo None | Conference room in the Berlaymont building 2.JPG | 3264x2448 CC BY-SA 4.0
+a353 photo None | European Commission HD2-RR3.jpg | 5742x3755 CC BY 2.0
+a354 photo None | Dimi, Gnom and Karl in front of the Berlaymont cropped.jpg | 2351x1599 CC BY-SA 4.0
+a355 photo None | Berlaymont building 2015.jpg | 5072x3381 CC BY 2.0
+a356 photo None | Inscriptions sur le Berlaymont.jpg | 4608x3456 CC BY-SA 4.0
+a357 photo None | Bruxelles - Commission Européenne Berlaymont (23191436909).jpg | 5184x3456 CC BY 2.0
+a358 photo None | Berlaymont building 20180629.jpg | 5184x3456 CC BY-SA 4.0
+a359 photo None | Belgique - Bruxelles - Schuman - Berlaymont - 01.jpg | 5180x2894 CC BY-SA 4.0
+a360 photo None | Berlaymont building (DSCF7542-DSCF7548).jpg | 6522x4053 CC BY 4.0
+a361 photo None | Berlaymont building lit in French colours after 2016 Nice attack  | 5472x3648 CC BY 4.0
+a362 photo None | Berlaymont EU Building-Brussels.jpg | 3000x3887 CC BY 4.0
+a363 photo None | Edificio Berlaymont, Bruselas, Bélgica, 2021-12-15, DD 107.jpg | 3672x5566 CC BY-SA 4.0
+a364 photo None | Berlaymont building 2022.jpg | 6362x4294 CC BY 2.0
+a365 photo None | European Commission headquarters, The Berlaymont Building, Brusse | 1958x1306 CC BY-SA 4.0
+a366 photo None | P061105-810862.jpg | 3741x5612 CC BY 4.0
+a367 photo None | P061105-610502.jpg | 3741x5612 CC BY 4.0
+a368 photo None | P061105-427831.jpg | 3741x5612 CC BY 4.0
+a369 photo None | Entrée Commission Européenne Berlaymont.jpg | 2784x1848 CC BY-SA 4.0
+a370 photo None | Berlaymont building 2024.jpg | 4032x3024 CC BY-SA 4.0
+a371 photo None | Berlaymont building Brussels.jpg | 3840x2160 CC BY 4.0
+a372 photo None | BRU-Schuman - NMBS-SNCB + Résidence Palace + Lex + Berlaymont - 2 | 4032x3024 CC BY-SA 4.0
+a373 photo None | Repsol headquarters (Madrid) 02.jpg | 3852x1925 CC BY-SA 3.0 es
+a374 photo None | Repsol headquarters (Madrid) 01.jpg | 4272x2370 CC BY-SA 3.0 es
+a375 photo None | Repsol headquarters (Madrid) 04.jpg | 4228x2772 CC BY-SA 3.0 es
+a376 photo None | Repsol headquarters (Madrid) 05.jpg | 4272x2848 CC BY-SA 3.0 es
+a377 photo None | Repsol headquarters (Madrid) 07.jpg | 4224x2848 CC BY-SA 3.0 es
+a378 photo None | Repsol headquarters (Madrid) 08.jpg | 4199x2281 CC BY-SA 3.0 es
+a379 photo None | Repsol headquarters (Madrid) 09.jpg | 4272x2848 CC BY-SA 3.0 es
+a380 photo None | Repsol headquarters (Madrid) 06.jpg | 4069x2642 CC BY-SA 3.0 es
+a381 photo None | Repsol headquarters (Madrid) 10.jpg | 4008x2683 CC BY-SA 3.0 es
+a382 photo None | Repsol headquarters (Madrid) 11.jpg | 4251x2689 CC BY-SA 3.0 es
+a383 photo None | Repsol headquarters (Madrid) 12.jpg | 4156x2624 CC BY-SA 3.0 es
+a384 photo None | Campus Repsol (Madrid) 04.jpg | 3754x2297 CC BY-SA 3.0 es
+a385 photo None | Madrid - Campus Repsol 1.jpg | 2000x1470 CC0
+a386 photo None | Madrid - Campus Repsol 5.jpg | 2048x1536 CC0
+a387 photo None | Madrid - Campus Repsol 22.jpg | 1218x2021 CC0
+a388 photo None | Madrid - Campus Repsol 23.jpg | 2038x976 CC0
+a389 photo None | Madrid - Campus Repsol 17.jpg | 2042x1294 CC0
+a390 photo None | Madrid - Campus Repsol 15.jpg | 2044x1350 CC0
+a391 photo None | Madrid - Campus Repsol 16.jpg | 2048x1404 CC0
+a392 photo None | Madrid - Campus Repsol 14.jpg | 2048x1536 CC0
+a393 photo None | Madrid - Campus Repsol 13.jpg | 1536x1846 CC0
+a394 photo None | Madrid - Campus Repsol 12.jpg | 2040x1374 CC0
+a395 photo None | Madrid - Campus Repsol 11.jpg | 1536x2048 CC0
+a396 photo None | Madrid - Campus Repsol 10.jpg | 1536x2048 CC0
+a397 photo None | fied Natural Gas (LNG) tanker - Stena Clear Sky - - Port of Rotte | 1024x576 CC BY-SA 2.0
+a398 photo None | anker Christophe de Margerie | 1880x1160 CC BY-SA 4.0
+a399 photo None | anker ARCTIC PRINCESS vor Hammerfest (N) - Juni 2015 | 3200x1800 CC BY-SA 4.0
+a400 photo None | anker | 768x1024 CC BY 2.0
+a401 photo None | anker Gaselys | 1024x551 CC BY-SA 2.0
+a402 photo None | anker model | 2220x913 CC BY-SA 3.0
+a403 photo None | crew- OAK SPIRIT - LNG Tanker | 1024x575 CC BY-SA 2.0
+a404 photo None | anker (front view) | 930x660 CC BY-SA 3.0
+a405 photo None | anker Energy Progress at Wickham Point in March 2016 | 1024x768 CC BY 2.0
+a406 photo None | ony marking the start of construction of the Nord Stream gas pipe | 1100x678 CC BY 4.0
+a407 photo None | affan LNG terminal in 2012 | 3264x2448 CC BY 2.0
+a408 photo None | affan LNG Terminal, Qatar | 1024x768 CC BY 2.0
+a409 photo None | om | 1024x953 CC BY 2.0
+a410 photo None | lic pipes near Gazprom regional office | 1024x768 CC BY-SA 2.0
+a411 photo None | om | 1024x768 CC BY-SA 2.0
+a412 photo None | om Headquarters | 768x1000 CC BY 4.0
+a413 photo None | um Volgar-Gazprom Astrakhan | 3648x2736 CC BY 3.0
+a414 photo None | om Revenue | 1024x768 CC BY 2.0
+a415 photo None | om Arena (2026-05-17) - 0 | 5755x2608 CC BY-SA 4.0
+a416 photo None | om Benzene | 1024x681 CC BY 2.0
+a417 photo None | om arena Petersburg | 4272x2848 CC BY-SA 3.0
+a418 photo None | zprom-ru 5 | 1400x954 CC BY-SA 4.0
+a419 photo None | removal at Gazprom's Vienna office, March 2022 | 989x1340 CC BY-SA 4.0
+a420 photo None | 20 Gazprom Day 1 4944 2 | 8507x11343 CC0 1.0
+a421 photo None | Natural gas pipelines and LNG terminals.webp | 10018x5240 CC0
+a422 photo None | iy Medvedev Nord Stream 9 April 2010 | 1100x678 CC BY 4.0
+a423 photo None | n Nord Stream Offshore-Rohr | 1600x1200 CC BY-SA 3.0
