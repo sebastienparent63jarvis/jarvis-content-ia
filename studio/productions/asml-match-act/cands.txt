@@ -1,0 +1,437 @@
+['title', 'w', 'h', 'sha1', 'mime', 'url', 'full', 'landing', 'license', 'author', 'date', 'desc', 'cats', 'ki
+0 Jensen Huang | Jensen Huang Stanford 2026-04-30 010 (cropped).jpg | CC BY-SA 4
+1 ASML Holding | ASML headquarters Veldhoven.jpg | Public dom
+2 Philips | Siege Philips Amsterdam.jpg | Public dom
+3 Carl Zeiss AG | 20081011 Carl Zeiss HQ.jpg | Public dom
+4 TSMC | TSMC Fab5.JPG | CC BY-SA 3
+5 Intel | 2200 Mission College Boulevard.jpg | CC BY-SA 4
+6 Samsung Electronic | Samsung headquarters.jpg | CC BY-SA 2
+7 Tokyo Electron | Akasaka BizTower.jpg | CC BY-SA 4
+8 Nvidia | NVIDIA Headquarters.jpg | CC BY-SA 4
+9 European Commissio | Reunión con Vicepresidenta de la Comisión Europea y Alta Representante | CC BY-SA 2
+10 Veldhoven | Veldhoven, kerk2 foto3 2008-09-28 12.13.JPG | CC BY-SA 3
+11 Eindhoven | Centrum Eindhoven.jpg | CC BY 2.0
+12 Veldhoven | Veldhoven vlag.svg | Public dom
+13 Eindhoven | Flag of Eindhoven.svg | Public dom
+14 ASML Holding | SemiconTaiwan2007 PressConference GeorgeYang TonyChao.jpg | CC BY-SA 3
+15 ASML Holding | 20080825 Veldhoven ASML DSCF0350.jpg | CC BY-SA 3
+16 ASML Holding | 20080825 Veldhoven ASML DSCF0349.jpg | CC BY-SA 3
+17 ASML Holding | ASML 8 Tower.jpg | CC BY 3.0
+18 ASML Holding | 193i scanner throughput.png | CC BY-SA 3
+19 ASML Holding | Bezoek ASML (13739923945).jpg | CC BY 2.0
+20 ASML Holding | Ton Willekens wih a lens from ASML.jpg | CC BY-SA 2
+21 ASML Holding | Ton Willekens wih a lens from ASML (cropped).jpg | CC BY-SA 2
+22 ASML Holding | 124901 ASML Gebouw3-001b (1).jpg | CC BY-SA 4
+23 ASML Holding | Ursula von der Leyen & Christophe Fouquet - 2025.jpg | CC BY 4.0
+24 ASML Holding | ASML shuttle van in Southern Taiwan Science Park May 2025.jpg | CC BY 4.0
+25 ASML Holding | Temple and ASML containers in Tainan May 2025.jpg | CC BY 4.0
+26 ASML Holding | ASML air freight containers in Tainan May 2025 1.jpg | CC BY 4.0
+27 ASML Holding | ASML air freight containers in Tainan May 2025 3.jpg | CC BY 4.0
+28 ASML Holding | ASML air freight containers in Tainan May 2025 2.jpg | CC BY 4.0
+29 ASM International | ASM ytterbymine.jpg | CC BY-SA 4
+30 ASM International | Fontenay Abbey - Plaque about the hydraulic hammer in the forge.jpg | Public dom
+31 ASM International | Electrumlab Maskin04.jpg | CC BY-SA 3
+32 ASM International | Quincy Smelter 2018 tour 53.jpg | CC BY-SA 4
+33 ASM International | Quincy Smelter 2018 tour 54.jpg | CC BY-SA 4
+34 ASM International | Plaques for the Scranton Iron Furnaces.jpg | CC BY-SA 4
+35 ASM International | ASM International plaque for the Scranton Iron Furnaces.jpg | CC BY-SA 4
+36 Philips | Aachen Philips 1.jpg | CC BY-SA 3
+37 Philips | Aachen Philips 2.jpg | CC BY-SA 3
+38 Philips | Aachen Philips 4.jpg | CC BY-SA 3
+39 Philips | Aachen Philips 3.jpg | CC BY-SA 3
+40 Philips | IFA 2010 Internationale Funkausstellung Berlin 04.JPG | CC BY-SA 3
+41 Philips | 13-06-28-eindhoven-by-RalfR-74.jpg | CC BY 3.0
+42 Philips | Hh-philmed-alt.jpg | CC BY-SA 3
+43 Philips | Persconferentie Philips ivm reorganisatieplannen vlnr Brand, Kuilman,  | CC0
+44 Philips | In de werkplaats van Philips Technisch Servicecentrum in de Waarderpol | CC0
+45 Philips | D78 Stock Philips fluorescent tube.jpg | CC BY-SA 4
+46 Philips | Amsterdam-Amstel, de Amstel met de kantoortorens aan de Omwal IMG 0315 | CC BY-SA 4
+47 Philips | Ontwerp voor reclame voor `Philips Lampen', RP-T-1984-68.jpg | CC0
+48 Philips | Ontwerp voor reclame voor `Philips Lampen', RP-T-1984-69.jpg | CC0
+49 Philips | Ontwerp voor reclame voor `Philips Lamp', RP-T-1984-78.jpg | CC0
+50 Philips | Ontwerp voor reclame voor `Philips Lampen', RP-T-1984-79.jpg | CC0
+51 Philips | Bestelbon of bon voor interne leveringen van “Philips Ladyshave SC7780 | CC BY-SA 3
+52 Philips | Alpha idoors.jpg | CC BY-SA 4
+53 Philips | Philips Savvy TCD128H4 (grün).jpg | CC BY-SA 4
+54 Philips | Graphique des effectifs de RTC Philips France de 1919 à 1969.jpg | CC BY-SA 4
+55 Philips | Plagiarius, Ambiente 2026, Frankfurt am Main (20260207-P1074889).jpg | CC BY-SA 4
+56 Philips | Kaunas trams.jpg | Public dom
+57 Philips | Philips at SM City Cebu (2026-09-06).jpg | CC BY 4.0
+58 Philips | 181 MNACTEC (Terrassa), exposició L'Enigma de l'Ordinador, Philips P50 | CC BY-SA 4
+59 Philips | Philips F32T8 Cool White Plus fluorescent tube.jpg | CC0
+60 Philips | Kist met infrarood kijker als inhoud - Vrijheidsmuseum Groesbeek 2.1.7 | CC BY 4.0
+61 Philips | Kist met infrarood kijker als inhoud - Vrijheidsmuseum Groesbeek 2.1.7 | CC BY 4.0
+62 Philips | Kist met infrarood kijker als inhoud - Vrijheidsmuseum Groesbeek 2.1.7 | CC BY 4.0
+63 Philips | Een Philips Autoradio veraangenaamt den rit en houdt den geest frisch. | Public dom
+64 Philips | Boat 17 Philips, Canal Parade Amsterdam 2017 foto 1.JPG | Public dom
+65 Philips | Boat 17 Philips, Canal Parade Amsterdam 2017 foto 2.JPG | Public dom
+66 Philips | Boat 17 Philips, Canal Parade Amsterdam 2017 foto 3.JPG | Public dom
+67 Philips | Boat 17 Philips, Canal Parade Amsterdam 2017 foto 4.JPG | Public dom
+68 Philips | Boat 17 Philips, Canal Parade Amsterdam 2017 foto 5.JPG | Public dom
+69 Philips | Boat 17 Philips, Canal Parade Amsterdam 2017 foto 6.JPG | Public dom
+70 Philips | Boat 17 Philips, Canal Parade Amsterdam 2017 foto 7, Sleepboot Tiny EN | Public dom
+71 Philips | Boat 17 Philips, Canal Parade Amsterdam 2017 foto 8, Sleepboot Tiny EN | Public dom
+72 Philips | Boat 17 Philips, Canal Parade Amsterdam 2017 foto 9, Sleepboot Tiny EN | Public dom
+73 Philips | Aankomst Philips wagens voor tentoonstelling Amsterdam, Bestanddeelnr  | CC0
+74 Philips | Chao Tutu holding a green balloon 20221001b.jpg | CC BY-SA 4
+75 Philips | Chao Tutu holding a green balloon 20221001a.jpg | CC BY-SA 4
+76 Philips | Chao Tutu holding a green balloon 20221001c.jpg | CC BY-SA 4
+77 Philips | Chao Tutu standing and holding wireless microphone, front view 2022100 | CC BY-SA 4
+78 Philips | Chao Tutu standing and holding wireless microphone, front view 2022100 | CC BY-SA 4
+79 Philips | Chao Tutu standing and holding wireless microphone, front view 2022100 | CC BY-SA 4
+80 Philips | 17e gala de l'union des artistes, cirque d'hiver - Programme - 4 mars  | Public dom
+81 Carl Zeiss AG | 24h clock from the Zeiss BMK by Patek Philippe.jpg | CC BY 2.0
+82 Carl Zeiss AG | Zeiss1922.jpg | Public dom
+83 Carl Zeiss AG | Azimuth circle m34 Tampella.JPG | Public dom
+84 Carl Zeiss AG | Carl Zeiss simultankorscylinder.JPG | CC0
+85 Carl Zeiss AG | Blink comparator 1.JPG | Public dom
+86 Carl Zeiss AG | Blink comparator 2.JPG | Public dom
+87 Carl Zeiss AG | 101008 Zeiss 001.JPG | CC0
+88 Carl Zeiss AG | Zeiss Bau 38 Jena 2014.jpg | Attributio
+89 Carl Zeiss AG | Jena FH Haus 5.JPG | CC BY-SA 4
+90 Carl Zeiss AG | Carl Zeiss Jena (7039030311).jpg | CC BY-SA 2
+91 Carl Zeiss AG | 1894 Carl Zeiss subsidiary in London (6892932398).jpg | CC BY-SA 2
+92 Carl Zeiss AG | Zeiss-in-jena streetview 2015.jpg | CC BY-SA 4
+93 Carl Zeiss AG | Carl Zeiss Oberkochen 1946.jpg | CC BY-SA 4
+94 Carl Zeiss AG | Carl Zeiss Cell Observer SD with climate chamber LEFT PORT VIEW.JPG | CC BY-SA 4
+95 Carl Zeiss AG | Carl Zeiss Cell Observer SD with climate chamber BACK PORT VIEW.JPG | CC BY-SA 4
+96 Carl Zeiss AG | Carl Zeiss Cell Observer SD with climate chamber FRONT VIEW.JPG | CC BY-SA 4
+97 Carl Zeiss AG | Carl Zeiss Cell Observer SD with climate chamber RIGHT PORT VIEW.JPG | CC BY-SA 4
+98 Carl Zeiss AG | Carl Zeiss Cell Observer SD with climate chamber OCULAR SIDE VIEW.JPG | CC BY-SA 4
+99 Carl Zeiss AG | Carl Zeiss AG, Oberkochen an einem Sonntag - panoramio.jpg | CC BY-SA 3
+100 Carl Zeiss AG | 2016 Photokina - Zeiss - by 2eight - DSC6714.jpg | CC BY-SA 3
+101 Carl Zeiss AG | Carl Zeiss-Stiftung 1926.JPG | Public dom
+102 Carl Zeiss AG | 1938рік.jpg | CC BY-SA 4
+103 Carl Zeiss AG | Babelsberg Zeiss Refractor.jpg | CC BY-SA 4
+104 Carl Zeiss AG | ATENU1310 at Tuen Mun Road Interchange (20180908102205).jpg | CC BY-SA 4
+105 Carl Zeiss AG | ATENU706 at Nathan Rd, Salisbury Rd (20180921110804).jpg | CC BY-SA 4
+106 Carl Zeiss AG | Carl Zeiss Jena GmbH an der Carl-Zeiss-Promenade in Jena Göschwitz - F | CC BY-SA 3
+107 Carl Zeiss AG | Carl Zeiss Vision Hungary Kft, Mátészalka.jpg | CC BY-SA 4
+108 Carl Zeiss AG | Broddmans foto Exteriör, närbild av skyltfönster med kameror - ARKM.19 | CC0
+109 Carl Zeiss AG | Babelsberg Zeiss Refractor (01).jpg | Public dom
+110 Carl Zeiss AG | 231215 ZEISS JEN1 klein.jpg | CC0
+111 Carl Zeiss AG | Cafe Coffee Day - 4496820796.jpg | CC BY-SA 2
+112 Carl Zeiss AG | Fluorecence Microscope-Köhler-Zeiss-1908.jpg | Public dom
+113 Carl Zeiss AG | Carl-zeiss-oberkochen-headquarter-rebuilt-2014.jpg | CC BY-SA 4
+114 Carl Zeiss AG | Carl-zeiss-oberkochen-south-smt-building-2014.jpg | CC BY-SA 4
+115 Carl Zeiss AG | Hubert Nasse Berlin alphafestival 3.jpg | CC BY-SA 4
+116 Carl Zeiss AG | Hubert Nasse Berlin alphafestival 2.jpg | CC BY-SA 4
+117 Carl Zeiss AG | Hubert Nasse Berlin alphafestival 1.jpg | CC BY-SA 4
+118 Carl Zeiss AG | Hands-woman-camera-girl (24029329460).jpg | CC0
+119 Carl Zeiss AG | Cavalese.7faches in Strichplatte komplt.Doppelfernrohr mit aufgesetzte | Public dom
+120 Carl Zeiss AG | High Angle shoot training-1.jpg | CC BY-SA 4
+121 Carl Zeiss AG | Episcope Carl Zeiss Jena.jpg | CC BY-SA 3
+122 Carl Zeiss AG | E3 - 2016 (27682202515).jpg | CC BY-SA 2
+123 Carl Zeiss AG | European Best Sniper Squad Competition - 2017 - HK417 DMR (G28) - Schm | Public dom
+124 Carl Zeiss AG | European Best Sniper Squad Competition - 2017 - HK417 DMR (G28) - Schm | Public dom
+125 Carl Zeiss AG | European best Sniper Squad Competition 2017 - German sniper spotter -  | Public dom
+126 TSMC | 臺灣股票博物館1.JPG | CC BY-SA 4
+127 TSMC | 台北市建築物 - panoramio - Tianmu peter (12).jpg | CC BY 3.0
+128 TSMC | 104年11月25日 「節能減碳之旅」－馬英九總統訪視「台積公司中科15廠」 (226
+129 TSMC | 臺積公司太陽能技術研發中心廠房動土典禮3 (4996244284).jpg | CC BY-SA 2
+130 TSMC | 20180517行政院長賴清德參訪台積電暨出席「院長與半導體產業交流座談會」 
+131 TSMC | 20180517行政院長賴清德參訪台積電暨出席「院長與半導體產業交流座談會」 
+132 TSMC | 台積電交大能源教育館.jpg | CC BY-SA 4
+133 TSMC | 10.27 總統出席「第9屆工業技術研究院院士授證典禮」 (50536154856).jpg | CC BY 2.
+134 TSMC | 11.25 總統參訪「台積電晶圓第18廠」 (49120449347).jpg | CC BY 2.0
+135 TSMC | 11.25 總統參訪「台積電晶圓第18廠」 (49120448992).jpg | CC BY 2.0
+136 TSMC | 11.25 總統參訪「台積電晶圓第18廠」 (49120256876).jpg | CC BY 2.0
+137 TSMC | TSMC Mobile Recruiting Office in National Tsing Hua University.jpg | CC BY-SA 4
+138 TSMC | 曾泰明攝 國立臺灣科技大學 TSMC台積電徵才.jpg | CC BY-SA 4
+139 TSMC | Joe Biden at the TSMC Semiconductor Plant in Phoenix (P20221206AS-0794 | Public dom
+140 TSMC | TSMC booth in NTU.jpg | CC0
+141 TSMC | TSMC North America.jpg | CC BY-SA 2
+142 TSMC | TSMC CC Wei and Trump 2025.png | Public dom
+143 TSMC | 10.27 總統出席「第9屆工業技術研究院院士授證典禮」 (50536154856) (cropped).jpg 
+144 TSMC | The White House - 54371694183.jpg | Public dom
+145 TSMC | The White House - 54371458236.jpg | Public dom
+146 TSMC | The White House - 54371663224.jpg | Public dom
+147 TSMC | The White House - 54371663219.jpg | Public dom
+148 TSMC | The White House - 54370584697.jpg | Public dom
+149 TSMC | The White House - 54370584657.jpg | Public dom
+150 TSMC | 20260205hyoukei01.jpg | CC BY 4.0
+151 TSMC | 20260205hyoukei03.jpg | CC BY 4.0
+152 TSMC | 20260205hyoukei02.jpg | CC BY 4.0
+153 TSMC | 20260205hyoukei05.jpg | CC BY 4.0
+154 TSMC | 20260205hyoukei07.jpg | CC BY 4.0
+155 TSMC | 20260205hyoukei08.jpg | CC BY 4.0
+156 TSMC | 20260205hyoukei10.jpg | CC BY 4.0
+157 TSMC | Hsinchu Science Park Shuttle Bus Green 2026-12-11.jpg | CC BY-SA 4
+158 TSMC | Hsinchu Science Park Shuttle Bus Green 2026-12-11 (2).jpg | CC BY-SA 4
+159 TSMC | 20250603.Dresden.European Semiconductor Manufacturing Company.-011.jpg | CC BY-SA 4
+160 TSMC | 20250603.Dresden.European Semiconductor Manufacturing Company.-013.jpg | CC BY-SA 4
+161 TSMC | 20250603.Dresden.European Semiconductor Manufacturing Company.-012.jpg | CC BY-SA 4
+162 TSMC | 20250603.Dresden.European Semiconductor Manufacturing Company.-015.jpg | CC BY-SA 4
+163 TSMC | 20250603.Dresden.European Semiconductor Manufacturing Company.-016.jpg | CC BY-SA 4
+164 TSMC | 20250603.Dresden.European Semiconductor Manufacturing Company.-014.jpg | CC BY-SA 4
+165 TSMC | 20250603.Dresden.European Semiconductor Manufacturing Company.-017.jpg | CC BY-SA 4
+166 TSMC | 20250603.Dresden.European Semiconductor Manufacturing Company.-018.jpg | CC BY-SA 4
+167 TSMC | 20250618.Dresden.European Semiconductor Manufacturing Company.-011.jpg | CC BY-SA 4
+168 TSMC | 20250618.Dresden.European Semiconductor Manufacturing Company.-013.jpg | CC BY-SA 4
+169 TSMC | 20250618.Dresden.European Semiconductor Manufacturing Company.-012.jpg | CC BY-SA 4
+170 TSMC | 20250618.Dresden.European Semiconductor Manufacturing Company.-015.jpg | CC BY-SA 4
+171 TSMC | 20250618.Dresden.European Semiconductor Manufacturing Company.-016.jpg | CC BY-SA 4
+172 TSMC | 20250618.Dresden.European Semiconductor Manufacturing Company.-014.jpg | CC BY-SA 4
+173 TSMC | 20250618.Dresden.European Semiconductor Manufacturing Company.-017.jpg | CC BY-SA 4
+174 TSMC | 20250802.Dresden.European Semiconductor Manufacturing Company.-011.jpg | CC BY-SA 4
+175 TSMC | 20250802.Dresden.European Semiconductor Manufacturing Company.-012.jpg | CC BY-SA 4
+176 TSMC | 20250802.Dresden.European Semiconductor Manufacturing Company.-013.jpg | CC BY-SA 4
+177 TSMC | Morris Chang 1951 MIT yearbook portrait.jpg | Public dom
+178 TSMC | L.C.C.-Morris-Chang-2004.jpg | CC BY 4.0
+179 Tokyo Electron | Tokyo Electron Device Limited1.jpg | CC BY-SA 4
+180 Tokyo Electron | Tokyo Electron Device Limited3.jpg | CC BY-SA 4
+181 Tokyo Electron | Tokyo Electron Device Limited2.jpg | CC BY-SA 4
+182 Tokyo Electron | TOKYO ELECTRON TECHNOLOGY SOLUTIONS LIMITED Nirasaki City.jpg | CC0
+183 Intel | 2008Computex e21Forum Intel Special.jpg | CC BY-SA 4
+184 Intel | Intel e-studiem.jpg | CC BY-SA 3
+185 Intel | Intel in Rio Rancho.jpg | CC BY-SA 3
+186 Intel | 12V 24V USB Typ A Buchse.jpg | CC BY-SA 3
+187 Intel | Intel Free Press.png | CC BY-SA 2
+188 Intel | Eric Dishman Sees Consumer Technology Driving Healthcare Reform.jpg | CC BY 2.0
+189 Intel | Intel Employees at Bowers Campus In Santa Clara.jpg | CC BY 2.0
+190 Intel | 2014-02-04 16.56.11 HDR 毛巾展示櫃Intel.jpg | CC BY-SA 3
+191 Intel | CES 2012 - Intel Ultrabook (6791708476).jpg | CC BY 2.0
+192 Intel | CES 2012 - Intel live music performance (6791708428).jpg | CC BY 2.0
+193 Intel | CES 2012 - Intel live music performance (6937825325).jpg | CC BY 2.0
+194 Intel | CES 2012 - Intel (6764012589).jpg | CC BY 2.0
+195 Intel | CES 2012 central hall floor (6764012529).jpg | CC BY 2.0
+196 Intel | CES 2012 - Intel (6764012227).jpg | CC BY 2.0
+197 Intel | CES 2012 - Intel (6764012431).jpg | CC BY 2.0
+198 Intel | CES 2012 - Intel (6764012077).jpg | CC BY 2.0
+199 Intel | CES 2012 - Intel (6764012139).jpg | CC BY 2.0
+200 Intel | BMW Connected panel in BMW-Museum in Munich, Bayern.JPG | CC BY-SA 4
+201 Intel | Intel Certificate @ Kishor Pulimarthi.jpg | CC BY-SA 4
+202 Intel | 160511-D-DT527-528 (26691144500).jpg | CC BY 2.0
+203 Intel | Gdansk Young Digital Planet - panoramio.jpg | CC BY 3.0
+204 Intel | Gdansk (Intel area) Street under construction - panoramio.jpg | CC BY 3.0
+205 Intel | AL-Bairaq project win at Intel ISEF 2017.jpg | CC BY-SA 4
+206 Intel | HRF 9 (16795697914).jpg | Public dom
+207 Intel | Gamescom Cologne 20151213 Jpg (117261549).jpeg | CC BY 3.0
+208 Intel | GDC 2010 expo floor (4427509019).jpg | CC BY 2.0
+209 Intel | GDC 2010 expo floor (4427507773).jpg | CC BY 2.0
+210 Intel | Androids at Intel's booth at MWC.jpg | CC BY-SA 2
+211 Intel | "intel in it" sticker (15729148804).jpg | CC BY-SA 2
+212 Intel | Intel Hard Disk Subsystem (51340958803).png | CC BY-SA 2
+213 Intel | Intel 4004 ad.jpg | Public dom
+214 Intel | CR00109 Altera Cyclone10 LP FPGA HS LS CRUVI Baseboard.jpg | CC0
+215 Intel | Daniele Restelli speaking at "Intel Corporation - Data-Centric Innovat | CC BY 4.0
+216 Intel | E5-2450v2 IvyBridge-EP, Package.jpg | CC BY-SA 4
+217 Intel | IntelDevForum2006Spring KeynotePress Day2-04.jpg | CC BY-SA 3
+218 Intel | Intel Perceptual Computing Group piloting facial recognition app.jpg | CC BY-SA 2
+219 Intel | James Rebholz and Paul S. Otellini (8618428904).jpg | CC BY 2.0
+220 Intel | IntelFeatureSize.png | CC BY-SA 3
+221 Intel | Intel light rail shuttle bus approaching Orenco MAX station in 2013 -  | CC BY-SA 3
+222 Intel | IntelSEAPI.PNG | CC BY-SA 4
+223 Intel | Intel MoU4 (13754697203).jpg | Public dom
+224 Intel | Intel MoU2 (13754702083).jpg | Public dom
+225 Intel | Intel MoU1 (13754703143).jpg | Public dom
+226 Intel | Intel2.jpg | CC BY-SA 4
+227 Intel | Intel QuickAssist Driver - Overview and FreeBSD Port.webm | CC BY 3.0
+228 Intel | Intel-3338, Leixlip, Co. Kildare, Ireland.jpg | CC BY-SA 4
+229 Samsung Electronic | Exchange rates display.jpg | Public dom
+230 Samsung Electronic | Festival du jeu video 20080926 036.jpg | CC BY-SA 3
+231 Samsung Electronic | IFA 2010 Internationale Funkausstellung Berlin 121.JPG | CC BY-SA 3
+232 Samsung Electronic | IFA 2010 Internationale Funkausstellung Berlin 35.JPG | CC BY-SA 3
+233 Samsung Electronic | IFA 2010 Internationale Funkausstellung Berlin 36.JPG | CC BY-SA 3
+234 Samsung Electronic | IFA 2010 Internationale Funkausstellung Berlin 37.JPG | CC BY-SA 3
+235 Samsung Electronic | JESS3 Samsung 2012.png | CC BY 2.0
+236 Samsung Electronic | JESS3 Samsung 2011.png | CC BY 2.0
+237 Samsung Electronic | Exposition Révélations (Petit Palais) (5042310927).jpg | CC BY 2.0
+238 Samsung Electronic | Cebit 1 3 (8540614367).jpg | CC BY 2.0
+239 Samsung Electronic | Belgium national football team at Samsung.jpg | CC BY 2.0
+240 Samsung Electronic | Belgium national football team at Samsung (2).jpg | CC BY 2.0
+241 Samsung Electronic | Eden Hazard at Samsung (cropped).jpg | CC BY 2.0
+242 Samsung Electronic | CES 2012 - Samsung Galaxy Note stylus sketch demonstration (6937823451 | CC BY 2.0
+243 Samsung Electronic | CES 2012 - Samsung Galaxy Note stylus sketch demonstration (6937823421 | CC BY 2.0
+244 Samsung Electronic | CES 2012 - Samsung (6791706204).jpg | CC BY 2.0
+245 Samsung Electronic | CES 2012 - Samsung Galaxy Note art demo area (6764174405).jpg | CC BY 2.0
+246 Samsung Electronic | CES 2012 - Samsung Galaxy Note art demo area (6764174501).jpg | CC BY 2.0
+247 Samsung Electronic | CES 2012 - Samsung (6764172615).jpg | CC BY 2.0
+248 Samsung Electronic | CES 2012 - Samsung (6764172507).jpg | CC BY 2.0
+249 Samsung Electronic | CES 2012 - Samsung (6764172295).jpg | CC BY 2.0
+250 Samsung Electronic | CES 2012 - Samsung (6764172237).jpg | CC BY 2.0
+251 Samsung Electronic | Samsung Digital Complex, Suwon - panoramio.jpg | CC BY 3.0
+252 Samsung Electronic | Praha Chodov V Parku 24 3M Samsung.jpg | CC BY-SA 3
+253 Samsung Electronic | Praha Chodov V Parku 24 Samsung.jpg | CC BY-SA 3
+254 Samsung Electronic | Old Samsung store at Parkmall (03-07-2021).jpg | CC BY-SA 4
+255 Samsung Electronic | Corporate President and Chief Strategy Officer of Samsung Electronics  | CC BY 2.0
+256 Samsung Electronic | IAA Mobility 2023, Munich (P1110329).jpg | CC BY-SA 4
+257 Samsung Electronic | New Samsung phone store at Parkmall (2024-03-10).jpg | CC BY 4.0
+258 Samsung Electronic | Samsung 32GB DDR4-2133 ECC LRDIMM M386A4G40DM0-CPB - front view.jpg | CC BY-SA 4
+259 Samsung Electronic | Samsung 32GB DDR4-2133 ECC LRDIMM M386A4G40DM0-CPB - rear view.jpg | CC BY-SA 4
+260 Samsung Electronic | Samsung 8GB DDR4-2400 ECC Registered RDIMM M393A1G40EB1-CRC0Q - rear v | CC BY-SA 4
+261 Samsung Electronic | Rear of a blue Samsung Galaxy Note 9 (Lavender Purple).jpg | CC0
+262 Samsung Electronic | Samsung download mode in Samsung Exp. 9.5.jpg | CC0
+263 Samsung Electronic | Samsung IFA Berlin 2008.jpg | CC BY-SA 2
+264 Samsung Electronic | Samsung in SM Aura, Bonifacio Global City.jpg | CC BY-SA 3
+265 Samsung Electronic | Samsung Store Festival Supermall storefront.jpg | CC BY-SA 3
+266 Samsung Electronic | Samsung Smart Home (11926874613).jpg | CC BY-SA 2
+267 Samsung Electronic | Samsung Smart Home (11926876073).jpg | CC BY-SA 2
+268 Samsung Electronic | Samsung Smart Home (11927069224).jpg | CC BY-SA 2
+269 Samsung Electronic | Samsung Electronics Suwon.JPG | CC BY-SA 4
+270 Samsung Electronic | Samsung Galaxy Store 1.jpg | CC BY-SA 4
+271 Samsung Electronic | Samsung, IFA 2018, Berlin (P1070292).jpg | CC BY-SA 4
+272 Samsung Electronic | Samsung, IFA 2018, Berlin (P1070295).jpg | CC BY-SA 4
+273 Samsung Electronic | Samsung, IFA 2018, Berlin (P1070287).jpg | CC BY-SA 4
+274 Samsung Electronic | Samsung Galaxy Fold in Taidong,Qingdao.jpg | CC BY-SA 4
+275 Samsung Electronic | Samsung Electronics Store at Suzhou Center-20220709.jpg | CC BY-SA 4
+276 Samsung Electronic | Samsung flagship store at Robinsons Galleria Cebu (2023-07-17).jpg | CC BY-SA 4
+277 Samsung Electronic | Samsung flagship store at the Ayala Malls Central Bloc (2024-06-01).jp | CC BY 4.0
+278 Samsung Electronic | Samsung Thunders Buss. Card.jpg | CC0
+279 Samsung Electronic | Samsung Electronics, IAA Open Space 2025, Ludwigstrasse, Munich (20250 | CC BY-SA 4
+280 Samsung Electronic | Samsung Electronics, IAA Open Space 2025, Ludwigstrasse, Munich (20250 | CC BY-SA 4
+281 Nvidia | 2008Computex Inter-Hall Shuttle 716FL inside.jpg | CC BY-SA 4
+282 Nvidia | Hannover-Messe 2012 by-RaBoe 063.jpg | CC BY-SA 3
+283 Nvidia | CES 2012 - NVIDIA Tesla Model S (6791587356).jpg | CC BY 2.0
+284 Nvidia | CES 2012 - NVIDIA Tesla Model S (6937704929).jpg | CC BY 2.0
+285 Nvidia | CES 2012 - NVIDIA Tesla Model S (6791587278).jpg | CC BY 2.0
+286 Nvidia | CES 2012 - NVIDIA Tesla Model S dash (6791587194).jpg | CC BY 2.0
+287 Nvidia | CES 2012 - NVIDIA Tesla Model S hatch (6937704731).jpg | CC BY 2.0
+288 Nvidia | CES 2012 - NVIDIA (6791587078).jpg | CC BY 2.0
+289 Nvidia | CES 2012 - NVIDIA Lamborghini (6764011199).jpg | CC BY 2.0
+290 Nvidia | CES 2012 - NVIDIA Lamborghini (6764011011).jpg | CC BY 2.0
+291 Nvidia | CES 2012 - NVIDIA Lamborghini (6764011057).jpg | CC BY 2.0
+292 Nvidia | CES 2012 - NVIDIA Lamborghini (6764010951).jpg | CC BY 2.0
+293 Nvidia | CSIRO ScienceImage 11130 CSIROs colonoscopy simulator developed using  | CC BY 3.0
+294 Nvidia | BBP1.jpg | CC BY-SA 3
+295 Nvidia | BBP3.jpg | CC BY-SA 3
+296 Nvidia | GeForce GTX AllStar Tournament.jpg | CC BY 2.0
+297 Nvidia | Computex Taipei at Taipei Nangang Exhibition Center 20160531.jpg | CC BY 2.0
+298 Nvidia | GeForce GTX 10 Series ad truck in front of Grand Hyatt Taipei 20160531 | CC BY 2.0
+299 Nvidia | GeForce VR Experience ad truck 851-R5 in front of Grand Hyatt Taipei 2 | CC BY 2.0
+300 Nvidia | GeForce GTX 980 Ti ad truck 851-R5 and YouBike 20150604.jpg | CC BY 2.0
+301 Nvidia | GeForce VR Experience ad truck 851-R5 end in front of Grand Hyatt Taip | CC BY 2.0
+302 Nvidia | Computex Taipei at Taipei Nangang Exhibition Center 20150602.jpg | CC BY 2.0
+303 Nvidia | Jim Cramer on Nvidia, Caterpillar, Facebook, HP Enterprise, Autozone a | CC BY 3.0
+304 Nvidia | Chris Benson - Practical AI - NVIDIA GTC 2019 Silicon Valley.jpg | CC BY-SA 4
+305 Nvidia | CeBIT 2005 Nvidia Stand.jpg | CC BY-SA 4
+306 Nvidia | 2484 Berryessa Road.jpg | CC BY-SA 4
+307 Nvidia | GTX Titan Xp 4 way SLI.jpg | CC BY-SA 4
+308 Nvidia | GTX 1650 Mobile.jpg | CC BY-SA 4
+309 Nvidia | CES 2026 - will.i.am 03.jpg | CC BY-SA 4
+310 Nvidia | CES 2026 - will.i.am 01.jpg | CC BY-SA 4
+311 Nvidia | CES 2026 - will.i.am 02.jpg | CC BY-SA 4
+312 Nvidia | CES 2026 - will.i.am 04.jpg | CC BY-SA 4
+313 Nvidia | CES 2026 - will.i.am 05.jpg | CC BY-SA 4
+314 Nvidia | CES 2026 - will.i.am 06.jpg | CC BY-SA 4
+315 Nvidia | CES 2026 - will.i.am 07.jpg | CC BY-SA 4
+316 Nvidia | InstalaciónJetson (1).jpg | CC BY 4.0
+317 Nvidia | CES 2026 - will.i.am 05 (cropped).jpg | CC BY-SA 4
+318 Nvidia | AI circular deals 2026.jpg | Public dom
+319 Nvidia | Judgment of the General Court in the case Nvidia v Commission (T-15-25 | CC BY 4.0
+320  | 12-inch silicon wafer.jpg | CC BY-SA 3
+321  | Unmetallised Silicon Heterojunction solar cell precursor.jpg | CC BY-SA 4
+322  | Multicrystalline silicon wafer with thin film iridescence.jpg | CC BY-SA 4
+323  | Wafer 20110212.jpg | CC BY-SA 2
+324  | Silicon Wafer 20190210.jpg | CC BY-SA 2
+325  | 5C2A5953R - 49913961083 – Silicon Wafer 20200519.jpg | CC BY 2.0
+326  | 5C2A5960R – Silicon Wafer 20200519.jpg | CC BY 2.0
+327  | IMaGe 31072R – Silicon Wafer 20120926.jpg | CC BY 2.0
+328  | 5C2A5961R – Silicon Wafer 20200519.jpg | CC BY 2.0
+329  | IMaGe 30973R+ HDR – Silicon Wafer 20120926.jpg | CC BY 2.0
+330  | IMaGe 31000R – Silicon Wafer 20120926.jpg | CC BY 2.0
+331  | IMaGe 30939R+ HDR – Silicon Wafer 20120926.jpg | CC BY 2.0
+332  | IMaGe 31104R – Silicon Wafer 20120926.jpg | CC BY 2.0
+333  | IMaGe 31099R – Silicon Wafer 20120926.jpg | CC BY 2.0
+334  | IMaGe 31094R – Silicon Wafer 20120926.jpg | CC BY 2.0
+335  | IMaGe 31089R – Silicon Wafer 20120926.jpg | CC BY 2.0
+336  | IMaGe 31076R+ HDR – Silicon Wafer 20120926.jpg | CC BY 2.0
+337  | IMaGe 31116R+ HDR – Silicon Wafer 20120926.jpg | CC BY 2.0
+338  | IMaGe 31121R+ HDR – Silicon Wafer 20120926.jpg | CC BY 2.0
+339  | IMaGe 31178 – Silicon Wafer 20121017.jpg | CC BY 2.0
+340  | Silicon wafer researcher.jpg | Public dom
+341  | 2008Computex Intel Atom Launch at Grand Hyatt Taipei the Fab.jpg | CC BY-SA 4
+342  | Intel D1X Development Fab Hillsboro Oregon.png | CC BY-SA 2
+343  | Construction Intel D1X Development Fab Hillsboro Oregon.png | CC BY-SA 2
+344  | Intel Mountain View in 1969.jpg | CC BY-SA 2
+345  | Takes Big Cranes to Build Cutting Edge Chip Fab.jpg | CC BY 2.0
+346  | Chip Fab Building Crane Bigger Than Mt. Hood?.jpg | CC BY 2.0
+347  | Big Crane Assembles Chip Fab Then Disassembles into 100 Truckloads.jpg | CC BY 2.0
+348  | Imprimante 3D Printrbot Simple Metal.jpg | CC BY-SA 4
+349  | Rose Schooler (17791997109).jpg | CC BY-SA 2
+350  | К589ИР12.jpg | CC BY-SA 4
+351  | U.S. President Obama Speaks at Intel's Fab 42 (6763289881).jpg | CC BY-SA 2
+352  | Intel Fab 12, Fab 22, Fab 32.jpg | CC BY-SA 2
+353  | U.S. President Obama Speaks at Intel's Fab 42.jpg | CC BY-SA 2
+354  | Intel Leixlip main entrance.png | CC0
+355  | 上手体验英特尔下一代芯片，还参观了晶圆厂！-00.00.36.274.png | CC BY 3.0
+356  | 上手体验英特尔下一代芯片，还参观了晶圆厂！-00.00.16.556.png | CC BY 3.0
+357  | 上手体验英特尔下一代芯片，还参观了晶圆厂！-00.00.38.903.png | CC BY 3.0
+358  | 上手体验英特尔下一代芯片，还参观了晶圆厂！-00.00.42.847.png | CC BY 3.0
+359  | 上手体验英特尔下一代芯片，还参观了晶圆厂！-00.11.55.095.png | CC BY 3.0
+360  | 上手体验英特尔下一代芯片，还参观了晶圆厂！-00.11.56.532.png | CC BY 3.0
+361  | 上手体验英特尔下一代芯片，还参观了晶圆厂！-00.11.57.179.png | CC BY 3.0
+362 flickr | k ASML | CC BY 2.0
+363 flickr | floor | CC BY-SA 2
+364 flickr | Building 8 reception, waiting for a taxi | CC BY-SA 2
+365 flickr | ing 8 -> building 7 | CC BY-SA 2
+366 flickr | y! | CC BY-SA 2
+367 flickr | elevator | CC BY-SA 2
+368 flickr | elevator | CC BY-SA 2
+369 flickr | y Martijn | CC BY-SA 2
+370 flickr | the 11th floor | CC BY-SA 2
+371 flickr | ng the ASML premises | CC BY-SA 2
+372 flickr | -Korean state visit to ASML | CC BY-SA 2
+373 wikimedia | 825 Veldhoven ASML DSCF0350 | CC BY-SA 3
+374 wikimedia | 825 Veldhoven ASML DSCF0349 | CC BY-SA 3
+375 flickr | RoboCup2013 - ASML muffins! | CC BY 2.0
+376 flickr | Repair Manifesto at ASML | CC BY 2.0
+377 flickr | ASML | CC BY-SA 2
+378 wikimedia | 8 Tower | CC BY 3.0
+379 wikimedia | illekens wih a lens from ASML (cropped) | CC BY-SA 2
+380 wikimedia | air freight containers in Tainan May 2025 1 | CC BY 4.0
+381 flickr | L | CC BY-SA 2
+382 flickr | badge | CC BY-SA 2
+383 flickr |  Advanced Semiconductor Materials Lithography | CC BY 2.0
+384 wikimedia | e and ASML containers in Tainan May 2025 | CC BY 4.0
+385 wikimedia | icht voorgevel en standbeeld van Dr. Anton Philips - Eindhoven - 20375 | CC BY-SA 4
+386 wikimedia | se premier Zhao Ziyang bezoekt Philips Eindhoven premier Zhao Ziyang b | CC0 1.0
+387 wikimedia | e fabriek N.V. Philips - Eindhoven - 20068444 - RCE | CC BY-SA 4
+388 flickr | ps-Eindhoven [lightbulb] | CC0 1.0
+389 wikimedia | rlands Office Philips Eindhoven Building | CC0 1.0
+390 wikimedia | neelswinkel Philips Eindhoven | CC BY-SA 3
+391 wikimedia | , standbeeld Frits Philips Eindhoven - Centrum 1803-31 | CC BY-SA 4
+392 flickr | ps-Eindhoven [Schveningen] | CC0 1.0
+393 flickr | 0 wrap up Philips/Eindhoven case | CC BY-SA 2
+394 wikimedia | Prins Bertil van Zweden bezoekt Philips, Eindhoven, Bestanddeelnr 910- | CC0 1.0
+395 wikimedia | Prins Bertil van Zweden bezoekt Philips, Eindhoven, Bestanddeelnr 910- | CC0 1.0
+396 wikimedia | Prins Bertil van Zweden bezoekt Philips, Eindhoven, Bestanddeelnr 910- | CC0 1.0
+397 wikimedia | Prins Bertil van Zweden bezoekt Philips, Eindhoven, Bestanddeelnr 910- | CC0 1.0
+398 wikimedia | Prins Bertil van Zweden bezoekt Philips, Eindhoven, Bestanddeelnr 910- | CC0 1.0
+399 wikimedia | se premier Zhao Ziyang bezoekt Philips Eindhoven rechts Philipspreside | CC0 1.0
+400 wikimedia | Prins Bertil van Zweden bezoekt Philips, Eindhoven, Bestanddeelnr 910- | CC0 1.0
+401 wikimedia | se premier Zhao Ziyang bezoekt Philips Eindhoven Philipspresident Dekk | CC0 1.0
+402 wikimedia | Prins Bertil van Zweden bezoekt Philips, Eindhoven, Bestanddeelnr 910- | CC0 1.0
+403 wikimedia | Polycristalline-silicon-wafer 20060626 568.jpg | CC BY-SA 3
+404 flickr | on Wafer | CC BY 2.0
+405 wikimedia | dium nanosheet on silicon wafer | CC BY-SA 4
+406 wikimedia | ch silicon wafer | CC BY-SA 3
+407 flickr | on Wafer, Remove Carefully, Vallejo Ferry, Sausilito, CA, USA | CC BY-SA 2
+408 flickr | on Wafer | CC BY 2.0
+409 flickr | on Wafer | CC BY 2.0
+410 wikimedia | Polycristalline-silicon-wafer 20060626 578.jpg | CC BY-SA 3
+411 flickr | Selfie - reflection in a silicon wafer, | CC BY 2.0
+412 flickr | on Wafer | CC BY-SA 2
+413 wikimedia | on wafer diameter progression | CC BY 2.0
+414 wikimedia | 953R - 49913961083 – Silicon Wafer 20200519 | CC BY 2.0
+415 flickr | on Wafer Die Shot 1 | CC BY 2.0
+416 flickr | on Wafer Closeup Copper Etch Process | CC BY 2.0
+417 wikimedia |  30973R+ HDR – Silicon Wafer 20120926 | CC BY 2.0
+418 wikimedia |  31178 – Silicon Wafer 20121017 | CC BY 2.0
+419 flickr | Zeiss optics | CC BY 2.0
+420  | Carolyn Jen using IBM Displaywriter at Intel in 1984.jpg | CC BY-SA 2
+421 wikimedia | The Carl Zeiss Optical Workshop 1896 in Jena, Germany (6892931982) (2) | CC BY 2.0
+422 wikimedia | arl Zeiss Optical Workshop 1896 in Jena, Germany (6892931982) | CC BY-SA 2
+423 flickr |  | CC BY 2.0
+424 flickr |  Ikonta 521/16 1945 | CC BY-SA 2
+425 flickr |  Ikon Contarex 1 (bullseye) | CC BY 2.0
+426 flickr | nsak Velostigmat wide angle lenses / Tabloid Tancol Developer / Abe Co | CC BY 2.0
+427 flickr | arl Zeiss Jena Eingang. Fabrik mit Werbung 40 Jahrestag der DDR Aug 19 | CC BY-SA 2
+428 flickr | je de Kroon 4 | CC BY-SA 2
+429 flickr | masterpiece 'DSC-F828'. | CC BY 2.0
+430 wikimedia | ed EUV illumination through slit | CC BY-SA 4
+431 wikimedia | efect Printability | CC BY-SA 3
+432 wikimedia | llumination shapes | CC BY-SA 4
+433 wikimedia | T designs and manufactures semiconductor devices - screenshot 1 | CC BY 3.0
+434 flickr | n Rivard | CC BY-SA 2
+435 wikimedia | sion Wafer Processing in a Cleanroom | CC BY 4.0
