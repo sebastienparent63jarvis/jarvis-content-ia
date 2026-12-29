@@ -1,0 +1,305 @@
+[
+{
+"id": "trump",
+"file": "imgs/trump.jpg",
+"w": 1536,
+"h": 2048,
+"by": "Daniel Torok",
+"lic": "Public domain",
+"landing": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025)_(3x4).jpg",
+"person": "trump"
+},
+{
+"id": "a252",
+"file": "imgs/a252.jpg",
+"w": 1920,
+"h": 1289,
+"by": "U.S. Air Force photo/Senior Airman Julius Delos Reyes",
+"lic": "Public domain",
+"landing": "https://commons.wikimedia.org/wiki/File:F-35_at_Edwards.jpg"
+},
+{
+"id": "hegseth",
+"file": "imgs/hegseth.jpg",
+"w": 1920,
+"h": 2559,
+"by": "U.S. Department of Defense",
+"lic": "Public domain",
+"landing": "https://commons.wikimedia.org/wiki/File:Pete_Hegseth_Official_Portrait_(cropped).jpg",
+"person": "hegseth"
+},
+{
+"id": "whitehouse",
+"file": "imgs/whitehouse.jpg",
+"w": 1280,
+"h": 1465,
+"by": "Cezary p",
+"lic": "CC BY-SA 3.0",
+"landing": "https://commons.wikimedia.org/wiki/File:White_House_north_and_south_sides.jpg"
+},
+{
+"id": "diazcanel",
+"file": "imgs/diazcanel.jpg",
+"w": 442,
+"h": 608,
+"by": "Kremlin.ru",
+"lic": "CC BY 4.0",
+"landing": "https://commons.wikimedia.org/wiki/File:Miguel_D%C3%ADaz-Canel_2025.jpg",
+"person": "diazcanel"
+},
+{
+"id": "brodriguez",
+"file": "imgs/brodriguez.jpg",
+"w": 264,
+"h": 365,
+"by": "MRECIC ARG",
+"lic": "CC BY-SA 2.0",
+"landing": "https://commons.wikimedia.org/wiki/File:Bruno_Rodriguez_Parrilla_(8592488549)_(cropped).jpg",
+"person": "brodriguez"
+},
+{
+"id": "a247",
+"file": "imgs/a247.jpg",
+"w": 1920,
+"h": 1280,
+"by": "Bjen78",
+"lic": "CC BY 4.0",
+"landing": "https://commons.wikimedia.org/wiki/File:US_Embassy_in_Havana,_Cuba.jpg"
+},
+{
+"id": "a245",
+"file": "imgs/a245.jpg",
+"w": 1920,
+"h": 1280,
+"by": "U.S. Department of State from United States",
+"lic": "Public domain",
+"landing": "https://commons.wikimedia.org/wiki/File:U.S._Marines_Jim_Tracy_and_Larry_Morris_Escort_the_American_Flag_to_be_Raised_at_U.S._Embassy_Havana_for_First_Time_in_54_Years_(19951624323).jpg"
+},
+{
+"id": "maduro",
+"file": "imgs/maduro.jpg",
+"w": 720,
+"h": 919,
+"by": "Ricardo Stuckert",
+"lic": "CC BY 2.0",
+"landing": "https://commons.wikimedia.org/wiki/File:Nicol%C3%A1s_Maduro_in_2023_(cropped).jpg",
+"person": "maduro"
+},
+{
+"id": "fidel",
+"file": "imgs/fidel.jpg",
+"w": 692,
+"h": 1024,
+"by": "Unknown (Mondadori Publishers)",
+"lic": "Public domain",
+"landing": "https://commons.wikimedia.org/wiki/File:Fidel_Castro_1950s.jpg",
+"person": "fidel"
+},
+{
+"id": "a222",
+"file": "imgs/a222.jpg",
+"w": 1024,
+"h": 768,
+"by": "Desconhecido",
+"lic": "Public domain",
+"landing": "https://commons.wikimedia.org/wiki/File:Fidel_Castro%27s_entry_into_Havana,_1959.jpg"
+},
+{
+"id": "a0",
+"file": "imgs/a0.jpg",
+"w": 1920,
+"h": 853,
+"by": "Carol M. Highsmith",
+"lic": "Public domain",
+"landing": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_the_Central_Intelligence_Agency_headquarters,_Langley,_Virginia_-_Corrected_and_Cropped.jpg"
+},
+{
+"id": "a435",
+"file": "imgs/a435.jpg",
+"w": 1024,
+"h": 768,
+"by": "Adam Jones, Ph.D. - Global Photo Archive",
+"lic": "CC BY 2.0",
+"landing": "https://www.flickr.com/photos/41000732@N04/5289905976"
+},
+{
+"id": "jfk",
+"file": "imgs/jfk.jpg",
+"w": 1419,
+"h": 1840,
+"by": "Cecil W. Stoughton",
+"lic": "Public domain",
+"landing": "https://commons.wikimedia.org/wiki/File:John_F._Kennedy,_White_House_color_photo_portrait.jpg",
+"person": "jfk"
+},
+{
+"id": "a226",
+"file": "imgs/a226.jpg",
+"w": 1800,
+"h": 1480,
+"by": "USAF",
+"lic": "Public domain",
+"landing": "https://commons.wikimedia.org/wiki/File:U-2_photo_during_Cuban_Missile_Crisis.jpg"
+},
+{
+"id": "a324",
+"file": "imgs/a324.jpg",
+"w": 1920,
+"h": 1279,
+"by": "Stanley Tretick",
+"lic": "Public domain",
+"landing": "https://commons.wikimedia.org/wiki/File:JFK_Khrushchev_Handshake_1961.jpg"
+},
+{
+"id": "a228",
+"file": "imgs/a228.jpg",
+"w": 1032,
+"h": 791,
+"by": "U.S. Navy",
+"lic": "Public domain",
+"landing": "https://commons.wikimedia.org/wiki/File:P-3A_VP-44_over_USS_Barry_(DD-933)_and_Metallurg_Anosov_during_Cuban_Missile_Crisis_1962.jpg"
+},
+{
+"id": "a293",
+"file": "imgs/a293.jpg",
+"w": 1920,
+"h": 1280,
+"by": "Carol M. Highsmith",
+"lic": "Public domain",
+"landing": "https://commons.wikimedia.org/wiki/File:American_vintage_cars_line_up_near_the_Havana,_Cuba,_Capitol_and_Chinatown_in_Old_Havana,_Cuba_LCCN2010638683.tif"
+},
+{
+"id": "chavez",
+"file": "imgs/chavez.jpg",
+"w": 1018,
+"h": 1384,
+"by": "Roberto Stuckert Filho",
+"lic": "CC BY-SA 2.0",
+"landing": "https://commons.wikimedia.org/wiki/File:Hugo_Ch%C3%A1vez_in_Bras%C3%ADlia_2011_(3x4_cropped)_(2).jpg",
+"person": "chavez"
+},
+{
+"id": "raul",
+"file": "imgs/raul.jpg",
+"w": 1428,
+"h": 1958,
+"by": "[1]",
+"lic": "CC BY 2.0",
+"landing": "https://commons.wikimedia.org/wiki/File:Ra%C3%BAl_Castro_Ruz_en_M%C3%A9xico,_2015_(cropped).jpg",
+"person": "raul"
+},
+{
+"id": "a237",
+"file": "imgs/a237.jpg",
+"w": 1920,
+"h": 1280,
+"by": "U.S. Department of State from United States",
+"lic": "Public domain",
+"landing": "https://commons.wikimedia.org/wiki/File:Secretary_Kerry_Watches_as_American_Flag_is_Raised_for_First_Time_in_54_Years_at_Newly_Re-Opened_U.S._Embassy_Havana_(20580327431).jpg"
+},
+{
+"id": "obama",
+"file": "imgs/obama.jpg",
+"w": 1920,
+"h": 2398,
+"by": "Official White House Photo by Pete Souza",
+"lic": "Public domain",
+"landing": "https://commons.wikimedia.org/wiki/File:President_Barack_Obama.jpg",
+"person": "obama"
+},
+{
+"id": "a413",
+"file": "imgs/a413.jpg",
+"w": 3840,
+"h": 2160,
+"by": "Aerra Carnicom",
+"lic": "CC BY-SA 4.0",
+"landing": "https://commons.wikimedia.org/w/index.php?curid=157300568"
+},
+{
+"id": "rubio",
+"file": "imgs/rubio.jpg",
+"w": 1920,
+"h": 2639,
+"by": "U.S. Department of State",
+"lic": "Public domain",
+"landing": "https://commons.wikimedia.org/wiki/File:Official_portrait_of_Secretary_Marco_Rubio.jpg",
+"person": "rubio"
+},
+{
+"id": "macron",
+"file": "imgs/macron.jpg",
+"w": 1515,
+"h": 2096,
+"by": "Nebojša Tejić",
+"lic": "Public domain",
+"landing": "https://commons.wikimedia.org/wiki/File:Emmanuel_Macron_2025_(cropped).jpg",
+"person": "macron"
+},
+{
+"id": "guterres",
+"file": "imgs/guterres.jpg",
+"w": 675,
+"h": 898,
+"by": "U.S. Department of State from United States",
+"lic": "Public domain",
+"landing": "https://commons.wikimedia.org/wiki/File:Ant%C3%B3nio_Guterres_United_Nations_Secretary-General_in_2024_(cropped).jpg",
+"person": "guterres"
+},
+{
+"id": "unsc",
+"file": "imgs/unsc.jpg",
+"w": 1280,
+"h": 960,
+"by": "Neptuul",
+"lic": "CC BY-SA 3.0",
+"landing": "https://commons.wikimedia.org/wiki/File:UN-Sicherheitsrat_-_UN_Security_Council_-_New_York_City_-_2014_01_06.jpg"
+},
+{
+"id": "milei",
+"file": "imgs/milei.jpg",
+"w": 1920,
+"h": 2533,
+"by": "Cancillería Argentina",
+"lic": "CC BY 2.0",
+"landing": "https://commons.wikimedia.org/wiki/File:Javier_Milei_en_el_Sal%C3%B3n_Blanco_2_(cropped).jpg",
+"person": "milei"
+},
+{
+"id": "a55",
+"file": "imgs/a55.jpg",
+"w": 1920,
+"h": 1365,
+"by": "JERRYE AND ROY KLOTZ MD",
+"lic": "CC BY-SA 3.0",
+"landing": "https://commons.wikimedia.org/wiki/File:CARICOM_CIRCLE_-_BELIZE_CITY,_BELIZE.jpg"
+},
+{
+"id": "schumer",
+"file": "imgs/schumer.jpg",
+"w": 1920,
+"h": 2400,
+"by": "U.S. Senate Photographic Studio/Jeff McEvoy",
+"lic": "Public domain",
+"landing": "https://commons.wikimedia.org/wiki/File:Chuck_Schumer_official_photo.jpg",
+"person": "schumer"
+},
+{
+"id": "a260",
+"file": "imgs/a260.jpg",
+"w": 1920,
+"h": 1280,
+"by": "US Air Force / Ministerie van Defensie",
+"lic": "CC BY-SA 4.0",
+"landing": "https://commons.wikimedia.org/wiki/File:F-35_takeoff.jpg"
+},
+{
+"id": "a373",
+"file": "imgs/a373.jpg",
+"w": 4643,
+"h": 3095,
+"by": "kuhnmi",
+"lic": "CC BY 2.0",
+"landing": "https://commons.wikimedia.org/w/index.php?curid=112913723"
+}
+]

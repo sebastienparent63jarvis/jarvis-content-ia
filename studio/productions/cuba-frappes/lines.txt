@@ -1,0 +1,259 @@
+dict_keys(['order', 'segs'])
+01 0 0 Trente-deux bombes guidées,
+01 1 1.3 en pleine nuit, sur le port de La Havane.
+01 2 4.7 Lundi vingt-huit décembre,
+01 3 6.2 les États-Unis ont frappé Cuba.
+01 4 8.2 Selon l'agence AP,
+01 5 9.5 c'est la confrontation militaire la plus
+01 6 11.0 directe entre les deux pays depuis la
+01 7 12.6 baie des Cochons,
+01 8 13.5 en mille neuf cent soixante et un.
+02 0 0 Pourquoi maintenant ?
+02 1 1.4 Que veut vraiment Washington ?
+02 2 3.0 Et jusqu'où peut aller Donald Trump ?
+02 3 5.1 Aujourd'hui, on reprend les faits heure
+02 4 6.9 par heure, on remonte soixante-sept ans
+02 5 8.9 en arrière pour comprendre pourquoi cette
+02 6 10.5 île de neuf millions d'habitants obsède
+02 7 12.1 l'Amérique, et on regarde ce qui peut se
+02 8 14.2 passer dans les prochains jours.
+03 0 0 Commençons par la nuit.
+03 1 2.3 Selon le Pentagone,
+03 2 3.3 des avions furtifs F-35 visent une
+03 3 5.3 installation militaire et un chantier
+03 4 7.1 naval du port de La Havane.
+03 5 8.8 Pete Hegseth, le chef du Pentagone,
+03 6 11.2 l'annonce sur X.
+03 7 13.0 Donald Trump, lui,
+03 8 14.0 parle d'une frappe de précision,
+03 9 15.5 complètement réussie.
+04 0 0 La justification de la Maison Blanche
+04 1 1.7 tient en une phrase :
+04 2 3.3 Cuba fabriquerait,
+04 3 4.5 assemblerait et testerait des drones
+04 4 6.1 d'attaque sur ce site.
+04 5 7.6 Une menace, selon elle,
+04 6 9.3 pour plus de vingt millions d'Américains
+04 7 10.9 vivant dans le sud de la Floride.
+04 8 13.0 Mais aucune preuve n'a été rendue
+04 9 14.3 publique. Le chercheur Scott Lucas,
+04 10 17.1 de l'University College de Dublin,
+04 11 19.2 parle même de zéro preuve d'une menace
+04 12 20.8 offensive.
+05 0 0 À La Havane, le président Miguel
+05 1 1.8 Díaz-Canel dénonce une attaque limitée
+05 2 4.0 mais totalement injustifiée.
+05 3 5.8 Il assure que Cuba n'a ni acquis ni
+05 4 7.8 développé d'armes offensives contre le
+05 5 9.6 territoire américain.
+05 6 11.6 Bilan annoncé par Cuba :
+05 7 13.4 un blessé et des dégâts matériels,
+05 8 15.8 dans un quartier densément peuplé.
+06 0 0 Quelques heures plus tard,
+06 1 1.1 le ministre des Affaires étrangères,
+06 2 2.8 Bruno Rodríguez,
+06 3 3.9 va plus loin. Cuba rompt ses relations
+06 4 6.4 diplomatiques avec les États-Unis,
+06 5 8.4 demande le départ des diplomates
+06 6 9.6 américains, et suspend les vols qui
+06 7 11.9 ramenaient les migrants cubains expulsés.
+06 8 14.4 Onze ans après la réouverture des
+06 9 15.6 ambassades, tout s'effondre en une
+06 10 17.6 journée.
+07 0 0 Cette frappe n'arrive pas de nulle part.
+07 1 2.2 Tout commence le trois janvier deux mille
+07 2 3.7 vingt-six : les forces américaines
+07 3 6.0 capturent Nicolás Maduro à Caracas.
+07 4 8.9 Or le Venezuela était le principal
+07 5 10.4 fournisseur de pétrole de Cuba.
+07 6 12.5 Donald Trump prévient aussitôt :
+07 7 14.5 plus de pétrole ni d'argent pour Cuba.
+08 0 0 Le vingt-neuf janvier,
+08 1 1.6 un décret présidentiel menace de droits de
+08 2 3.3 douane tout pays qui livre du pétrole à
+08 3 4.8 l'île. Le Mexique arrête ses livraisons.
+08 4 7.9 Le quatorze mai,
+08 5 8.6 le ministère cubain de l'Énergie reconnaît
+08 6 10.3 qu'il n'a plus ni pétrole ni gazole.
+08 7 12.9 Dans certaines régions,
+08 8 14.3 le courant est coupé vingt à vingt-deux
+08 9 16.5 heures par jour.
+09 0 0 Les chiffres de l'ONU sont vertigineux.
+09 1 2.5 En juin, le Haut-Commissariat aux droits
+09 2 4.4 de l'homme relève une mortalité infantile
+09 3 7.1 de neuf virgule neuf pour mille,
+09 4 9.1 contre quatre en deux mille dix-huit.
+09 5 11.7 La production alimentaire aurait chuté de
+09 6 13.4 soixante pour cent.
+09 7 14.9 Le représentant de l'ONU sur place parle
+09 8 16.5 de l'année peut-être la plus difficile de
+09 9 18.0 l'histoire récente du pays.
+10 0 0 En parallèle, Washington négocie et menace
+10 1 2.8 à la fois. En mars,
+10 2 4.9 Díaz-Canel confirme des discussions avec
+10 3 6.6 les États-Unis,
+10 4 7.8 et Cuba libère des prisonniers.
+10 5 10.0 Mais le onze décembre,
+10 6 11.2 selon le New York Times,
+10 7 13.0 Washington propose aux dirigeants cubains
+10 8 15.0 un exil en Turquie,
+10 9 16.5 sous peine de connaître le sort de Maduro.
+10 10 19.1 Une semaine plus tard,
+10 11 20.3 des renforts arrivent à Guantánamo.
+11 0 0 Pour comprendre pourquoi cette île compte
+11 1 1.5 autant, il faut remonter au premier
+11 2 3.5 janvier mille neuf cent cinquante-neuf.
+11 3 6.4 Fidel Castro prend le pouvoir à La Havane.
+11 4 9.1 Le nouveau régime nationalise les
+11 5 11.0 entreprises et les terres,
+11 6 12.5 dont beaucoup appartenaient à des
+11 7 13.8 Américains. En janvier mille neuf cent
+11 8 16.3 soixante et un,
+11 9 17.6 Washington rompt les relations
+11 10 18.9 diplomatiques.
+12 0 0 Trois mois plus tard,
+12 1 1.0 en avril, environ mille quatre cents
+12 2 3.0 exilés cubains entraînés par la CIA
+12 3 4.6 débarquent dans la baie des Cochons.
+12 4 6.9 Le débarquement échoue en trois jours.
+12 5 9.1 Humilié, John Fitzgerald Kennedy décrète
+12 6 11.6 en février mille neuf cent soixante-deux
+12 7 13.4 un embargo quasi total.
+12 8 15.1 Il dure toujours.
+13 0 0 Et en octobre mille neuf cent
+13 1 1.3 soixante-deux, le monde frôle le pire.
+13 2 4.1 Les avions espions américains découvrent
+13 3 5.7 des missiles nucléaires soviétiques à
+13 4 7.3 Cuba, à moins de cent cinquante
+13 5 8.9 kilomètres de la Floride.
+13 6 10.5 Treize jours de face-à-face.
+13 7 12.7 Moscou retire ses missiles,
+13 8 14.3 Washington s'engage à ne pas envahir
+13 9 16.0 l'île. Depuis, Cuba reste le symbole
+13 10 18.5 d'une puissance hostile installée aux
+13 11 20.5 portes de l'Amérique.
+14 0 0 Pendant trente ans,
+14 1 1.3 l'Union soviétique fait vivre l'île :
+14 2 3.4 elle achète son sucre et lui livre son
+14 3 5.3 pétrole. Quand l'URSS disparaît,
+14 4 8.1 en mille neuf cent quatre-vingt-onze,
+14 5 10.3 Cuba plonge dans ce que Castro appelle la
+14 6 12.2 période spéciale :
+14 7 13.6 pénuries, coupures,
+14 8 15.2 exode. Au début des années deux mille,
+14 9 18.4 c'est le Venezuela d'Hugo Chávez qui prend
+14 10 20.1 le relais : du pétrole contre des
+14 11 21.9 médecins cubains.
+15 0 0 Puis vient la parenthèse.
+15 1 1.9 Le dix-sept décembre deux mille quatorze,
+15 2 4.9 Barack Obama et Raúl Castro annoncent le
+15 3 8.0 rapprochement. Le vingt juillet deux
+15 4 10.2 mille quinze, les ambassades rouvrent.
+15 5 12.8 En mars deux mille seize,
+15 6 14.2 Obama se rend à La Havane,
+15 7 16.2 une première depuis quatre-vingt-huit ans
+15 8 17.7 pour un président américain en exercice.
+16 0 0 Mais dès deux mille dix-sept,
+16 1 1.7 Donald Trump revient en arrière et durcit
+16 2 3.4 les sanctions. Retenez ce schéma :
+16 3 6.4 à chaque fois que Cuba perd son
+16 4 7.6 protecteur, l'URSS en quatre-vingt-onze,
+16 5 10.5 le Venezuela en deux mille vingt-six,
+16 6 12.8 l'île vacille. Et Washington y voit une
+16 7 15.2 occasion de faire tomber le régime.
+17 0 0 Alors, que veut vraiment Washington ?
+17 1 2.8 D'abord, chasser la Russie et la Chine de
+17 2 4.8 son voisinage. Selon la Maison Blanche,
+17 3 7.7 Cuba compte dix-huit sites d'écoute
+17 4 9.1 électronique connus,
+17 5 10.4 dont trois exploités par la Chine et deux
+17 6 12.4 par la Russie. En mai,
+17 7 14.6 le site Axios affirmait,
+17 8 16.3 renseignement classifié à l'appui,
+17 9 18.2 que Cuba avait acquis plus de trois cents
+17 10 19.7 drones auprès de la Russie et de l'Iran.
+17 11 22.4 Cuba avait dénoncé une information
+17 12 23.9 frauduleuse.
+18 0 0 Ensuite, un changement de régime,
+18 1 2.3 désormais assumé.
+18 2 3.9 Donald Trump qualifie le gouvernement
+18 3 5.4 cubain de dictature brutale qui ne
+18 4 7.1 devrait pas pouvoir tenir.
+18 5 8.5 Il déclare : nous voulons voir Cuba libre,
+18 6 11.3 et nous sommes prêts à aller jusqu'au
+18 7 12.7 bout. Marco Rubio,
+18 8 14.6 secrétaire d'État et fils d'immigrés
+18 9 15.9 cubains, dit que le processus de
+18 10 17.6 changement à Cuba demandera du temps,
+18 11 19.3 mais qu'il doit commencer.
+19 0 0 Le problème, c'est le droit international.
+19 1 3.0 Emmanuel Macron estime que l'action
+19 2 4.5 militaire américaine a été menée en
+19 3 6.1 violation du droit international.
+19 4 8.1 Le secrétaire général de l'ONU,
+19 5 9.9 António Guterres,
+19 6 11.3 emploie les mêmes mots.
+19 7 13.1 Le Kremlin parle d'agression flagrante,
+19 8 15.3 la Chine condamne fermement,
+19 9 17.0 le Brésil dénonce une violation de la
+19 10 18.6 Charte des Nations unies.
+20 0 0 Et l'Amérique latine se divise.
+20 1 2.0 Le Mexique et l'Uruguay condamnent.
+20 2 4.0 La Colombie et l'Argentine de Javier Milei
+20 3 6.0 soutiennent la frappe.
+20 4 7.7 Les pays de la Caraïbe,
+20 5 9.0 réunis dans la CARICOM,
+20 6 10.5 proposent leur médiation.
+20 7 12.4 Même à Washington,
+20 8 13.6 le chef des démocrates au Sénat,
+20 9 15.2 Chuck Schumer, affirme que le Congrès n'a
+20 10 17.4 pas été consulté.
+21 0 0 Et maintenant ? Premier scénario :
+21 1 2.3 la frappe reste unique.
+21 2 4.0 Donald Trump a dit au Wall Street Journal
+21 3 6.0 qu'il ne prévoyait pas d'autre frappe,
+21 4 7.8 sauf riposte cubaine.
+21 5 9.9 Washington miserait alors sur l'asphyxie
+21 6 11.7 économique et la négociation pour pousser
+21 7 13.5 le régime vers la sortie.
+22 0 0 Deuxième scénario :
+22 1 1.5 l'escalade. Trump menace d'une attaque
+22 2 3.9 bien plus puissante si Cuba fait le
+22 3 5.2 moindre geste offensif,
+22 4 6.7 et il a déjà glissé à NBC qu'il pourrait y
+22 5 8.6 en avoir d'autres.
+22 6 9.9 Díaz-Canel promet de répondre avec force
+22 7 11.9 en cas d'agression,
+22 8 12.9 au nom de la légitime défense.
+22 9 15.1 Une étincelle suffirait.
+23 0 0 Troisième scénario :
+23 1 1.8 le frein institutionnel.
+23 2 3.9 Le trois janvier,
+23 3 5.0 les démocrates prennent le contrôle du
+23 4 6.3 Congrès. Des élus des deux partis,
+23 5 8.5 comme le républicain Mike Lee,
+23 6 10.1 demandent déjà pourquoi aucune
+23 7 11.6 autorisation n'a été votée.
+23 8 13.8 Trois choses à surveiller :
+23 9 16.4 la réunion d'urgence du Conseil de
+23 10 17.7 sécurité de l'ONU ce mardi,
+23 11 19.6 le départ des diplomates américains,
+23 12 21.7 et les premiers votes du nouveau Congrès.
+24 0 0 Au fond, cette frappe pose une question
+24 1 1.7 vieille de soixante-sept ans :
+24 2 3.6 Washington peut-il accepter un régime
+24 3 5.2 hostile à cent cinquante kilomètres de
+24 4 7.1 ses côtes ? Kennedy avait répondu par un
+24 5 9.5 embargo. Obama par une main tendue.
+24 6 12.8 Trump, lui, a choisi les bombes.
+24 7 15.7 Reste à savoir si elles accéléreront la
+24 8 17.4 fin du régime castriste,
+24 9 19.0 ou si elles lui offriront,
+24 10 20.2 une fois de plus,
+24 11 21.6 un ennemi extérieur pour se maintenir.
+25 0 0 Et toi, tu penses que cette frappe va
+25 1 1.9 faire tomber le régime cubain,
+25 2 3.4 ou au contraire le souder ?
+25 3 5.9 Dis-le en commentaire,
+25 4 7.3 et abonne-toi pour suivre la suite de
+25 5 9.0 cette crise.
