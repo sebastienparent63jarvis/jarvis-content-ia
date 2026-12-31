@@ -1,0 +1,263 @@
+01 0 0 Cinq mille cinq cent quatre-vingt-quatorze
+01 1 2.334 dollars l'once,
+01 2 3.541 le vingt-neuf janvier.
+01 3 5.608 Trois mille cinq cent vingt dollars ce
+01 4 7.129 matin. En onze mois,
+01 5 9.694 l'or a perdu plus d'un tiers de sa valeur.
+01 6 12.446 La valeur refuge par excellence vient de
+01 7 14.141 vivre sa pire année depuis deux mille
+01 8 15.801 treize.
+02 0 0 Comment le métal qui devait protéger ton
+02 1 1.614 épargne a-t-il pu chuter à ce point ?
+02 2 4.063 Qui vend, qui achète encore ?
+02 3 6.258 Et faut-il en avoir peur pour deux mille
+02 4 7.755 vingt-sept ? Aujourd'hui,
+02 5 9.973 on reprend les chiffres,
+02 6 11.146 on remonte à mille neuf cent
+02 7 12.887 quarante-quatre pour comprendre ce qui
+02 8 14.779 fait vraiment le prix de l'or,
+02 9 16.277 et on regarde les scénarios pour l'an
+02 10 17.635 prochain.
+03 0 0 Commençons par le sommet.
+03 1 1.869 Fin janvier deux mille vingt-six,
+03 2 3.959 l'or franchit pour la première fois les
+03 3 5.375 cinq mille dollars.
+03 4 6.931 Le vingt-neuf janvier,
+03 5 8.127 selon Reuters, il touche cinq mille cinq
+03 6 10.461 cent quatre-vingt-quatorze dollars
+03 7 11.761 l'once. Il avait commencé l'année à
+03 8 14.083 quatre mille trois cent quatorze dollars.
+03 9 16.428 Les investisseurs fuient le dollar et se
+03 10 18.077 ruent sur le métal jaune.
+04 0 0 Le lendemain, tout bascule.
+04 1 2.299 Le trente janvier,
+04 2 3.413 l'or perd près de dix pour cent en une
+04 3 4.981 seule séance. Le déclencheur,
+04 4 7.198 selon Reuters : des informations selon
+04 5 9.509 lesquelles Donald Trump veut nommer Kevin
+04 6 11.482 Warsh à la tête de la Réserve fédérale
+04 7 13.502 américaine, un profil jugé plus dur sur
+04 8 15.836 l'inflation. Le marché comprend que
+04 9 18.007 l'argent bon marché,
+04 10 18.947 c'est peut-être fini.
+05 0 0 Ensuite, la descente est lente mais
+05 1 2.299 continue. Fin novembre,
+05 2 5.224 selon le Conseil mondial de l'or,
+05 3 7.245 l'once retombe vers trois mille cinq cent
+05 4 9.207 cinquante dollars,
+05 5 10.507 et passe même brièvement sous les trois
+05 6 12.016 mille cinq cents.
+05 7 13.549 Ce matin, elle vaut environ trois mille
+05 8 15.336 cinq cent vingt dollars,
+05 9 16.66 soit trente-sept pour cent sous son
+05 10 17.949 record.
+06 0 0 Sur l'année, la baisse se situe entre
+06 1 2.415 seize et dix-neuf pour cent selon la
+06 2 4.249 mesure retenue.
+06 3 5.828 C'est la pire performance depuis deux
+06 4 7.268 mille treize. On verra plus loin ce qui
+06 5 9.462 s'était passé cette année-là,
+06 6 11.088 car c'est une clé pour comprendre deux
+06 7 12.725 mille vingt-six.
+06 8 14.118 Et l'argent, le petit frère de l'or,
+06 9 16.045 a fait encore pire :
+06 10 17.473 plus de quarante pour cent de baisse sur
+06 11 18.82 l'année.
+07 0 0 Pour un épargnant français,
+07 1 1.544 la douleur est un peu amortie par la
+07 2 2.995 hausse du dollar,
+07 3 4.261 mais elle reste réelle.
+07 4 6.084 Selon France Transactions,
+07 5 7.686 le lingot d'un kilo s'échangeait autour de
+07 6 10.019 cent six mille cent dix euros le trente
+07 7 11.935 décembre. Ceux qui ont acheté au sommet
+07 8 14.315 de janvier sont aujourd'hui lourdement
+07 9 16.079 perdants.
+08 0 0 Pour comprendre cette chute,
+08 1 1.544 il faut remonter à mille neuf cent
+08 2 2.949 quarante-quatre.
+08 3 4.354 À Bretton Woods,
+08 4 5.352 aux États-Unis, quarante-quatre pays
+08 5 7.523 fixent les règles du monde
+08 6 8.58 d'après-guerre.
+08 7 9.973 Le dollar devient la monnaie centrale,
+08 8 12.179 et il est convertible en or,
+08 9 13.955 à trente-cinq dollars l'once.
+08 10 15.836 L'or est alors le socle de tout le
+08 11 17.241 système.
+09 0 0 Le quinze août mille neuf cent soixante et
+09 1 2.032 onze, Richard Nixon met fin à cette
+09 2 4.075 convertibilité.
+09 3 5.573 Le dollar ne repose plus sur l'or,
+09 4 7.326 et l'or devient un actif comme un autre,
+09 5 9.509 dont le prix flotte librement.
+09 6 11.656 Avec l'inflation des années soixante-dix
+09 7 13.514 et les chocs pétroliers,
+09 8 14.744 il s'envole : huit cent cinquante dollars
+09 9 16.997 l'once en janvier mille neuf cent
+09 10 19.005 quatre-vingt.
+10 0 0 Puis arrive Paul Volcker,
+10 1 1.8 le patron de la Réserve fédérale.
+10 2 3.785 Pour casser l'inflation,
+10 3 5.201 il pousse les taux directeurs jusqu'à
+10 4 7.082 vingt pour cent.
+10 5 8.44 Et c'est la grande leçon de l'histoire de
+10 6 10.008 l'or : il ne rapporte aucun intérêt.
+10 7 13.166 Quand les taux sont élevés,
+10 8 14.664 le garder coûte cher.
+10 9 16.823 L'or entre alors dans vingt ans de déclin.
+10 10 19.018 Entre mille neuf cent quatre-vingt et la
+10 11 21.073 fin des années quatre-vingt-dix,
+10 12 23.046 l'once perd plus des deux tiers de sa
+10 13 24.393 valeur.
+11 0 0 En mille neuf cent quatre-vingt-dix-neuf,
+11 1 2.798 le Royaume-Uni de Gordon Brown vend près
+11 2 5.294 de quatre cents tonnes de ses réserves,
+11 3 7.419 avec une once autour de deux cent
+11 4 9.125 cinquante dollars.
+11 5 10.751 Puis le cycle s'inverse :
+11 6 12.469 après la crise financière,
+11 7 13.955 les taux tombent à zéro et l'or grimpe
+11 8 16.056 vers mille neuf cents dollars en deux
+11 9 17.392 mille onze. En deux mille treize,
+11 10 20.015 quand la Fed annonce la fin de l'argent
+11 11 21.397 facile, il perd près de vingt-huit pour
+11 12 23.498 cent.
+12 0 0 Le vrai tournant date de deux mille
+12 1 1.474 vingt-deux. Après l'invasion de
+12 2 3.355 l'Ukraine, les Occidentaux gèlent une
+12 3 5.515 grande partie des réserves de change de
+12 4 6.85 la Russie. Pour beaucoup de banques
+12 5 8.905 centrales, le message est clair :
+12 6 11.204 des dollars peuvent être bloqués,
+12 7 12.91 pas un lingot rangé dans ses propres
+12 8 14.408 coffres. Pour ces pays,
+12 9 16.463 la Chine en tête,
+12 10 17.728 l'or devient une assurance contre les
+12 11 19.226 sanctions. Selon le Conseil mondial de
+12 12 21.734 l'or, elles achètent plus de mille tonnes
+12 13 23.568 par an de deux mille vingt-deux à deux
+12 14 25.96 mille vingt-quatre.
+13 0 0 Résultat : l'once double en deux ans,
+13 1 2.705 d'environ deux mille dollars fin deux
+13 2 4.272 mille vingt-trois à plus de quatre mille
+13 3 6.165 trois cents fin deux mille vingt-cinq.
+13 4 8.696 Et en janvier, l'analyste Nikos Kavalis,
+13 5 11.18 de Metals Focus,
+13 6 12.643 résume l'euphorie :
+13 7 14.234 il observe un net mouvement de sortie du
+13 8 15.894 dollar, qui profite énormément à l'or.
+13 9 18.785 C'est exactement ce mouvement qui s'est
+13 10 20.503 inversé.
+14 0 0 Premier coupable :
+14 1 1.022 la Réserve fédérale.
+14 2 2.31 Au lieu des baisses de taux attendues en
+14 3 3.785 début d'année, elle a relevé ses taux
+14 4 5.654 deux fois. Le seize septembre,
+14 5 8.046 à trois virgule soixante-quinze à quatre
+14 6 9.776 pour cent. Le neuf décembre,
+14 7 12.132 à quatre à quatre virgule vingt-cinq pour
+14 8 13.769 cent, parce que l'inflation reste élevée.
+15 0 0 Et ce n'est peut-être pas fini.
+15 1 1.753 Le compte rendu de la réunion de décembre,
+15 2 3.843 publié le trente décembre,
+15 3 5.526 montre que presque tous les responsables
+15 4 7.024 jugent de nouvelles hausses probables.
+15 5 9.021 Selon l'outil FedWatch du CME,
+15 6 11.088 les marchés voient environ
+15 7 12.109 quatre-vingt-cinq pour cent de chances
+15 8 13.456 d'une nouvelle hausse fin janvier.
+15 9 16.277 Le taux américain à dix ans dépasse cinq
+15 10 18.274 pour cent.
+16 0 0 Deuxième coupable :
+16 1 1.509 le dollar. Selon Reuters,
+16 2 3.808 l'indice du dollar a gagné environ huit
+16 3 5.399 pour cent en deux mille vingt-six,
+16 4 7.709 sa meilleure année depuis deux mille
+16 5 8.928 vingt-deux. Or l'or se négocie en
+16 6 10.948 dollars. Quand le billet vert monte,
+16 7 13.293 l'or devient plus cher pour le reste du
+16 8 14.686 monde, et la demande recule.
+16 9 17.438 En cette fin d'année,
+16 10 18.332 l'indice évolue près de son plus haut
+16 11 20.004 niveau depuis vingt et un mois.
+17 0 0 Troisième signal :
+17 1 1.219 les investisseurs financiers décrochent.
+17 2 3.564 Selon le Conseil mondial de l'or,
+17 3 5.364 les fonds indiciels adossés à l'or ont
+17 4 6.931 perdu un virgule six milliard de dollars
+17 5 8.626 en novembre, mettant fin à quatre mois
+17 6 10.635 d'entrées. Quand un placement sans
+17 7 12.69 rendement affronte un dollar fort et des
+17 8 14.594 taux à cinq pour cent,
+17 9 16.045 le calcul est vite fait.
+18 0 0 Pourtant, un acteur continue d'acheter :
+18 1 3.158 les banques centrales.
+18 2 5.48 Selon le Conseil mondial de l'or,
+18 3 6.966 elles ont acheté six cent soixante-quinze
+18 4 8.615 tonnes sur les neuf premiers mois de
+18 5 9.822 l'année, six pour cent de plus qu'un an
+18 6 11.807 plus tôt. Au troisième trimestre,
+18 7 14.454 la Chine en a ajouté soixante-trois
+18 8 16.079 tonnes, la Pologne quarante.
+18 9 18.146 Ce sont elles qui empêchent la chute
+18 10 19.562 d'être plus brutale.
+19 0 0 Alors, et maintenant ?
+19 1 2.728 Premier scénario,
+19 2 4.133 la stabilisation.
+19 3 5.793 C'est le cas de base du Conseil mondial de
+19 4 7.477 l'or pour deux mille vingt-sept :
+19 5 9.358 un prix qui reste à cinq pour cent près de
+19 6 11.564 son niveau actuel.
+19 7 13.34 Les achats des banques centrales servent
+19 8 14.849 de plancher.
+20 0 0 Deuxième scénario,
+20 1 1.997 le rebond. La banque suisse Julius Baer,
+20 2 5.654 citée par Reuters,
+20 3 7.047 vise quatre mille trois cents dollars dans
+20 4 8.545 trois mois et quatre mille six cents dans
+20 5 10.728 un an. Pour cela,
+20 6 12.62 il faudrait que la Fed arrête de monter
+20 7 14.129 ses taux, ou qu'une nouvelle crise
+20 8 16.022 relance la demande de valeur refuge.
+21 0 0 Troisième scénario,
+21 1 1.579 la rechute. Si l'inflation force la Fed à
+21 2 4.377 maintenir des taux élevés,
+21 3 5.84 le Conseil mondial de l'or envisage une
+21 4 7.442 nouvelle baisse d'environ dix pour cent.
+21 5 10.333 Capital Economics estime aussi que le
+21 6 12.202 dollar fort et le resserrement attendu de
+21 7 13.886 la Fed vont continuer de peser sur le
+21 8 15.546 métal.
+22 0 0 Trois dates à surveiller :
+22 1 1.788 la réunion de la Fed du vingt-sept
+22 2 3.332 janvier, l'évolution du dollar,
+22 3 5.666 et les prochains chiffres des banques
+22 4 6.954 centrales publiés par le Conseil mondial
+22 5 8.591 de l'or. Pour un épargnant européen,
+22 6 11.366 un détail compte aussi :
+22 7 13.027 le taux de change.
+22 8 14.559 Un euro vaut environ un dollar et six
+22 9 16.335 cents. Si l'euro se reprend,
+22 10 18.623 la baisse de l'or en euros s'accentue.
+22 11 21.072 Une remarque utile pour ton épargne :
+22 12 23.348 l'or n'a jamais été un placement qui monte
+22 13 24.996 en ligne droite.
+22 14 26.146 Il protège sur le long terme,
+22 15 28.189 mais il peut perdre un tiers de sa valeur
+22 16 29.815 en quelques mois.
+23 0 0 Au fond, deux mille vingt-six rappelle la
+23 1 2.485 leçon de Paul Volcker :
+23 2 4.203 face à des taux élevés,
+23 3 5.538 même le métal le plus sûr du monde plie.
+23 4 7.941 La question pour deux mille vingt-sept,
+23 5 9.741 c'est de savoir qui gagnera le bras de fer
+23 6 11.633 : la Fed qui resserre,
+23 7 13.502 ou les banques centrales qui continuent de
+23 8 15.128 remplir leurs coffres.
+24 0 0 Et toi, tu as de l'or,
+24 1 1.567 ou tu comptes en acheter maintenant qu'il
+24 2 2.984 a baissé ? Dis-le en commentaire,
+24 3 4.807 et abonne-toi pour ne rien rater de
+24 4 6.153 l'économie en deux mille vingt-sept.
+24 5 8.069 Bonne année !

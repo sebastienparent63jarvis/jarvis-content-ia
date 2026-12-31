@@ -135,3 +135,11 @@ dirigeant politique ou un État.
 - Contexte 2026 : capture de Maduro (3/01), décret sur le pétrole (29/01), plus de pétrole ni de gazole (14/05), coupures de 20-22 h/jour, mortalité infantile 9,9 ‰ (HCDH), exil en Turquie proposé (NYT, 11/12).
 - Retour en arrière : macro-géopolitique de Cuba 1959 → 2026 (révolution, rupture de 1961, baie des Cochons, embargo de 1962, crise des missiles, URSS puis Venezuela comme protecteurs, période spéciale, dégel Obama 2014-2016, durcissement de 2017).
 - **Produit le 29/12 au matin** (slug `cuba-frappes`) : 470,8 s de voix, 132 plans, temps D 31 % / V 30 % / P 28 % / C 11 %.
+
+## Semaine du 28 décembre 2026 (suite)
+### Jeudi 31/12 — 18:00 — ÉCONOMIE / ÉNERGIE (aucun sujet prévu : choisi le 31/12 au matin)
+**L'or a perdu un tiers : fin de la valeur refuge ?** (slug `or-chute`)
+- Pourquoi ce sujet : fait économique le plus fort de la semaine pour un public d'épargnants français = l'or finit 2026 sur sa pire année depuis 2013 (−37 % depuis le record de janvier), au lendemain du compte rendu de la Fed (30/12) qui annonce d'autres hausses de taux. Écartés : pétrole/Ormuz (traité les 26/11 et 03/12), taux et Fed seuls (10/12), gaz (24/12), frappes sur Cuba (29/12).
+- Faits : record 5 594,82 $ le 29/01 (Reuters), départ 4 314 $ ; −≈ 10 % le 30/01 (nomination de Kevin Warsh) ; ≈ 3 550 $ fin novembre (WGC) ; ≈ 3 520 $ le 31/12 (MetalCharts) ; −16 à −19 % sur l'année selon la mesure, argent > −40 % (Le Private Banker) ; lingot 1 kg 106 110 € le 30/12 (France Transactions) ; Fed 3,75-4 % (16/09) puis 4-4,25 % (09/12), FedWatch 85 % pour janvier, 10 ans > 5 % ; dollar + 8 % (Reuters) ; ETF −1,6 Md$ en novembre ; banques centrales 675 t sur 9 mois (+6 %), Chine 63 t et Pologne 40 t au T3 (WGC) ; Julius Baer 4 300 $ à 3 mois / 4 600 $ à 12 mois ; WGC 2027 ± 5 % (base) ou −10 % ; EUR/USD ≈ 1,06.
+- Retour en arrière : Bretton Woods 1944 (35 $) → Nixon 15/08/1971 → 850 $ en janvier 1980 → Volcker (20 %) → vente britannique de 1999 → 1 900 $ en 2011 → −28 % en 2013 → gel des réserves russes 2022 et achats > 1 000 t/an des banques centrales.
+- **Produit le 31/12 au matin** : 466,7 s de voix, 120 plans, temps D 33 % / V 35 % / P 25 % / C 7 %.
